@@ -1,1249 +1,1453 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年第2回定例会（6月）",
-   "kind": "定例会",
-   "starts_on": "2026-06-03",
-   "ends_on": "2026-06-24",
-   "status": "held",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "sort_order": 1,
-   "summary": "2026年6月3日から6月24日まで開かれ、議案等18件と陳情8件を審議しました。全議案が承認・可決され、陳情8件は全て不採択でした。一般質問は6人の議員が行いました。議会だより201号のあらまし形式のため、一部議案の番号・件名は公式サイトで未確認です。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年第3回定例会（9月）",
-   "kind": "定例会",
-   "starts_on": "2026-08-28",
-   "ends_on": "2026-09-25",
-   "status": "held",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "sort_order": 2,
-   "summary": "2026年8月28日から9月25日まで開かれ、議案等18件と陳情1件を審議しました。全議案が承認・認定・可決され、陳情1件は採択されました。一般質問は6人の議員が行いました。議会だより202号のあらまし形式のため、一部議案の番号・件名は公式サイトで未確認です。"
-  },
-  {
-   "id": "r8-december",
-   "name": "令和8年第4回定例会（12月）",
-   "kind": "定例会",
-   "starts_on": "2026-12-01",
-   "ends_on": "2026-12-22",
-   "status": "held",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 3,
-   "summary": "2026年12月1日から12月22日まで開かれ、一般質問は10人の議員が行いました（通告段階）。議案名と審議結果は、2026年12月23日時点で公式サイトで公表を確認できず未公表です。"
-  },
-  {
-   "id": "r9-march",
-   "name": "令和9年第1回定例会（3月）",
-   "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
-   "status": "scheduled",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/25855.html",
-   "sort_order": 4,
-   "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "kota-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "報告（番号未確認）",
-   "kind": "報告",
-   "title": "令和7年度幸田町一般会計繰越明許費繰越計算書について",
-   "result": "報告",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kota-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "承認（番号未確認）",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（幸田町税条例等の一部を改正する条例）",
-   "result": "承認",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kota-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "承認（番号未確認）",
-   "kind": "承認",
-   "title": "専決処分の承認を求めることについて（件名は公式サイトで未確認）",
-   "result": "承認",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kota-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "人事（番号未確認）",
-   "kind": "人事",
-   "title": "副町長の選任について（志賀勝宏氏）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kota-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "人事（番号未確認）",
-   "kind": "人事",
-   "title": "農業委員会の委員の任命について（14人）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kota-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "第35号議案",
-   "kind": "議案",
-   "title": "幸田町税条例の一部改正について",
-   "result": "可決（賛成14・反対1）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kota-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "条例の一部改正について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kota-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "条例の一部改正について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kota-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "条例の一部改正について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kota-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "財産の取得について（タブレット端末及び附属品一式）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kota-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "財産の取得について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kota-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "財産の取得について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kota-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "財産の取得について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kota-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "令和8年度幸田町一般会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kota-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "補正予算について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kota-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "議員提出議案（番号未確認）",
-   "kind": "議員提出議案",
-   "title": "議会改革推進特別委員会の設置について",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kota-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "幸田町消防団員等公務災害補償条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kota-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "令和8年度幸田町一般会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kota-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "陳情第2号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "kota-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "陳情第3号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "kota-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "陳情第4号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "kota-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "陳情第5号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "kota-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "陳情第6号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "kota-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "陳情第8号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "kota-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "陳情第9号",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "不採択（賛成1・反対14）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "kota-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "陳情第7号",
-   "kind": "陳情",
-   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
-   "result": "不採択（賛成2・反対13）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "kota-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "報告（番号未確認）",
-   "kind": "報告",
-   "title": "健全化判断比率等について",
-   "result": "報告",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "kota-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "人事",
-   "title": "幸田町固定資産評価審査委員会の委員の選任について（坂本幹也氏）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "kota-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "幸田町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "kota-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "条例の一部改正について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "kota-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "財産の取得について（庁用バス40号車）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "kota-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "工事の請負契約について（庁舎エレベーター更新工事）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "kota-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "令和8年度幸田町一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "kota-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "補正予算について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "kota-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "補正予算について（件名は公式サイトで未確認）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "kota-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町一般会計歳入歳出決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "kota-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町土地取得特別会計決算認定について",
-   "result": "認定（全員賛成）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "kota-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町国民健康保険特別会計決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "kota-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町後期高齢者医療特別会計決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "kota-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町介護保険特別会計決算認定について",
-   "result": "認定（賛成13・反対1）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "kota-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町水道事業会計決算認定について",
-   "result": "可決及び認定（全員賛成）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "kota-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "認定（番号未確認）",
-   "kind": "認定",
-   "title": "令和7年度幸田町下水道事業会計決算認定について",
-   "result": "可決及び認定（全員賛成）",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "kota-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "議員提出議案（番号未確認）",
-   "kind": "議員提出議案",
-   "title": "新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "kota-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "議案（番号未確認）",
-   "kind": "議案",
-   "title": "令和8年度幸田町一般会計補正予算（第4号）",
-   "result": "可決",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "kota-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "陳情（番号未確認）",
-   "kind": "陳情",
-   "title": "陳情（件名は公式サイトで未確認）",
-   "result": "採択",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "kota-r8-june-01",
-   "level": "normal",
-   "summary": "「令和7年度幸田町一般会計繰越明許費繰越計算書について」（報告（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町一般会計繰越明許費繰越計算書について」（報告（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-02",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（幸田町税条例等の一部を改正する条例）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（幸田町税条例等の一部を改正する条例）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-03",
-   "level": "normal",
-   "summary": "「専決処分の承認を求めることについて（件名は公式サイトで未確認）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「専決処分の承認を求めることについて（件名は公式サイトで未確認）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-04",
-   "level": "normal",
-   "summary": "「副町長の選任について（志賀勝宏氏）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「副町長の選任について（志賀勝宏氏）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-05",
-   "level": "normal",
-   "summary": "「農業委員会の委員の任命について（14人）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「農業委員会の委員の任命について（14人）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-06",
-   "level": "normal",
-   "summary": "「幸田町税条例の一部改正について」（第35号議案）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決（賛成14・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「幸田町税条例の一部改正について」（第35号議案）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決（賛成14・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-07",
-   "level": "normal",
-   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-08",
-   "level": "normal",
-   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-09",
-   "level": "normal",
-   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-10",
-   "level": "normal",
-   "summary": "「財産の取得について（タブレット端末及び附属品一式）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「財産の取得について（タブレット端末及び附属品一式）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-11",
-   "level": "normal",
-   "summary": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-12",
-   "level": "normal",
-   "summary": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-13",
-   "level": "normal",
-   "summary": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-14",
-   "level": "normal",
-   "summary": "「令和8年度幸田町一般会計補正予算（第1号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和8年度幸田町一般会計補正予算（第1号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-15",
-   "level": "normal",
-   "summary": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-16",
-   "level": "normal",
-   "summary": "「議会改革推進特別委員会の設置について」（議員提出議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「議会改革推進特別委員会の設置について」（議員提出議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-17",
-   "level": "normal",
-   "summary": "「幸田町消防団員等公務災害補償条例の一部改正について」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「幸田町消防団員等公務災害補償条例の一部改正について」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-18",
-   "level": "normal",
-   "summary": "「令和8年度幸田町一般会計補正予算（第2号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和8年度幸田町一般会計補正予算（第2号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-19",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第2号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第2号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-20",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第3号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第3号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-21",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-22",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第5号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第5号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-23",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-24",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第8号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第8号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-25",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第9号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情第9号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-june-26",
-   "level": "normal",
-   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第7号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成2・反対13）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第7号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成2・反対13）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-01",
-   "level": "normal",
-   "summary": "「健全化判断比率等について」（報告（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「健全化判断比率等について」（報告（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-02",
-   "level": "normal",
-   "summary": "「幸田町固定資産評価審査委員会の委員の選任について（坂本幹也氏）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「幸田町固定資産評価審査委員会の委員の選任について（坂本幹也氏）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-03",
-   "level": "normal",
-   "summary": "「幸田町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「幸田町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-04",
-   "level": "normal",
-   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-05",
-   "level": "normal",
-   "summary": "「財産の取得について（庁用バス40号車）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「財産の取得について（庁用バス40号車）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-06",
-   "level": "normal",
-   "summary": "「工事の請負契約について（庁舎エレベーター更新工事）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「工事の請負契約について（庁舎エレベーター更新工事）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-07",
-   "level": "normal",
-   "summary": "「令和8年度幸田町一般会計補正予算（第3号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和8年度幸田町一般会計補正予算（第3号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-08",
-   "level": "normal",
-   "summary": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-09",
-   "level": "normal",
-   "summary": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-10",
-   "level": "normal",
-   "summary": "「令和7年度幸田町一般会計歳入歳出決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町一般会計歳入歳出決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-11",
-   "level": "normal",
-   "summary": "「令和7年度幸田町土地取得特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町土地取得特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-12",
-   "level": "normal",
-   "summary": "「令和7年度幸田町国民健康保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町国民健康保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-13",
-   "level": "normal",
-   "summary": "「令和7年度幸田町後期高齢者医療特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町後期高齢者医療特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-14",
-   "level": "normal",
-   "summary": "「令和7年度幸田町介護保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町介護保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-15",
-   "level": "normal",
-   "summary": "「令和7年度幸田町水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-16",
-   "level": "normal",
-   "summary": "「令和7年度幸田町下水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和7年度幸田町下水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-17",
-   "level": "normal",
-   "summary": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議員提出議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議員提出議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-18",
-   "level": "normal",
-   "summary": "「令和8年度幸田町一般会計補正予算（第4号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「令和8年度幸田町一般会計補正予算（第4号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  },
-  {
-   "bill_id": "kota-r8-september-19",
-   "level": "normal",
-   "summary": "「陳情（件名は公式サイトで未確認）」（陳情（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「採択」です。公式資料（幸田町公式サイト）に基づきます。",
-   "body": "「陳情（件名は公式サイトで未確認）」（陳情（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「採択」です。公式資料（幸田町公式サイト）に基づきます。",
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "鈴木久夫",
-   "faction": "幸風会",
-   "topics": [
-    "水道事業の広域化は、値上げの懸念"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19407.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "岩本知帆",
-   "faction": null,
-   "topics": [
-    "学校だけで抱え込まない連携体制は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19407.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "藤本和美",
-   "faction": null,
-   "topics": [
-    "全庁的に収納を管理する専門の課を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19407.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "田境毅",
-   "faction": null,
-   "topics": [
-    "地域避難所は通信環境整備等が必要"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19408.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "丸山千代子",
-   "faction": null,
-   "topics": [
-    "町民プールの在り方と継続は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19408.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "都築幸夫",
-   "faction": "幸風会",
-   "topics": [
-    "JA幸田支店前に押しボタン式信号を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19408.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "岩本知帆",
-   "faction": null,
-   "topics": [
-    "登下校時の暑さ対策は"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19868.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "野坂純子",
-   "faction": null,
-   "topics": [
-    "66歳以上の肺炎球菌ワクチン接種助成を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19868.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "丸山千代子",
-   "faction": null,
-   "topics": [
-    "ランドセルの自由化を"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "松本忠明",
-   "faction": "幸風会",
-   "topics": [
-    "DX推進について副町長の考えは"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "田境毅",
-   "faction": null,
-   "topics": [
-    "住み続けたいと思えるまちに"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "藤本和美",
-   "faction": null,
-   "topics": [
-    "どんな目標で学校教育を行っていくのか"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "鈴木久夫",
-   "faction": "幸風会",
-   "topics": [
-    "1．町民に安全安心なまちづくりを"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "吉本智明",
-   "faction": "幸風会",
-   "topics": [
-    "1．町民プールの今後の利用について",
-    "2．学校プールの再整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "岩本知帆",
-   "faction": null,
-   "topics": [
-    "1．総合防災訓練と防災の担い手づくりについて",
-    "2．公共交通の再編と高齢者の移動について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "長谷川進",
-   "faction": "幸風会",
-   "topics": [
-    "1．幸田町の新たなまちづくりの取り組みについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "稲吉照夫",
-   "faction": null,
-   "topics": [
-    "1．子ども会議の開催を"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "野坂純子",
-   "faction": null,
-   "topics": [
-    "1．高齢者を特殊詐欺から守るための対策強化について",
-    "2．災害時におけるオストメイトへの支援体制の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "丸山千代子",
-   "faction": null,
-   "topics": [
-    "1．中学校給食無償化の実施を",
-    "2．矢作川流域上下水道一本化について",
-    "3．地籍調査について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "藤本和美",
-   "faction": null,
-   "topics": [
-    "1．熊本地震から考える幸田町の防災について",
-    "2．こどもの愛着形成について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "都築幸夫",
-   "faction": "幸風会",
-   "topics": [
-    "1．矢尻池廃池埋め立て跡地の安全性確保と跡地利用について",
-    "2．国際トライアスロン競技会アイアンマンについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-december",
-   "member_name": "田境毅",
-   "faction": null,
-   "topics": [
-    "1．笑顔があふれ夢のある幸田町について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
-   "sort_order": 10
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "藤本和美",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "吉本智明",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "野坂純子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "松本忠明",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "長谷川進",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "岩本知帆",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "田境毅",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "石原昇",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "鈴木久夫",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "黒木一",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "藤江徹",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "稲吉照夫",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "笹野康男",
-   "role": null,
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "丸山千代子",
-   "role": null,
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "都築幸夫",
-   "role": "副議長",
-   "faction": "幸風会",
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  },
-  {
-   "seat_number": 16,
-   "name": "廣野房男",
-   "role": "議長",
-   "faction": null,
-   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-june",
+      "name": "令和8年第2回定例会（6月）",
+      "kind": "定例会",
+      "starts_on": "2026-06-05",
+      "ends_on": "2026-06-19",
+      "status": "held",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "sort_order": 1,
+      "summary": "2026年6月5日から6月19日まで開かれ、議案等19件を審議しました。否決・不採択はなく、承認第2号や陳情・発議で意見が分かれました。一般質問は6人の議員が行いました。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年第3回定例会（8〜9月）",
+      "kind": "定例会",
+      "starts_on": "2026-08-25",
+      "ends_on": "2026-09-16",
+      "status": "held",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "sort_order": 2,
+      "summary": "2026年8月25日から9月16日まで開かれ、議案等33件（撤回された議案第47号を含む）を審議しました。否決・不認定・不採択はなく、一般会計と国民健康保険の決算認定で意見が分かれました。一般質問は5人の議員が行いました。"
+    },
+    {
+      "id": "r8-december",
+      "name": "令和8年第4回定例会（12月）",
+      "kind": "定例会",
+      "starts_on": "2026-12-03",
+      "ends_on": "2026-12-23",
+      "status": "held",
+      "source_url": "https://www.town.shitara.lg.jp/soshiki/9/6644.html",
+      "sort_order": 3,
+      "summary": "2026年12月3日に開会し、本会議第2日は12月23日です。議案第59号から第69号までの11件が公表されていますが、審議結果は2026年12月23日時点で公式サイトで未公表です。一般質問は5人の議員が行いました（通告段階）。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年第1回定例会（3月）",
+      "kind": "定例会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.town.shitara.lg.jp/soshiki/9/6644.html",
+      "sort_order": 4,
+      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "shitara-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "専決処分の承認について",
+      "result": "承認（賛成7・反対1）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shitara-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "報告第2号",
+      "kind": "報告",
+      "title": "令和7年度設楽町一般会計繰越明許費繰越計算書について",
+      "result": "了承（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shitara-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "報告第3号",
+      "kind": "報告",
+      "title": "令和7年度設楽町簡易水道事業会計予算繰越計算書について",
+      "result": "了承（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shitara-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "報告第4号",
+      "kind": "報告",
+      "title": "令和7年度設楽町下水道事業会計予算繰越計算書について",
+      "result": "了承（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shitara-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "報告第5号",
+      "kind": "報告",
+      "title": "設楽町新型インフルエンザ等対策行動計画の改定について",
+      "result": "了承（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shitara-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議案第41号",
+      "kind": "議案",
+      "title": "設楽町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shitara-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "設楽町町営バス使用料徴収条例の一部を改正する条例について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shitara-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "設楽町町営バス待合所条例の一部を改正する条例について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shitara-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "設楽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shitara-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "令和8年度設楽町一般会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shitara-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "令和8年度設楽町国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shitara-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "陳情第4号",
+      "kind": "陳情",
+      "title": "介護報酬および障害福祉サービス等報酬の臨時改定にむけて国の意見書の採択を求める陳情",
+      "result": "採択（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shitara-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "陳情第6号",
+      "kind": "陳情",
+      "title": "mRNAワクチン（レプリコンワクチン含む）接種事業中止の意見書の提出を求める陳情書",
+      "result": "聞き置く（聞き置く7・採択1）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shitara-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "陳情第12号",
+      "kind": "陳情",
+      "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
+      "result": "趣旨採択（趣旨採択6・採択2）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shitara-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "陳情第13号",
+      "kind": "陳情",
+      "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
+      "result": "採択（採択6・不採択2）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shitara-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "介護報酬および障害福祉サービス等報酬の臨時改定を求める意見書",
+      "result": "原案可決（賛成7・反対1）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "shitara-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "発議第2号",
+      "kind": "発議",
+      "title": "介護・障害福祉職場の1人夜勤をなくし複数配置を基準とすることを求める意見書",
+      "result": "原案可決（賛成7・反対1）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "shitara-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "決定",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "shitara-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "設楽ダム対策特別委員会の閉会中の継続調査について",
+      "result": "決定",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "shitara-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "選挙第1号",
+      "kind": "選挙",
+      "title": "北設広域事務組合議会議員の選任について",
+      "result": "当選",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "shitara-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "専決処分の承認について",
+      "result": "承認",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "shitara-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度健全化判断比率及び資金不足比率について",
+      "result": "了承",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "shitara-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "同意第1号",
+      "kind": "同意",
+      "title": "設楽町教育委員会委員の任命につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "shitara-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "設楽町固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "shitara-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "設楽町段嶺財産区有財産の処分について",
+      "result": "撤回（承認第4号により撤回承認）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "shitara-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "設楽町簡易水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "shitara-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "設楽町下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "shitara-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "設楽町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "shitara-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "令和8年度設楽町一般会計補正予算（第2号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "shitara-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度設楽町国民健康保険特別会計予算（第2号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "shitara-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議案第53号",
+      "kind": "議案",
+      "title": "令和8年度設楽町つぐ診療所特別会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "shitara-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度設楽町田口財産区特別会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "shitara-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度設楽町名倉財産区特別会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "shitara-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度設楽町津具財産区特別会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "shitara-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度設楽町簡易水道事業会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "shitara-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度設楽町下水道事業会計補正予算（第1号）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "shitara-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "陳情第15号",
+      "kind": "陳情",
+      "title": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書",
+      "result": "採択（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "shitara-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度設楽町一般会計歳入歳出決算の認定について",
+      "result": "認定（賛成7・反対1）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "shitara-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度設楽町国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定（賛成7・反対1）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "shitara-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度設楽町後期高齢者医療保険特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "shitara-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度設楽町町営バス特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "shitara-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度設楽町つぐ診療所特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "shitara-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度設楽町田口財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "shitara-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "認定第7号",
+      "kind": "認定",
+      "title": "令和7年度設楽町段嶺財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "shitara-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "認定第8号",
+      "kind": "認定",
+      "title": "令和7年度設楽町名倉財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "shitara-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "認定第9号",
+      "kind": "認定",
+      "title": "令和7年度設楽町津具財産区特別会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "shitara-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "認定第10号",
+      "kind": "認定",
+      "title": "令和7年度設楽町簡易水道事業会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "shitara-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "認定第11号",
+      "kind": "認定",
+      "title": "令和7年度設楽町下水道事業会計歳入歳出決算の認定について",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "shitara-r8-september-30",
+      "session_id": "r8-september",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "議案の撤回について",
+      "result": "承認",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "shitara-r8-september-31",
+      "session_id": "r8-september",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）",
+      "result": "原案可決（全員賛成）",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "shitara-r8-september-32",
+      "session_id": "r8-september",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "決定",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "shitara-r8-september-33",
+      "session_id": "r8-september",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "設楽ダム対策特別委員会の閉会中の継続調査について",
+      "result": "決定",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "shitara-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "shitara-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第60号",
+      "kind": "議案",
+      "title": "町道路線の認定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "shitara-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第61号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "shitara-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第62号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "shitara-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第63号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "shitara-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第64号",
+      "kind": "議案",
+      "title": "北設広域事務組合規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "shitara-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第65号",
+      "kind": "議案",
+      "title": "設楽町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "shitara-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "設楽町行政財産特別使用に係る使用料条例の一部を改正する条例について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "shitara-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "令和8年度設楽町一般会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "shitara-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和8年度設楽町国民健康保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "shitara-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "令和8年度設楽町簡易水道事業会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_is_pdf": false,
+      "sort_order": 11
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "shitara-r8-june-01",
+      "level": "normal",
+      "summary": "「専決処分の承認について」（承認第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「専決処分の承認について」（承認第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-02",
+      "level": "normal",
+      "summary": "「令和7年度設楽町一般会計繰越明許費繰越計算書について」（報告第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町一般会計繰越明許費繰越計算書について」（報告第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-03",
+      "level": "normal",
+      "summary": "「令和7年度設楽町簡易水道事業会計予算繰越計算書について」（報告第3号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町簡易水道事業会計予算繰越計算書について」（報告第3号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-04",
+      "level": "normal",
+      "summary": "「令和7年度設楽町下水道事業会計予算繰越計算書について」（報告第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町下水道事業会計予算繰越計算書について」（報告第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-05",
+      "level": "normal",
+      "summary": "「設楽町新型インフルエンザ等対策行動計画の改定について」（報告第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町新型インフルエンザ等対策行動計画の改定について」（報告第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-06",
+      "level": "normal",
+      "summary": "「設楽町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第41号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第41号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-07",
+      "level": "normal",
+      "summary": "「設楽町町営バス使用料徴収条例の一部を改正する条例について」（議案第42号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町町営バス使用料徴収条例の一部を改正する条例について」（議案第42号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-08",
+      "level": "normal",
+      "summary": "「設楽町町営バス待合所条例の一部を改正する条例について」（議案第43号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町町営バス待合所条例の一部を改正する条例について」（議案第43号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-09",
+      "level": "normal",
+      "summary": "「設楽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第44号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第44号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-10",
+      "level": "normal",
+      "summary": "「令和8年度設楽町一般会計補正予算（第1号）」（議案第45号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町一般会計補正予算（第1号）」（議案第45号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-11",
+      "level": "normal",
+      "summary": "「令和8年度設楽町国民健康保険特別会計補正予算（第1号）」（議案第46号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町国民健康保険特別会計補正予算（第1号）」（議案第46号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-12",
+      "level": "normal",
+      "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国の意見書の採択を求める陳情」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国の意見書の採択を求める陳情」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-13",
+      "level": "normal",
+      "summary": "「mRNAワクチン（レプリコンワクチン含む）接種事業中止の意見書の提出を求める陳情書」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「聞き置く（聞き置く7・採択1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「mRNAワクチン（レプリコンワクチン含む）接種事業中止の意見書の提出を求める陳情書」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「聞き置く（聞き置く7・採択1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-14",
+      "level": "normal",
+      "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第12号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「趣旨採択（趣旨採択6・採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第12号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「趣旨採択（趣旨採択6・採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-15",
+      "level": "normal",
+      "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第13号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（採択6・不採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第13号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（採択6・不採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-16",
+      "level": "normal",
+      "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定を求める意見書」（発議第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「介護報酬および障害福祉サービス等報酬の臨時改定を求める意見書」（発議第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-17",
+      "level": "normal",
+      "summary": "「介護・障害福祉職場の1人夜勤をなくし複数配置を基準とすることを求める意見書」（発議第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「介護・障害福祉職場の1人夜勤をなくし複数配置を基準とすることを求める意見書」（発議第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-18",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-june-19",
+      "level": "normal",
+      "summary": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-01",
+      "level": "normal",
+      "summary": "「北設広域事務組合議会議員の選任について」（選挙第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「当選」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「北設広域事務組合議会議員の選任について」（選挙第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「当選」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-02",
+      "level": "normal",
+      "summary": "「専決処分の承認について」（承認第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「専決処分の承認について」（承認第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-03",
+      "level": "normal",
+      "summary": "「令和7年度健全化判断比率及び資金不足比率について」（報告第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「了承」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度健全化判断比率及び資金不足比率について」（報告第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「了承」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-04",
+      "level": "normal",
+      "summary": "「設楽町教育委員会委員の任命につき同意を求めることについて」（同意第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町教育委員会委員の任命につき同意を求めることについて」（同意第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-05",
+      "level": "normal",
+      "summary": "「設楽町固定資産評価審査委員会委員の選任につき同意を求めることについて」（同意第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町固定資産評価審査委員会委員の選任につき同意を求めることについて」（同意第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-06",
+      "level": "normal",
+      "summary": "「設楽町段嶺財産区有財産の処分について」（議案第47号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「撤回（承認第4号により撤回承認）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町段嶺財産区有財産の処分について」（議案第47号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「撤回（承認第4号により撤回承認）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-07",
+      "level": "normal",
+      "summary": "「設楽町簡易水道事業の設置等に関する条例の一部を改正する条例について」（議案第48号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町簡易水道事業の設置等に関する条例の一部を改正する条例について」（議案第48号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-08",
+      "level": "normal",
+      "summary": "「設楽町下水道事業の設置等に関する条例の一部を改正する条例について」（議案第49号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町下水道事業の設置等に関する条例の一部を改正する条例について」（議案第49号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-09",
+      "level": "normal",
+      "summary": "「設楽町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第50号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第50号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-10",
+      "level": "normal",
+      "summary": "「令和8年度設楽町一般会計補正予算（第2号）」（議案第51号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町一般会計補正予算（第2号）」（議案第51号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-11",
+      "level": "normal",
+      "summary": "「令和8年度設楽町国民健康保険特別会計予算（第2号）」（議案第52号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町国民健康保険特別会計予算（第2号）」（議案第52号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-12",
+      "level": "normal",
+      "summary": "「令和8年度設楽町つぐ診療所特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町つぐ診療所特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-13",
+      "level": "normal",
+      "summary": "「令和8年度設楽町田口財産区特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町田口財産区特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-14",
+      "level": "normal",
+      "summary": "「令和8年度設楽町名倉財産区特別会計補正予算（第1号）」（議案第55号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町名倉財産区特別会計補正予算（第1号）」（議案第55号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度設楽町津具財産区特別会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町津具財産区特別会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-16",
+      "level": "normal",
+      "summary": "「令和8年度設楽町簡易水道事業会計補正予算（第1号）」（議案第57号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町簡易水道事業会計補正予算（第1号）」（議案第57号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-17",
+      "level": "normal",
+      "summary": "「令和8年度設楽町下水道事業会計補正予算（第1号）」（議案第58号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町下水道事業会計補正予算（第1号）」（議案第58号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-18",
+      "level": "normal",
+      "summary": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第15号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第15号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-19",
+      "level": "normal",
+      "summary": "「令和7年度設楽町一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-20",
+      "level": "normal",
+      "summary": "「令和7年度設楽町国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-21",
+      "level": "normal",
+      "summary": "「令和7年度設楽町後期高齢者医療保険特別会計歳入歳出決算の認定について」（認定第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町後期高齢者医療保険特別会計歳入歳出決算の認定について」（認定第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-22",
+      "level": "normal",
+      "summary": "「令和7年度設楽町町営バス特別会計歳入歳出決算の認定について」（認定第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町町営バス特別会計歳入歳出決算の認定について」（認定第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-23",
+      "level": "normal",
+      "summary": "「令和7年度設楽町つぐ診療所特別会計歳入歳出決算の認定について」（認定第5号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町つぐ診療所特別会計歳入歳出決算の認定について」（認定第5号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-24",
+      "level": "normal",
+      "summary": "「令和7年度設楽町田口財産区特別会計歳入歳出決算の認定について」（認定第6号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町田口財産区特別会計歳入歳出決算の認定について」（認定第6号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-25",
+      "level": "normal",
+      "summary": "「令和7年度設楽町段嶺財産区特別会計歳入歳出決算の認定について」（認定第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町段嶺財産区特別会計歳入歳出決算の認定について」（認定第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-26",
+      "level": "normal",
+      "summary": "「令和7年度設楽町名倉財産区特別会計歳入歳出決算の認定について」（認定第8号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町名倉財産区特別会計歳入歳出決算の認定について」（認定第8号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-27",
+      "level": "normal",
+      "summary": "「令和7年度設楽町津具財産区特別会計歳入歳出決算の認定について」（認定第9号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町津具財産区特別会計歳入歳出決算の認定について」（認定第9号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-28",
+      "level": "normal",
+      "summary": "「令和7年度設楽町簡易水道事業会計歳入歳出決算の認定について」（認定第10号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町簡易水道事業会計歳入歳出決算の認定について」（認定第10号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-29",
+      "level": "normal",
+      "summary": "「令和7年度設楽町下水道事業会計歳入歳出決算の認定について」（認定第11号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和7年度設楽町下水道事業会計歳入歳出決算の認定について」（認定第11号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-30",
+      "level": "normal",
+      "summary": "「議案の撤回について」（承認第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「議案の撤回について」（承認第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-31",
+      "level": "normal",
+      "summary": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）」（発議第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）」（発議第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-32",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-september-33",
+      "level": "normal",
+      "summary": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+    },
+    {
+      "bill_id": "shitara-r8-december-01",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（議案第59号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」（議案第59号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-02",
+      "level": "normal",
+      "summary": "「町道路線の認定について」（議案第60号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「町道路線の認定について」（議案第60号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-03",
+      "level": "normal",
+      "summary": "「指定管理者の指定について」（議案第61号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「指定管理者の指定について」（議案第61号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-04",
+      "level": "normal",
+      "summary": "「指定管理者の指定について」（議案第62号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「指定管理者の指定について」（議案第62号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-05",
+      "level": "normal",
+      "summary": "「指定管理者の指定について」（議案第63号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「指定管理者の指定について」（議案第63号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-06",
+      "level": "normal",
+      "summary": "「北設広域事務組合規約の変更について」（議案第64号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「北設広域事務組合規約の変更について」（議案第64号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-07",
+      "level": "normal",
+      "summary": "「設楽町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」（議案第65号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」（議案第65号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-08",
+      "level": "normal",
+      "summary": "「設楽町行政財産特別使用に係る使用料条例の一部を改正する条例について」（議案第66号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「設楽町行政財産特別使用に係る使用料条例の一部を改正する条例について」（議案第66号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-09",
+      "level": "normal",
+      "summary": "「令和8年度設楽町一般会計補正予算（第3号）」（議案第67号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町一般会計補正予算（第3号）」（議案第67号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-10",
+      "level": "normal",
+      "summary": "「令和8年度設楽町国民健康保険特別会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町国民健康保険特別会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    },
+    {
+      "bill_id": "shitara-r8-december-11",
+      "level": "normal",
+      "summary": "「令和8年度設楽町簡易水道事業会計補正予算（第2号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "body": "「令和8年度設楽町簡易水道事業会計補正予算（第2号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "今泉吉人",
+      "faction": null,
+      "topics": [
+        "(1)メガソーラーの環境破壊について",
+        "(2)福祉施設の選挙権の行使について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "田中邦利",
+      "faction": null,
+      "topics": [
+        "(1)今こそ平和行進の推進を／平和行政の取り組みについて",
+        "(2)町所有マイクロバスの車検切れ運行について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "加藤弘文",
+      "faction": null,
+      "topics": [
+        "(1)高齢者の社会参加に向けた支援について",
+        "(2)学校等の校外学習や部活動での移動手段について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "村松一徳",
+      "faction": null,
+      "topics": [
+        "(1)防災・減災に関する対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "七原剛",
+      "faction": null,
+      "topics": [
+        "(1)きららの森ビジターセンターの整備について",
+        "(2)設楽町のサイバーセキュリティについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "原田直幸",
+      "faction": null,
+      "topics": [
+        "(1)田口高校魅力化について",
+        "(2)上下水道事業の整備状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "田中邦利",
+      "faction": null,
+      "topics": [
+        "(1)低収入世帯への熱中症対策の支援について",
+        "(2)民間住宅の耐震化促進と避難所の改善について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "村松一徳",
+      "faction": null,
+      "topics": [
+        "(1)防災・減災対応（災害時における避難所等の運営等）について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "加藤弘文",
+      "faction": null,
+      "topics": [
+        "(1)設楽町の予算編成並びに予算執行のあり方について",
+        "(2)設楽町の新たな防災対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "村松純次",
+      "faction": null,
+      "topics": [
+        "(1)地域おこし協力隊、及びしたらワークス協同組合の現状とこれから"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "原田直幸",
+      "faction": null,
+      "topics": [
+        "(1)令和８年度事業の現状と今後の展開について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "村松一徳",
+      "faction": null,
+      "topics": [
+        "(1)津具総合支所の行政サービスの見直しについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "七原剛",
+      "faction": null,
+      "topics": [
+        "(1)DX推進事業について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "今泉吉人",
+      "faction": null,
+      "topics": [
+        "(1)地区懇談会等に於ける住民の声について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "田中邦利",
+      "faction": null,
+      "topics": [
+        "(1)新城市民病院の存続と設楽町の対応について",
+        "(2)小学校統合と通学バスの確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "原田直幸",
+      "faction": null,
+      "topics": [
+        "(1)令和９年度の予算編成に向けた考え方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
+      "sort_order": 5
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "村松一徳",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "村松純次",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "七原剛",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "加藤弘文",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 6,
+      "name": "今泉吉人",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 7,
+      "name": "山口伸彦",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "田中邦利",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "原田直幸",
+      "role": "副議長",
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "金田敏行",
+      "role": "議長",
+      "faction": null,
+      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+    }
+  ]
 }
