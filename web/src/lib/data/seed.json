@@ -4,1450 +4,1334 @@
       "id": "r8-june",
       "name": "令和8年第2回定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-05",
-      "ends_on": "2026-06-19",
+      "starts_on": "2026-06-09",
+      "ends_on": "2026-06-18",
       "status": "held",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 1,
-      "summary": "2026年6月5日から6月19日まで開かれ、議案等19件を審議しました。否決・不採択はなく、承認第2号や陳情・発議で意見が分かれました。一般質問は6人の議員が行いました。"
+      "summary": "2026年6月9日から18日まで10日間開かれました。上程案件の内訳は承認案2件、条例一部改正等4件、令和8年度一般会計補正予算1件・特別会計補正予算2件、同意案3件、報告5件、陳情1件と議会だよりNo.155に掲載されています。mRNAワクチン接種事業中止の意見書提出を求める陳情書は全員不採択で、損害賠償の額の確定、一般会計補正予算（第1号）、農業委員会委員の任命の同意で賛否が分かれました。一般質問は6人の議員が行いました。答弁要旨は議会だよりNo.155掲載・目視転記待ちです。"
     },
     {
       "id": "r8-september",
-      "name": "令和8年第3回定例会（8〜9月）",
+      "name": "令和8年第3回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-08-25",
-      "ends_on": "2026-09-16",
+      "starts_on": "2026-09-07",
+      "ends_on": "2026-09-17",
       "status": "held",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
       "sort_order": 2,
-      "summary": "2026年8月25日から9月16日まで開かれ、議案等33件（撤回された議案第47号を含む）を審議しました。否決・不認定・不採択はなく、一般会計と国民健康保険の決算認定で意見が分かれました。一般質問は5人の議員が行いました。"
+      "summary": "2026年9月7日から17日まで11日間開かれ、審議された案件は全会一致または賛成多数で原案通り可決されました（議会だよりNo.156）。決算認定5件などで賛否が分かれました。一般質問は4人の議員が行いました。答弁要旨は議会だよりNo.156掲載・目視転記待ちです。"
+    },
+    {
+      "id": "r8-oct-extra",
+      "name": "令和8年第3回議会臨時会（10月）",
+      "kind": "臨時会",
+      "starts_on": "2026-10-19",
+      "ends_on": "2026-10-19",
+      "status": "held",
+      "source_url": "https://www.town.toei.aichi.jp/5695.htm",
+      "sort_order": 3,
+      "summary": "2026年10月19日に開かれ、上程案件1件が公式サイトで公表されています。審議結果は公式サイトで未公表です。"
     },
     {
       "id": "r8-december",
       "name": "令和8年第4回定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-03",
-      "ends_on": "2026-12-23",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.shitara.lg.jp/soshiki/9/6644.html",
-      "sort_order": 3,
-      "summary": "2026年12月3日に開会し、本会議第2日は12月23日です。議案第59号から第69号までの11件が公表されていますが、審議結果は2026年12月23日時点で公式サイトで未公表です。一般質問は5人の議員が行いました（通告段階）。"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "sort_order": 4,
+      "summary": "議案16件、諮問4件、報告1件が公式サイトで公表されています。審議結果と一般質問者は2026年12月23日時点で公表ページとして確認できず未公表です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年第1回定例会（3月）",
+      "name": "令和9年3月定例会",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.shitara.lg.jp/soshiki/9/6644.html",
-      "sort_order": 4,
+      "source_url": "https://www.town.toei.aichi.jp/5695.htm",
+      "sort_order": 5,
       "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "shitara-r8-june-01",
+      "id": "toei-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "承認第2号",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "承認",
-      "title": "専決処分の承認について",
-      "result": "承認（賛成7・反対1）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
+      "title": "専決処分の承認（東栄町税条例の一部改正）",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "shitara-r8-june-02",
+      "id": "toei-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "令和7年度設楽町一般会計繰越明許費繰越計算書について",
-      "result": "了承（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "shitara-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度設楽町簡易水道事業会計予算繰越計算書について",
-      "result": "了承（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "shitara-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度設楽町下水道事業会計予算繰越計算書について",
-      "result": "了承（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "shitara-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "設楽町新型インフルエンザ等対策行動計画の改定について",
-      "result": "了承（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "shitara-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "設楽町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "shitara-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "設楽町町営バス使用料徴収条例の一部を改正する条例について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "shitara-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "設楽町町営バス待合所条例の一部を改正する条例について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "shitara-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "設楽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "shitara-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和8年度設楽町一般会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "shitara-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和8年度設楽町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "shitara-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "陳情第4号",
-      "kind": "陳情",
-      "title": "介護報酬および障害福祉サービス等報酬の臨時改定にむけて国の意見書の採択を求める陳情",
-      "result": "採択（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "shitara-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "陳情第6号",
-      "kind": "陳情",
-      "title": "mRNAワクチン（レプリコンワクチン含む）接種事業中止の意見書の提出を求める陳情書",
-      "result": "聞き置く（聞き置く7・採択1）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "shitara-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "陳情第12号",
-      "kind": "陳情",
-      "title": "保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情",
-      "result": "趣旨採択（趣旨採択6・採択2）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "shitara-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "陳情第13号",
-      "kind": "陳情",
-      "title": "介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情",
-      "result": "採択（採択6・不採択2）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "shitara-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "発議第1号",
-      "kind": "発議",
-      "title": "介護報酬および障害福祉サービス等報酬の臨時改定を求める意見書",
-      "result": "原案可決（賛成7・反対1）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "shitara-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "発議第2号",
-      "kind": "発議",
-      "title": "介護・障害福祉職場の1人夜勤をなくし複数配置を基準とすることを求める意見書",
-      "result": "原案可決（賛成7・反対1）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "shitara-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の継続調査について",
-      "result": "決定",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "shitara-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "設楽ダム対策特別委員会の閉会中の継続調査について",
-      "result": "決定",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "shitara-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "選挙第1号",
-      "kind": "選挙",
-      "title": "北設広域事務組合議会議員の選任について",
-      "result": "当選",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "shitara-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "承認第3号",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "承認",
-      "title": "専決処分の承認について",
-      "result": "承認",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "title": "専決処分の承認（東栄町国民健康保険税条例の一部改正）",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "shitara-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度健全化判断比率及び資金不足比率について",
-      "result": "了承",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町特別会計条例の一部改正",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "shitara-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "同意第1号",
-      "kind": "同意",
-      "title": "設楽町教育委員会委員の任命につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町後期高齢者医療に関する条例の一部改正",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "shitara-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "同意第2号",
-      "kind": "同意",
-      "title": "設楽町固定資産評価審査委員会委員の選任につき同意を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町介護保険条例の一部改正",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "shitara-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第47号",
+      "id": "toei-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "設楽町段嶺財産区有財産の処分について",
-      "result": "撤回（承認第4号により撤回承認）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf",
+      "title": "東栄町学校給食費徴収条例の制定",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "shitara-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第48号",
+      "id": "toei-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "設楽町簡易水道事業の設置等に関する条例の一部を改正する条例について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "title": "東栄町指定金融機関の指定について",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "shitara-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第49号",
+      "id": "toei-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "設楽町下水道事業の設置等に関する条例の一部を改正する条例について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "title": "令和8年度東栄町国民健康保険特別会計補正予算（第1号）について",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "shitara-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第50号",
+      "id": "toei-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "設楽町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "title": "令和8年度東栄町診療所特別会計補正予算（第1号）について",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "shitara-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "議案第51号",
+      "id": "toei-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "令和8年度設楽町一般会計補正予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "title": "東栄町固定資産評価審査委員会委員の選任について",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "shitara-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "議案第52号",
+      "id": "toei-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "令和8年度設楽町国民健康保険特別会計予算（第2号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "title": "東栄町教育委員会委員の任命について",
+      "result": "全員賛成",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "shitara-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "令和8年度設楽町つぐ診療所特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "報告",
+      "title": "令和7年度東栄町一般会計繰越明許費繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "shitara-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "令和8年度設楽町田口財産区特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "報告",
+      "title": "令和7年度東栄町一般会計継続費繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "shitara-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和8年度設楽町名倉財産区特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "報告",
+      "title": "株式会社とうえいの経営状況について",
+      "result": "報告",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "shitara-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "令和8年度設楽町津具財産区特別会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "報告",
+      "title": "令和7年度東栄町農業集落排水事業特別会計繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "shitara-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和8年度設楽町簡易水道事業会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "報告",
+      "title": "令和7年度東栄町特定環境保全公共下水道事業特別会計継続費繰越計算書について",
+      "result": "報告",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "shitara-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "令和8年度設楽町下水道事業会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "陳情",
+      "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
+      "result": "不採択（全員不採択）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "shitara-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "陳情第15号",
-      "kind": "陳情",
-      "title": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書",
-      "result": "採択（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "損害賠償の額の確定について",
+      "result": "賛否が分かれた（詳細は公式サイトで未確認）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "shitara-r8-september-19",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度設楽町一般会計歳入歳出決算の認定について",
-      "result": "認定（賛成7・反対1）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度東栄町一般会計補正予算（第1号）について",
+      "result": "賛否が分かれた（詳細は公式サイトで未確認）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "shitara-r8-september-20",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度設楽町国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定（賛成7・反対1）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
+      "id": "toei-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町農業委員会委員の任命につき同意を求めることについて",
+      "result": "賛否が分かれた（詳細は公式サイトで未確認）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "shitara-r8-september-21",
+      "id": "toei-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度設楽町後期高齢者医療保険特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "shitara-r8-september-22",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度設楽町町営バス特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "shitara-r8-september-23",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度設楽町つぐ診療所特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "shitara-r8-september-24",
-      "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度設楽町田口財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "shitara-r8-september-25",
-      "session_id": "r8-september",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度設楽町段嶺財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "shitara-r8-september-26",
-      "session_id": "r8-september",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度設楽町名倉財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "shitara-r8-september-27",
-      "session_id": "r8-september",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和7年度設楽町津具財産区特別会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "shitara-r8-september-28",
-      "session_id": "r8-september",
-      "number_label": "認定第10号",
-      "kind": "認定",
-      "title": "令和7年度設楽町簡易水道事業会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "shitara-r8-september-29",
-      "session_id": "r8-september",
-      "number_label": "認定第11号",
-      "kind": "認定",
-      "title": "令和7年度設楽町下水道事業会計歳入歳出決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "shitara-r8-september-30",
-      "session_id": "r8-september",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "議案の撤回について",
-      "result": "承認",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "shitara-r8-september-31",
-      "session_id": "r8-september",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "shitara-r8-september-32",
-      "session_id": "r8-september",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議会運営委員会の閉会中の継続調査について",
-      "result": "決定",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "shitara-r8-september-33",
-      "session_id": "r8-september",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "設楽ダム対策特別委員会の閉会中の継続調査について",
-      "result": "決定",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "shitara-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第59号",
+      "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "title": "町道の路線廃止",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "toei-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "町道の路線認定",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "toei-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "愛知県市町村職員退職手当組合規約の変更",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "toei-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "toei-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町過疎地域持続的発展計画の策定",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "toei-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町子ども・子育て支援事業計画の変更",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "toei-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "防災・減災、国土強靱化の更なる推進のための予算確保に関する意見書（案）の提出",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "toei-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）の提出",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "toei-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度東栄町一般会計歳入歳出決算認定",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "toei-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度東栄町国民健康保険特別会計歳入歳出決算認定",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "toei-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度東栄町簡易水道事業特別会計歳入歳出決算認定",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "toei-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度東栄町特定環境保全公共下水道事業特別会計歳入歳出決算認定",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "toei-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度東栄町農業集落排水事業特別会計歳入歳出決算認定",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "toei-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "小型動力ポンプ付積載車物品の売買契約",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "toei-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "柿平橋橋梁補修工事（週休2日・余裕期間）請負契約",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "toei-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "東栄町国民健康保険東栄診療所施設整備費積立基金の設置管理処分に関する条例を廃止する条例",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "toei-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度東栄町国民健康保険特別会計補正予算（第2号）",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "toei-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度東栄町一般会計補正予算（第3号）",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "toei-r8-oct-extra-01",
+      "session_id": "r8-oct-extra",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度東栄町一般会計補正予算（第4号）について",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
+      "source_url": "https://www.town.toei.aichi.jp/5695.htm",
       "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "shitara-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "町道路線の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 2
-    },
-    {
-      "id": "shitara-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 3
-    },
-    {
-      "id": "shitara-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 4
-    },
-    {
-      "id": "shitara-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 5
-    },
-    {
-      "id": "shitara-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "北設広域事務組合規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 6
-    },
-    {
-      "id": "shitara-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "設楽町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 7
-    },
-    {
-      "id": "shitara-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "設楽町行政財産特別使用に係る使用料条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 8
-    },
-    {
-      "id": "shitara-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和8年度設楽町一般会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 9
-    },
-    {
-      "id": "shitara-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "令和8年度設楽町国民健康保険特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
-      "sort_order": 10
-    },
-    {
-      "id": "shitara-r8-december-11",
+      "id": "toei-r8-december-01",
       "session_id": "r8-december",
       "number_label": "議案第69号",
       "kind": "議案",
-      "title": "令和8年度設楽町簡易水道事業会計補正予算（第2号）",
+      "title": "東栄町犯罪被害者等支援条例の制定",
       "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx",
-      "source_is_pdf": false,
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "toei-r8-december-02",
+      "session_id": "r8-december",
+      "number_label": "議案第70号",
+      "kind": "議案",
+      "title": "東栄町職員給与条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "toei-r8-december-03",
+      "session_id": "r8-december",
+      "number_label": "議案第71号",
+      "kind": "議案",
+      "title": "特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "toei-r8-december-04",
+      "session_id": "r8-december",
+      "number_label": "議案第72号",
+      "kind": "議案",
+      "title": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "toei-r8-december-05",
+      "session_id": "r8-december",
+      "number_label": "議案第73号",
+      "kind": "議案",
+      "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "toei-r8-december-06",
+      "session_id": "r8-december",
+      "number_label": "議案第74号",
+      "kind": "議案",
+      "title": "東栄町消防団設置条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "toei-r8-december-07",
+      "session_id": "r8-december",
+      "number_label": "議案第75号",
+      "kind": "議案",
+      "title": "東栄町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "toei-r8-december-08",
+      "session_id": "r8-december",
+      "number_label": "議案第76号",
+      "kind": "議案",
+      "title": "東栄町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "toei-r8-december-09",
+      "session_id": "r8-december",
+      "number_label": "議案第77号",
+      "kind": "議案",
+      "title": "東栄町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "toei-r8-december-10",
+      "session_id": "r8-december",
+      "number_label": "議案第78号",
+      "kind": "議案",
+      "title": "北設広域事務組合規約の一部改正",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "toei-r8-december-11",
+      "session_id": "r8-december",
+      "number_label": "議案第79号",
+      "kind": "議案",
+      "title": "令和8年度東栄町一般会計補正予算（第6号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
       "sort_order": 11
+    },
+    {
+      "id": "toei-r8-december-12",
+      "session_id": "r8-december",
+      "number_label": "議案第80号",
+      "kind": "議案",
+      "title": "令和8年度東栄町国民健康保険特別会計補正予算（第3号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "toei-r8-december-13",
+      "session_id": "r8-december",
+      "number_label": "議案第81号",
+      "kind": "議案",
+      "title": "令和8年度東栄町診療所特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "toei-r8-december-14",
+      "session_id": "r8-december",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "令和8年度東栄町介護保険特別会計補正予算（第2号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "toei-r8-december-15",
+      "session_id": "r8-december",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "令和8年度東栄町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "toei-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "toei-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "toei-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "toei-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "諮問第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "toei-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "諮問第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "toei-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "教育に関する事務の管理及び執行の状況の点検及び評価について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "shitara-r8-june-01",
+      "bill_id": "toei-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分の承認について」（承認第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「専決処分の承認について」（承認第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「専決処分の承認（東栄町税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「専決処分の承認（東栄町税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-02",
+      "bill_id": "toei-r8-june-02",
       "level": "normal",
-      "summary": "「令和7年度設楽町一般会計繰越明許費繰越計算書について」（報告第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町一般会計繰越明許費繰越計算書について」（報告第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「専決処分の承認（東栄町国民健康保険税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「専決処分の承認（東栄町国民健康保険税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-03",
+      "bill_id": "toei-r8-june-03",
       "level": "normal",
-      "summary": "「令和7年度設楽町簡易水道事業会計予算繰越計算書について」（報告第3号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町簡易水道事業会計予算繰越計算書について」（報告第3号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町特別会計条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町特別会計条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-04",
+      "bill_id": "toei-r8-june-04",
       "level": "normal",
-      "summary": "「令和7年度設楽町下水道事業会計予算繰越計算書について」（報告第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町下水道事業会計予算繰越計算書について」（報告第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町後期高齢者医療に関する条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町後期高齢者医療に関する条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-05",
+      "bill_id": "toei-r8-june-05",
       "level": "normal",
-      "summary": "「設楽町新型インフルエンザ等対策行動計画の改定について」（報告第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町新型インフルエンザ等対策行動計画の改定について」（報告第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「了承（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町介護保険条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町介護保険条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-06",
+      "bill_id": "toei-r8-june-06",
       "level": "normal",
-      "summary": "「設楽町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第41号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」（議案第41号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町学校給食費徴収条例の制定」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町学校給食費徴収条例の制定」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-07",
+      "bill_id": "toei-r8-june-07",
       "level": "normal",
-      "summary": "「設楽町町営バス使用料徴収条例の一部を改正する条例について」（議案第42号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町町営バス使用料徴収条例の一部を改正する条例について」（議案第42号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町指定金融機関の指定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町指定金融機関の指定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-08",
+      "bill_id": "toei-r8-june-08",
       "level": "normal",
-      "summary": "「設楽町町営バス待合所条例の一部を改正する条例について」（議案第43号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町町営バス待合所条例の一部を改正する条例について」（議案第43号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和8年度東栄町国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-09",
+      "bill_id": "toei-r8-june-09",
       "level": "normal",
-      "summary": "「設楽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第44号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第44号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和8年度東栄町診療所特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町診療所特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-10",
+      "bill_id": "toei-r8-june-10",
       "level": "normal",
-      "summary": "「令和8年度設楽町一般会計補正予算（第1号）」（議案第45号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町一般会計補正予算（第1号）」（議案第45号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-11",
+      "bill_id": "toei-r8-june-11",
       "level": "normal",
-      "summary": "「令和8年度設楽町国民健康保険特別会計補正予算（第1号）」（議案第46号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町国民健康保険特別会計補正予算（第1号）」（議案第46号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「東栄町教育委員会委員の任命について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町教育委員会委員の任命について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-12",
+      "bill_id": "toei-r8-june-12",
       "level": "normal",
-      "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国の意見書の採択を求める陳情」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「介護報酬および障害福祉サービス等報酬の臨時改定にむけて国の意見書の採択を求める陳情」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和7年度東栄町一般会計繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町一般会計繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-13",
+      "bill_id": "toei-r8-june-13",
       "level": "normal",
-      "summary": "「mRNAワクチン（レプリコンワクチン含む）接種事業中止の意見書の提出を求める陳情書」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「聞き置く（聞き置く7・採択1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「mRNAワクチン（レプリコンワクチン含む）接種事業中止の意見書の提出を求める陳情書」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「聞き置く（聞き置く7・採択1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和7年度東栄町一般会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町一般会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-14",
+      "bill_id": "toei-r8-june-14",
       "level": "normal",
-      "summary": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第12号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「趣旨採択（趣旨採択6・採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「保育所職員の人材定着・確保のため保育士配置基準と公定価格を抜本的に改善し、離職しない保育職場の実現を求める意見書の提出を求める陳情」（陳情第12号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「趣旨採択（趣旨採択6・採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「株式会社とうえいの経営状況について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「株式会社とうえいの経営状況について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-15",
+      "bill_id": "toei-r8-june-15",
       "level": "normal",
-      "summary": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第13号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（採択6・不採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「介護・障害福祉職場の1人夜勤をなくし、複数配置を基準とすることを求める意見書の提出を求める陳情」（陳情第13号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「採択（採択6・不採択2）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和7年度東栄町農業集落排水事業特別会計繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町農業集落排水事業特別会計繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-16",
+      "bill_id": "toei-r8-june-16",
       "level": "normal",
-      "summary": "「介護報酬および障害福祉サービス等報酬の臨時改定を求める意見書」（発議第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「介護報酬および障害福祉サービス等報酬の臨時改定を求める意見書」（発議第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和7年度東栄町特定環境保全公共下水道事業特別会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町特定環境保全公共下水道事業特別会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-17",
+      "bill_id": "toei-r8-june-17",
       "level": "normal",
-      "summary": "「介護・障害福祉職場の1人夜勤をなくし複数配置を基準とすることを求める意見書」（発議第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「介護・障害福祉職場の1人夜勤をなくし複数配置を基準とすることを求める意見書」（発議第2号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「不採択（全員不採択）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「不採択（全員不採択）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-18",
+      "bill_id": "toei-r8-june-18",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「損害賠償の額の確定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「損害賠償の額の確定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-june-19",
+      "bill_id": "toei-r8-june-19",
       "level": "normal",
-      "summary": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5198.pdf"
+      "summary": "「令和8年度東栄町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-01",
+      "bill_id": "toei-r8-june-20",
       "level": "normal",
-      "summary": "「北設広域事務組合議会議員の選任について」（選挙第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「当選」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「北設広域事務組合議会議員の選任について」（選挙第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「当選」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-02",
+      "bill_id": "toei-r8-september-01",
       "level": "normal",
-      "summary": "「専決処分の承認について」（承認第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「専決処分の承認について」（承認第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「町道の路線廃止」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「町道の路線廃止」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-03",
+      "bill_id": "toei-r8-september-02",
       "level": "normal",
-      "summary": "「令和7年度健全化判断比率及び資金不足比率について」（報告第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「了承」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度健全化判断比率及び資金不足比率について」（報告第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「了承」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「町道の路線認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「町道の路線認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-04",
+      "bill_id": "toei-r8-september-03",
       "level": "normal",
-      "summary": "「設楽町教育委員会委員の任命につき同意を求めることについて」（同意第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町教育委員会委員の任命につき同意を求めることについて」（同意第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「愛知県市町村職員退職手当組合規約の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「愛知県市町村職員退職手当組合規約の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-05",
+      "bill_id": "toei-r8-september-04",
       "level": "normal",
-      "summary": "「設楽町固定資産評価審査委員会委員の選任につき同意を求めることについて」（同意第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町固定資産評価審査委員会委員の選任につき同意を求めることについて」（同意第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「同意」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町国民健康保険税条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町国民健康保険税条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-06",
+      "bill_id": "toei-r8-september-05",
       "level": "normal",
-      "summary": "「設楽町段嶺財産区有財産の処分について」（議案第47号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「撤回（承認第4号により撤回承認）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町段嶺財産区有財産の処分について」（議案第47号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「撤回（承認第4号により撤回承認）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf"
+      "summary": "「東栄町過疎地域持続的発展計画の策定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町過疎地域持続的発展計画の策定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-07",
+      "bill_id": "toei-r8-september-06",
       "level": "normal",
-      "summary": "「設楽町簡易水道事業の設置等に関する条例の一部を改正する条例について」（議案第48号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町簡易水道事業の設置等に関する条例の一部を改正する条例について」（議案第48号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町子ども・子育て支援事業計画の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町子ども・子育て支援事業計画の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-08",
+      "bill_id": "toei-r8-september-07",
       "level": "normal",
-      "summary": "「設楽町下水道事業の設置等に関する条例の一部を改正する条例について」（議案第49号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町下水道事業の設置等に関する条例の一部を改正する条例について」（議案第49号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「防災・減災、国土強靱化の更なる推進のための予算確保に関する意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「防災・減災、国土強靱化の更なる推進のための予算確保に関する意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-09",
+      "bill_id": "toei-r8-september-08",
       "level": "normal",
-      "summary": "「設楽町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第50号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第50号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-10",
+      "bill_id": "toei-r8-september-09",
       "level": "normal",
-      "summary": "「令和8年度設楽町一般会計補正予算（第2号）」（議案第51号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町一般会計補正予算（第2号）」（議案第51号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和7年度東栄町一般会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町一般会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-11",
+      "bill_id": "toei-r8-september-10",
       "level": "normal",
-      "summary": "「令和8年度設楽町国民健康保険特別会計予算（第2号）」（議案第52号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町国民健康保険特別会計予算（第2号）」（議案第52号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和7年度東栄町国民健康保険特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町国民健康保険特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-12",
+      "bill_id": "toei-r8-september-11",
       "level": "normal",
-      "summary": "「令和8年度設楽町つぐ診療所特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町つぐ診療所特別会計補正予算（第1号）」（議案第53号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和7年度東栄町簡易水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町簡易水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-13",
+      "bill_id": "toei-r8-september-12",
       "level": "normal",
-      "summary": "「令和8年度設楽町田口財産区特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町田口財産区特別会計補正予算（第1号）」（議案第54号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和7年度東栄町特定環境保全公共下水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町特定環境保全公共下水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-14",
+      "bill_id": "toei-r8-september-13",
       "level": "normal",
-      "summary": "「令和8年度設楽町名倉財産区特別会計補正予算（第1号）」（議案第55号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町名倉財産区特別会計補正予算（第1号）」（議案第55号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和7年度東栄町農業集落排水事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和7年度東栄町農業集落排水事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-15",
+      "bill_id": "toei-r8-september-14",
       "level": "normal",
-      "summary": "「令和8年度設楽町津具財産区特別会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町津具財産区特別会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「小型動力ポンプ付積載車物品の売買契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「小型動力ポンプ付積載車物品の売買契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-16",
+      "bill_id": "toei-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度設楽町簡易水道事業会計補正予算（第1号）」（議案第57号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町簡易水道事業会計補正予算（第1号）」（議案第57号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「柿平橋橋梁補修工事（週休2日・余裕期間）請負契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「柿平橋橋梁補修工事（週休2日・余裕期間）請負契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-17",
+      "bill_id": "toei-r8-september-16",
       "level": "normal",
-      "summary": "「令和8年度設楽町下水道事業会計補正予算（第1号）」（議案第58号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町下水道事業会計補正予算（第1号）」（議案第58号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町国民健康保険東栄診療所施設整備費積立基金の設置管理処分に関する条例を廃止する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町国民健康保険東栄診療所施設整備費積立基金の設置管理処分に関する条例を廃止する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-18",
+      "bill_id": "toei-r8-september-17",
       "level": "normal",
-      "summary": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第15号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第15号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和8年度東栄町国民健康保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町国民健康保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-19",
+      "bill_id": "toei-r8-september-18",
       "level": "normal",
-      "summary": "「令和7年度設楽町一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町一般会計歳入歳出決算の認定について」（認定第1号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和8年度東栄町一般会計補正予算（第3号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町一般会計補正予算（第3号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-20",
+      "bill_id": "toei-r8-oct-extra-01",
       "level": "normal",
-      "summary": "「令和7年度設楽町国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（賛成7・反対1）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和8年度東栄町一般会計補正予算（第4号）について」は、令和8年第3回議会臨時会（10月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町一般会計補正予算（第4号）について」は、令和8年第3回議会臨時会（10月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/5695.htm"
     },
     {
-      "bill_id": "shitara-r8-september-21",
+      "bill_id": "toei-r8-december-01",
       "level": "normal",
-      "summary": "「令和7年度設楽町後期高齢者医療保険特別会計歳入歳出決算の認定について」（認定第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町後期高齢者医療保険特別会計歳入歳出決算の認定について」（認定第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町犯罪被害者等支援条例の制定」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町犯罪被害者等支援条例の制定」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-22",
+      "bill_id": "toei-r8-december-02",
       "level": "normal",
-      "summary": "「令和7年度設楽町町営バス特別会計歳入歳出決算の認定について」（認定第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町町営バス特別会計歳入歳出決算の認定について」（認定第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町職員給与条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町職員給与条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-23",
+      "bill_id": "toei-r8-december-03",
       "level": "normal",
-      "summary": "「令和7年度設楽町つぐ診療所特別会計歳入歳出決算の認定について」（認定第5号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町つぐ診療所特別会計歳入歳出決算の認定について」（認定第5号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-24",
+      "bill_id": "toei-r8-december-04",
       "level": "normal",
-      "summary": "「令和7年度設楽町田口財産区特別会計歳入歳出決算の認定について」（認定第6号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町田口財産区特別会計歳入歳出決算の認定について」（認定第6号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-25",
+      "bill_id": "toei-r8-december-05",
       "level": "normal",
-      "summary": "「令和7年度設楽町段嶺財産区特別会計歳入歳出決算の認定について」（認定第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町段嶺財産区特別会計歳入歳出決算の認定について」（認定第7号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-26",
+      "bill_id": "toei-r8-december-06",
       "level": "normal",
-      "summary": "「令和7年度設楽町名倉財産区特別会計歳入歳出決算の認定について」（認定第8号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町名倉財産区特別会計歳入歳出決算の認定について」（認定第8号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町消防団設置条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町消防団設置条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-27",
+      "bill_id": "toei-r8-december-07",
       "level": "normal",
-      "summary": "「令和7年度設楽町津具財産区特別会計歳入歳出決算の認定について」（認定第9号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町津具財産区特別会計歳入歳出決算の認定について」（認定第9号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-28",
+      "bill_id": "toei-r8-december-08",
       "level": "normal",
-      "summary": "「令和7年度設楽町簡易水道事業会計歳入歳出決算の認定について」（認定第10号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町簡易水道事業会計歳入歳出決算の認定について」（認定第10号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-29",
+      "bill_id": "toei-r8-december-09",
       "level": "normal",
-      "summary": "「令和7年度設楽町下水道事業会計歳入歳出決算の認定について」（認定第11号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和7年度設楽町下水道事業会計歳入歳出決算の認定について」（認定第11号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「東栄町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「東栄町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-30",
+      "bill_id": "toei-r8-december-10",
       "level": "normal",
-      "summary": "「議案の撤回について」（承認第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「議案の撤回について」（承認第4号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「承認」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5514.pdf"
+      "summary": "「北設広域事務組合規約の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「北設広域事務組合規約の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-31",
+      "bill_id": "toei-r8-december-11",
       "level": "normal",
-      "summary": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）」（発議第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）」（発議第3号）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和8年度東栄町一般会計補正予算（第6号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町一般会計補正予算（第6号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-32",
+      "bill_id": "toei-r8-december-12",
       "level": "normal",
-      "summary": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「議会運営委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和8年度東栄町国民健康保険特別会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町国民健康保険特別会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-september-33",
+      "bill_id": "toei-r8-december-13",
       "level": "normal",
-      "summary": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽ダム対策特別委員会の閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（8〜9月）の公式資料に掲載されています。結果は「決定」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5428.pdf"
+      "summary": "「令和8年度東栄町診療所特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町診療所特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-01",
+      "bill_id": "toei-r8-december-14",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（議案第59号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」（議案第59号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「令和8年度東栄町介護保険特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町介護保険特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-02",
+      "bill_id": "toei-r8-december-15",
       "level": "normal",
-      "summary": "「町道路線の認定について」（議案第60号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「町道路線の認定について」（議案第60号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「令和8年度東栄町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「令和8年度東栄町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-03",
+      "bill_id": "toei-r8-december-16",
       "level": "normal",
-      "summary": "「指定管理者の指定について」（議案第61号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「指定管理者の指定について」（議案第61号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-04",
+      "bill_id": "toei-r8-december-17",
       "level": "normal",
-      "summary": "「指定管理者の指定について」（議案第62号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「指定管理者の指定について」（議案第62号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-05",
+      "bill_id": "toei-r8-december-18",
       "level": "normal",
-      "summary": "「指定管理者の指定について」（議案第63号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「指定管理者の指定について」（議案第63号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-06",
+      "bill_id": "toei-r8-december-19",
       "level": "normal",
-      "summary": "「北設広域事務組合規約の変更について」（議案第64号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「北設広域事務組合規約の変更について」（議案第64号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-07",
+      "bill_id": "toei-r8-december-20",
       "level": "normal",
-      "summary": "「設楽町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」（議案第65号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について」（議案第65号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     },
     {
-      "bill_id": "shitara-r8-december-08",
+      "bill_id": "toei-r8-december-21",
       "level": "normal",
-      "summary": "「設楽町行政財産特別使用に係る使用料条例の一部を改正する条例について」（議案第66号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「設楽町行政財産特別使用に係る使用料条例の一部を改正する条例について」（議案第66号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
-    },
-    {
-      "bill_id": "shitara-r8-december-09",
-      "level": "normal",
-      "summary": "「令和8年度設楽町一般会計補正予算（第3号）」（議案第67号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町一般会計補正予算（第3号）」（議案第67号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
-    },
-    {
-      "bill_id": "shitara-r8-december-10",
-      "level": "normal",
-      "summary": "「令和8年度設楽町国民健康保険特別会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町国民健康保険特別会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
-    },
-    {
-      "bill_id": "shitara-r8-december-11",
-      "level": "normal",
-      "summary": "「令和8年度設楽町簡易水道事業会計補正予算（第2号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "body": "「令和8年度設楽町簡易水道事業会計補正予算（第2号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（設楽町公式サイト）に基づきます。",
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5559.docx"
+      "summary": "「教育に関する事務の管理及び執行の状況の点検及び評価について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "body": "「教育に関する事務の管理及び執行の状況の点検及び評価について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "今泉吉人",
+      "member_name": "佐々木一也",
       "faction": null,
       "topics": [
-        "(1)メガソーラーの環境破壊について",
-        "(2)福祉施設の選挙権の行使について"
+        "指定管理者制度について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "田中邦利",
+      "member_name": "櫻井孝憲",
       "faction": null,
       "topics": [
-        "(1)今こそ平和行進の推進を／平和行政の取り組みについて",
-        "(2)町所有マイクロバスの車検切れ運行について"
+        "公共施設の維持管理のあり方と財政負担の最適化について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "加藤弘文",
+      "member_name": "岡田浩二",
       "faction": null,
       "topics": [
-        "(1)高齢者の社会参加に向けた支援について",
-        "(2)学校等の校外学習や部活動での移動手段について"
+        "町長給与引き下げと財源の使い道",
+        "東栄町国民健康保険東栄診療所施設整備費積立基金の設置、管理及び処分に関する条例について",
+        "旧東栄小学校校舎を活用する予定だった企業の進捗は"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "村松一徳",
+      "member_name": "浅尾もと子",
       "faction": null,
       "topics": [
-        "(1)防災・減災に関する対応について"
+        "町選管の信頼回復",
+        "違法な処分を反省し、働きやすい役場",
+        "投票所の削減の撤回を",
+        "野焼きへの対応"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "七原剛",
+      "member_name": "西谷賢治",
       "faction": null,
       "topics": [
-        "(1)きららの森ビジターセンターの整備について",
-        "(2)設楽町のサイバーセキュリティについて"
+        "災害時のトイレ対策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "原田直幸",
+      "member_name": "伊藤真千子",
       "faction": null,
       "topics": [
-        "(1)田口高校魅力化について",
-        "(2)上下水道事業の整備状況について"
+        "中学校の給食無償化と学びの保障"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5381.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-september",
-      "member_name": "田中邦利",
+      "member_name": "岡田浩二",
       "faction": null,
       "topics": [
-        "(1)低収入世帯への熱中症対策の支援について",
-        "(2)民間住宅の耐震化促進と避難所の改善について"
+        "持続可能な財政運営と中期財政見通し",
+        "公債費について",
+        "町民への説明責任について",
+        "今後の町政経営について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "村松一徳",
+      "member_name": "佐々木一也",
       "faction": null,
       "topics": [
-        "(1)防災・減災対応（災害時における避難所等の運営等）について"
+        "大規模地震時の避難所対応",
+        "要配慮者の避難",
+        "燃料の確保",
+        "復旧・復興活動"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "加藤弘文",
+      "member_name": "村本敏美",
       "faction": null,
       "topics": [
-        "(1)設楽町の予算編成並びに予算執行のあり方について",
-        "(2)設楽町の新たな防災対策について"
+        "公の施設の指定管理のあり方について",
+        "簡易水道事業について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "村松純次",
+      "member_name": "浅尾もと子",
       "faction": null,
       "topics": [
-        "(1)地域おこし協力隊、及びしたらワークス協同組合の現状とこれから"
+        "救急搬送の帰宅支援",
+        "地震から町民を守る災害対策",
+        "町民の投票権を守るために"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
+      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
       "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "原田直幸",
-      "faction": null,
-      "topics": [
-        "(1)令和８年度事業の現状と今後の展開について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5538.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "村松一徳",
-      "faction": null,
-      "topics": [
-        "(1)津具総合支所の行政サービスの見直しについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "七原剛",
-      "faction": null,
-      "topics": [
-        "(1)DX推進事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "今泉吉人",
-      "faction": null,
-      "topics": [
-        "(1)地区懇談会等に於ける住民の声について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "田中邦利",
-      "faction": null,
-      "topics": [
-        "(1)新城市民病院の存続と設楽町の対応について",
-        "(2)小学校統合と通学バスの確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "原田直幸",
-      "faction": null,
-      "topics": [
-        "(1)令和９年度の予算編成に向けた考え方について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/5558.docx",
-      "sort_order": 5
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "村松一徳",
+      "name": "岡田浩二",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     },
     {
       "seat_number": 2,
-      "name": "村松純次",
+      "name": "佐々木一也",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "浅尾もと子",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     },
     {
       "seat_number": 4,
-      "name": "七原剛",
+      "name": "櫻井孝憲",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     },
     {
       "seat_number": 5,
-      "name": "加藤弘文",
+      "name": "伊藤真千子",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     },
     {
       "seat_number": 6,
-      "name": "今泉吉人",
+      "name": "西谷賢治",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     },
     {
       "seat_number": 7,
-      "name": "山口伸彦",
-      "role": null,
+      "name": "村本敏美",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     },
     {
       "seat_number": 8,
-      "name": "田中邦利",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
-    },
-    {
-      "seat_number": 9,
-      "name": "原田直幸",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
-    },
-    {
-      "seat_number": 10,
-      "name": "金田敏行",
+      "name": "加藤彰男",
       "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
     }
   ]
 }

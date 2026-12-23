@@ -1,10 +1,10 @@
 {
-  "name": "みらい議会＠設楽町",
-  "short_name": "みらい議会＠設楽町",
+  "name": "みらい議会＠東栄町",
+  "short_name": "みらい議会＠東栄町",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#3a6e4e",
+  "theme_color": "#6e5a3a",
   "icons": [
     {
       "src": "/favicon.svg",
