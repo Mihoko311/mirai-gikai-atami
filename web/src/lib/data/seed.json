@@ -1,2002 +1,1249 @@
 {
-  "sessions": [
-    {
-      "id": "r8-april-extra",
-      "name": "令和8年第3回臨時会（4月）",
-      "kind": "臨時会",
-      "starts_on": "2026-04-24",
-      "ends_on": "2026-04-24",
-      "status": "held",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
-      "sort_order": 1,
-      "summary": "2026年4月24日に開かれ、議案等5件を審議しました。全件が同意・承認・原案可決でした。一般質問の有無は公式サイトで未確認です。"
-    },
-    {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-02",
-      "ends_on": "2026-06-23",
-      "status": "held",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "sort_order": 2,
-      "summary": "2026年6月2日から23日まで開かれ、議案等15件を議決しました。全件が答申・承認・原案可決で、否決・不認定・不採択はありませんでした。一般質問は14人で、答弁要旨は議会だより196号（2026年8月1日発行）掲載分ですが本文の転記がまだのため目視転記待ちです。"
-    },
-    {
-      "id": "r8-september",
-      "name": "令和8年第3回定例会（9月）",
-      "kind": "定例会",
-      "starts_on": "2026-08-28",
-      "ends_on": "2026-09-25",
-      "status": "held",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "sort_order": 3,
-      "summary": "2026年8月28日から9月25日まで開かれ、議案等18件を議決しました。令和7年度決算6件は全て認定され、否決・不認定・不採択はありませんでした。一般質問は15人で、答弁要旨は議会だより197号（2026年11月1日発行）掲載分ですが本文の転記がまだのため目視転記待ちです。"
-    },
-    {
-      "id": "r8-december",
-      "name": "令和8年第4回定例会（12月）",
-      "kind": "定例会",
-      "starts_on": "2026-12-01",
-      "ends_on": "2026-12-22",
-      "status": "held",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "sort_order": 4,
-      "summary": "2026年12月1日から22日まで開かれ、議案等33件を議決しました。審議結果は公表済みで、全件が同意・答申・原案可決でした。一般質問は15人で、答弁要旨は未確認のため通告段階です。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002822.html",
-      "sort_order": 5,
-      "summary": "開催予定です。日程・議案・一般質問者は公式サイトで未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "taketoyo-r8-april-extra-01",
-      "session_id": "r8-april-extra",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "武豊町固定資産評価員の選任について",
-      "result": "同意",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "taketoyo-r8-april-extra-02",
-      "session_id": "r8-april-extra",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて「武豊町税条例の一部を改正する条例」",
-      "result": "承認",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "taketoyo-r8-april-extra-03",
-      "session_id": "r8-april-extra",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて「武豊町都市計画税条例の一部を改正する条例」",
-      "result": "承認",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "taketoyo-r8-april-extra-04",
-      "session_id": "r8-april-extra",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて「武豊町国民健康保険税条例の一部を改正する条例」",
-      "result": "承認",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "taketoyo-r8-april-extra-05",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度武豊町一般会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "taketoyo-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "答申",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "taketoyo-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて「損害賠償の額の決定及び和解の専決処分について」",
-      "result": "承認",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "taketoyo-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度武豊町一般会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "taketoyo-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "武豊町税条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "taketoyo-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "武豊町消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "taketoyo-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "武豊町水道事業の設置等に関する条例及び武豊町下水道事業の設置等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "taketoyo-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "武豊町学校給食センター設置条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "taketoyo-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "新たに土地が生じたことの確認について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "taketoyo-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "公有水面の埋め立てに伴う字の区域の設定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "taketoyo-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "財産の取得（学校給食センター（新築）厨房用品）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "taketoyo-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "財産の取得（学校給食センター（新築）事務用品）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "taketoyo-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "財産の処分（小中学校教育用タブレット）について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "taketoyo-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "衣浦小学校南館校舎トイレ改修工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "taketoyo-r8-june-14",
-      "session_id": "r8-june",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "武豊町総合体育館第3競技場空調設備設置工事請負契約の締結について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "taketoyo-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議員派遣の件",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "taketoyo-r8-september-01",
-      "session_id": "r8-september",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "武豊町名誉町民の選定について",
-      "result": "同意",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "taketoyo-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "武豊町教育委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "taketoyo-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "令和8年度武豊町一般会計補正予算（第4号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "taketoyo-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "議案第63号",
-      "kind": "議案",
-      "title": "令和8年度武豊町国民健康保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "taketoyo-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "議案第64号",
-      "kind": "議案",
-      "title": "令和8年度武豊町後期高齢者医療特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "taketoyo-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "令和8年度武豊町介護保険事業特別会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "taketoyo-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和8年度武豊町水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "taketoyo-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和7年度武豊町水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "taketoyo-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "令和7年度武豊町下水道事業会計未処分利益剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "taketoyo-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度武豊町一般会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "taketoyo-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度武豊町国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "taketoyo-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度武豊町後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "taketoyo-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度武豊町介護保険事業特別会計歳入歳出決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "taketoyo-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度武豊町水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "taketoyo-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度武豊町下水道事業会計決算認定について",
-      "result": "認定",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "taketoyo-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "意見書第1号",
-      "kind": "意見書",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "taketoyo-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議員派遣の件",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "taketoyo-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "閉会中の継続調査について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "taketoyo-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "同意第7号",
-      "kind": "同意",
-      "title": "武豊町教育委員会の委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "taketoyo-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "答申",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "taketoyo-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "令和8年度武豊町一般会計補正予算（第5号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "taketoyo-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "令和8年度武豊町国民健康保険事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "taketoyo-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "令和8年度武豊町介護保険事業特別会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "taketoyo-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "令和8年度武豊町水道事業会計補正予算（第2号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "taketoyo-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "令和8年度武豊町下水道事業会計補正予算（第1号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "taketoyo-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "武豊町砂川会館の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "taketoyo-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "武豊町地域交流施設の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "taketoyo-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "武豊町公民館の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "taketoyo-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "武豊町総合体育館の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "taketoyo-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "武豊町屋内温水プールの設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "taketoyo-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "武豊町運動公園等の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "taketoyo-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "武豊町立学校施設の開放に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "taketoyo-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "武豊町民会館の設置及び管理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "taketoyo-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "武豊町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "taketoyo-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "武豊町長、副町長の給与に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "taketoyo-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "武豊町教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "taketoyo-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "議案第85号",
-      "kind": "議案",
-      "title": "武豊町職員の給与に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "taketoyo-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "議案第86号",
-      "kind": "議案",
-      "title": "武豊町一般職の任期付職員の採用に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "taketoyo-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "議案第87号",
-      "kind": "議案",
-      "title": "武豊町フルタイム会計年度任用職員の給与に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "taketoyo-r8-december-22",
-      "session_id": "r8-december",
-      "number_label": "議案第88号",
-      "kind": "議案",
-      "title": "武豊町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "taketoyo-r8-december-23",
-      "session_id": "r8-december",
-      "number_label": "議案第89号",
-      "kind": "議案",
-      "title": "武豊町部設置条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "taketoyo-r8-december-24",
-      "session_id": "r8-december",
-      "number_label": "議案第90号",
-      "kind": "議案",
-      "title": "武豊町廃棄物の減量及び処理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "taketoyo-r8-december-25",
-      "session_id": "r8-december",
-      "number_label": "議案第91号",
-      "kind": "議案",
-      "title": "武豊町立図書館の指定管理者の指定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "taketoyo-r8-december-26",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第5号",
-      "kind": "議員提出議案",
-      "title": "武豊町議会ハラスメント防止条例の制定について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "taketoyo-r8-december-27",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第6号",
-      "kind": "議員提出議案",
-      "title": "武豊町議会基本条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "taketoyo-r8-december-28",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第7号",
-      "kind": "議員提出議案",
-      "title": "武豊町議会議員の政治倫理に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "taketoyo-r8-december-29",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第8号",
-      "kind": "議員提出議案",
-      "title": "武豊町議会の個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "taketoyo-r8-december-30",
-      "session_id": "r8-december",
-      "number_label": "議員提出議案第9号",
-      "kind": "議員提出議案",
-      "title": "武豊町議会会議規則の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "taketoyo-r8-december-31",
-      "session_id": "r8-december",
-      "number_label": "議案第92号",
-      "kind": "議案",
-      "title": "令和8年度武豊町一般会計補正予算（第6号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "taketoyo-r8-december-32",
-      "session_id": "r8-december",
-      "number_label": "議案第93号",
-      "kind": "議案",
-      "title": "令和8年度武豊町水道事業会計補正予算（第3号）",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "taketoyo-r8-december-33",
-      "session_id": "r8-december",
-      "number_label": "番号なし",
-      "kind": "その他",
-      "title": "議員派遣の件",
-      "result": "原案可決",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "taketoyo-r8-april-extra-01",
-      "level": "normal",
-      "summary": "「武豊町固定資産評価員の選任について」（同意第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町固定資産評価員の選任について」（同意第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-april-extra-02",
-      "level": "normal",
-      "summary": "「専決処分の承認を求めることについて「武豊町税条例の一部を改正する条例」」（承認第2号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて「武豊町税条例の一部を改正する条例」」（承認第2号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-april-extra-03",
-      "level": "normal",
-      "summary": "「専決処分の承認を求めることについて「武豊町都市計画税条例の一部を改正する条例」」（承認第3号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて「武豊町都市計画税条例の一部を改正する条例」」（承認第3号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-april-extra-04",
-      "level": "normal",
-      "summary": "「専決処分の承認を求めることについて「武豊町国民健康保険税条例の一部を改正する条例」」（承認第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて「武豊町国民健康保険税条例の一部を改正する条例」」（承認第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-april-extra-05",
-      "level": "normal",
-      "summary": "「令和8年度武豊町一般会計補正予算（第1号）」（議案第49号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町一般会計補正予算（第1号）」（議案第49号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-01",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-02",
-      "level": "normal",
-      "summary": "「専決処分の承認を求めることについて「損害賠償の額の決定及び和解の専決処分について」」（承認第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて「損害賠償の額の決定及び和解の専決処分について」」（承認第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-03",
-      "level": "normal",
-      "summary": "「令和8年度武豊町一般会計補正予算（第2号）」（議案第50号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町一般会計補正予算（第2号）」（議案第50号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-04",
-      "level": "normal",
-      "summary": "「武豊町税条例の一部改正について」（議案第51号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町税条例の一部改正について」（議案第51号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-05",
-      "level": "normal",
-      "summary": "「武豊町消防団員等公務災害補償条例の一部改正について」（議案第52号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町消防団員等公務災害補償条例の一部改正について」（議案第52号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-06",
-      "level": "normal",
-      "summary": "「武豊町水道事業の設置等に関する条例及び武豊町下水道事業の設置等に関する条例の一部改正について」（議案第53号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町水道事業の設置等に関する条例及び武豊町下水道事業の設置等に関する条例の一部改正について」（議案第53号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-07",
-      "level": "normal",
-      "summary": "「武豊町学校給食センター設置条例の一部改正について」（議案第54号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町学校給食センター設置条例の一部改正について」（議案第54号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-08",
-      "level": "normal",
-      "summary": "「新たに土地が生じたことの確認について」（議案第55号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「新たに土地が生じたことの確認について」（議案第55号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-09",
-      "level": "normal",
-      "summary": "「公有水面の埋め立てに伴う字の区域の設定について」（議案第56号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「公有水面の埋め立てに伴う字の区域の設定について」（議案第56号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-10",
-      "level": "normal",
-      "summary": "「財産の取得（学校給食センター（新築）厨房用品）について」（議案第57号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「財産の取得（学校給食センター（新築）厨房用品）について」（議案第57号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-11",
-      "level": "normal",
-      "summary": "「財産の取得（学校給食センター（新築）事務用品）について」（議案第58号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「財産の取得（学校給食センター（新築）事務用品）について」（議案第58号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-12",
-      "level": "normal",
-      "summary": "「財産の処分（小中学校教育用タブレット）について」（議案第59号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「財産の処分（小中学校教育用タブレット）について」（議案第59号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-13",
-      "level": "normal",
-      "summary": "「衣浦小学校南館校舎トイレ改修工事請負契約の締結について」（議案第60号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「衣浦小学校南館校舎トイレ改修工事請負契約の締結について」（議案第60号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-14",
-      "level": "normal",
-      "summary": "「武豊町総合体育館第3競技場空調設備設置工事請負契約の締結について」（議案第61号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町総合体育館第3競技場空調設備設置工事請負契約の締結について」（議案第61号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-june-15",
-      "level": "normal",
-      "summary": "「議員派遣の件」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「議員派遣の件」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-01",
-      "level": "normal",
-      "summary": "「武豊町名誉町民の選定について」（同意第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町名誉町民の選定について」（同意第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-02",
-      "level": "normal",
-      "summary": "「武豊町教育委員会の委員の任命について」（同意第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町教育委員会の委員の任命について」（同意第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-03",
-      "level": "normal",
-      "summary": "「令和8年度武豊町一般会計補正予算（第4号）」（議案第62号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町一般会計補正予算（第4号）」（議案第62号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-04",
-      "level": "normal",
-      "summary": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-05",
-      "level": "normal",
-      "summary": "「令和8年度武豊町後期高齢者医療特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町後期高齢者医療特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-06",
-      "level": "normal",
-      "summary": "「令和8年度武豊町介護保険事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町介護保険事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-07",
-      "level": "normal",
-      "summary": "「令和8年度武豊町水道事業会計補正予算（第1号）」（議案第66号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町水道事業会計補正予算（第1号）」（議案第66号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-08",
-      "level": "normal",
-      "summary": "「令和7年度武豊町水道事業会計未処分利益剰余金の処分について」（議案第67号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町水道事業会計未処分利益剰余金の処分について」（議案第67号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-09",
-      "level": "normal",
-      "summary": "「令和7年度武豊町下水道事業会計未処分利益剰余金の処分について」（議案第68号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町下水道事業会計未処分利益剰余金の処分について」（議案第68号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-10",
-      "level": "normal",
-      "summary": "「令和7年度武豊町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-11",
-      "level": "normal",
-      "summary": "「令和7年度武豊町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-12",
-      "level": "normal",
-      "summary": "「令和7年度武豊町後期高齢者医療特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町後期高齢者医療特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-13",
-      "level": "normal",
-      "summary": "「令和7年度武豊町介護保険事業特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町介護保険事業特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-14",
-      "level": "normal",
-      "summary": "「令和7年度武豊町水道事業会計決算認定について」（認定第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町水道事業会計決算認定について」（認定第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-15",
-      "level": "normal",
-      "summary": "「令和7年度武豊町下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和7年度武豊町下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-16",
-      "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-17",
-      "level": "normal",
-      "summary": "「議員派遣の件」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「議員派遣の件」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-september-18",
-      "level": "normal",
-      "summary": "「閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-01",
-      "level": "normal",
-      "summary": "「武豊町教育委員会の委員の任命について」（同意第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町教育委員会の委員の任命について」（同意第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-02",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」（諮問第2号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」（諮問第2号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-03",
-      "level": "normal",
-      "summary": "「令和8年度武豊町一般会計補正予算（第5号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町一般会計補正予算（第5号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-04",
-      "level": "normal",
-      "summary": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-05",
-      "level": "normal",
-      "summary": "「令和8年度武豊町介護保険事業特別会計補正予算（第2号）」（議案第71号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町介護保険事業特別会計補正予算（第2号）」（議案第71号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-06",
-      "level": "normal",
-      "summary": "「令和8年度武豊町水道事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町水道事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-07",
-      "level": "normal",
-      "summary": "「令和8年度武豊町下水道事業会計補正予算（第1号）」（議案第73号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町下水道事業会計補正予算（第1号）」（議案第73号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-08",
-      "level": "normal",
-      "summary": "「武豊町砂川会館の設置及び管理に関する条例の一部改正について」（議案第74号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町砂川会館の設置及び管理に関する条例の一部改正について」（議案第74号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-09",
-      "level": "normal",
-      "summary": "「武豊町地域交流施設の設置及び管理に関する条例の一部改正について」（議案第75号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町地域交流施設の設置及び管理に関する条例の一部改正について」（議案第75号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-10",
-      "level": "normal",
-      "summary": "「武豊町公民館の設置及び管理に関する条例の一部改正について」（議案第76号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町公民館の設置及び管理に関する条例の一部改正について」（議案第76号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-11",
-      "level": "normal",
-      "summary": "「武豊町総合体育館の設置及び管理に関する条例の一部改正について」（議案第77号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町総合体育館の設置及び管理に関する条例の一部改正について」（議案第77号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-12",
-      "level": "normal",
-      "summary": "「武豊町屋内温水プールの設置及び管理に関する条例の一部改正について」（議案第78号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町屋内温水プールの設置及び管理に関する条例の一部改正について」（議案第78号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-13",
-      "level": "normal",
-      "summary": "「武豊町運動公園等の設置及び管理に関する条例の一部改正について」（議案第79号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町運動公園等の設置及び管理に関する条例の一部改正について」（議案第79号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-14",
-      "level": "normal",
-      "summary": "「武豊町立学校施設の開放に関する条例の一部改正について」（議案第80号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町立学校施設の開放に関する条例の一部改正について」（議案第80号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-15",
-      "level": "normal",
-      "summary": "「武豊町民会館の設置及び管理に関する条例の一部改正について」（議案第81号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町民会館の設置及び管理に関する条例の一部改正について」（議案第81号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-16",
-      "level": "normal",
-      "summary": "「武豊町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第82号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第82号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-17",
-      "level": "normal",
-      "summary": "「武豊町長、副町長の給与に関する条例の一部改正について」（議案第83号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町長、副町長の給与に関する条例の一部改正について」（議案第83号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-18",
-      "level": "normal",
-      "summary": "「武豊町教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部改正について」（議案第84号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部改正について」（議案第84号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-19",
-      "level": "normal",
-      "summary": "「武豊町職員の給与に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町職員の給与に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-20",
-      "level": "normal",
-      "summary": "「武豊町一般職の任期付職員の採用に関する条例の一部改正について」（議案第86号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町一般職の任期付職員の採用に関する条例の一部改正について」（議案第86号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-21",
-      "level": "normal",
-      "summary": "「武豊町フルタイム会計年度任用職員の給与に関する条例の一部改正について」（議案第87号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町フルタイム会計年度任用職員の給与に関する条例の一部改正について」（議案第87号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-22",
-      "level": "normal",
-      "summary": "「武豊町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第88号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第88号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-23",
-      "level": "normal",
-      "summary": "「武豊町部設置条例の一部改正について」（議案第89号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町部設置条例の一部改正について」（議案第89号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-24",
-      "level": "normal",
-      "summary": "「武豊町廃棄物の減量及び処理に関する条例の一部改正について」（議案第90号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町廃棄物の減量及び処理に関する条例の一部改正について」（議案第90号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-25",
-      "level": "normal",
-      "summary": "「武豊町立図書館の指定管理者の指定について」（議案第91号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町立図書館の指定管理者の指定について」（議案第91号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-26",
-      "level": "normal",
-      "summary": "「武豊町議会ハラスメント防止条例の制定について」（議員提出議案第5号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町議会ハラスメント防止条例の制定について」（議員提出議案第5号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-27",
-      "level": "normal",
-      "summary": "「武豊町議会基本条例の一部改正について」（議員提出議案第6号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町議会基本条例の一部改正について」（議員提出議案第6号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-28",
-      "level": "normal",
-      "summary": "「武豊町議会議員の政治倫理に関する条例の一部改正について」（議員提出議案第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町議会議員の政治倫理に関する条例の一部改正について」（議員提出議案第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-29",
-      "level": "normal",
-      "summary": "「武豊町議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第8号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第8号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-30",
-      "level": "normal",
-      "summary": "「武豊町議会会議規則の一部改正について」（議員提出議案第9号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「武豊町議会会議規則の一部改正について」（議員提出議案第9号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-31",
-      "level": "normal",
-      "summary": "「令和8年度武豊町一般会計補正予算（第6号）」（議案第92号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町一般会計補正予算（第6号）」（議案第92号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-32",
-      "level": "normal",
-      "summary": "「令和8年度武豊町水道事業会計補正予算（第3号）」（議案第93号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「令和8年度武豊町水道事業会計補正予算（第3号）」（議案第93号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    },
-    {
-      "bill_id": "taketoyo-r8-december-33",
-      "level": "normal",
-      "summary": "「議員派遣の件」（番号なし）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "body": "「議員派遣の件」（番号なし）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
-      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "谷川健一郎",
-      "faction": "あさひ",
-      "topics": [
-        "公共施設再編について",
-        "三井家住宅について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "南賢治",
-      "faction": "政和クラブ",
-      "topics": [
-        "民間木造住宅等耐震改修費補助金について",
-        "ポイ捨てゴミの現状と不法投棄場所の改善について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "福本貴久",
-      "faction": "たけとよ",
-      "topics": [
-        "道路整備促進と広域交通ネットワークの強化について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "青木信哉",
-      "faction": "きずな",
-      "topics": [
-        "企業誘致と産業基盤整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "甲斐百合子",
-      "faction": "公明党議員団",
-      "topics": [
-        "認知症施策について",
-        "やすらぎの森墓園について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "鳥居美和",
-      "faction": null,
-      "topics": [
-        "災害関連死を防ぐ取り組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "石川喜次",
-      "faction": null,
-      "topics": [
-        "本町の公民連携について",
-        "観光振興政策と地域の活性化について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "本村強",
-      "faction": null,
-      "topics": [
-        "イラン情勢による原油輸入の停滞等による各種影響について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "久野勇",
-      "faction": null,
-      "topics": [
-        "区活動を継続する為には"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "石原壽朗",
-      "faction": null,
-      "topics": [
-        "改正道路交通法（青切符制度）について",
-        "防犯力の一層の強化に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "鈴木絢賀",
-      "faction": null,
-      "topics": [
-        "妊婦のための支援給付について",
-        "夏季の酷暑対策と、子供たちが安心して過ごせる居場所の確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "梶田進",
-      "faction": null,
-      "topics": [
-        "地球温暖化問題について",
-        "学校の開放運動施設におけるトイレの整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "松本万之",
-      "faction": null,
-      "topics": [
-        "CCNCプールたけとよの状況にについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "櫻井雅美",
-      "faction": null,
-      "topics": [
-        "新教育大綱・指針における「安全と個の尊重、子どもの権利保障」の実効性について",
-        "子どもの権利の全庁的な周知と「子ども条例」制定に向けたプロセスの進捗について",
-        "選挙環境の最適化と有権者への情報発信の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "石川喜次",
-      "faction": "あさひ",
-      "topics": [
-        "公共交流拠点整備事業について",
-        "保育園の熱中症対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "久野勇",
-      "faction": "たけとよ",
-      "topics": [
-        "AEDの使用実績と今後の課題"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "鈴木一也",
-      "faction": "きずな",
-      "topics": [
-        "武豊町役場新庁舎建設について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "鳥居美和",
-      "faction": "公明党議員団",
-      "topics": [
-        "住民目線の行政窓口改革について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "南賢治",
-      "faction": "政和クラブ",
-      "topics": [
-        "中央公園や施設の有意義な活用について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "松本万之",
-      "faction": null,
-      "topics": [
-        "アスパ製造作業の今後について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "福本貴久",
-      "faction": null,
-      "topics": [
-        "役場における労働安全衛生体制などについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "本村強",
-      "faction": null,
-      "topics": [
-        "学校教室の照明器具照度とLED化工事のスケジュールについて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "櫻井雅美",
-      "faction": null,
-      "topics": [
-        "被災時における届出避難所制度の導入と民間事業所のBCP連動について",
-        "すべてのこどもの学びの保障と個別最適化の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "甲斐百合子",
-      "faction": null,
-      "topics": [
-        "高齢者の見守り支援について",
-        "帯状疱疹ワクチンの接種機会の確保について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "石原壽朗",
-      "faction": null,
-      "topics": [
-        "本町各種計画の進捗状況について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "谷川健一郎",
-      "faction": null,
-      "topics": [
-        "区が担う地域機能の維持について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "梶田進",
-      "faction": null,
-      "topics": [
-        "散策路整備について",
-        "町民税減税について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "鈴木絢賀",
-      "faction": null,
-      "topics": [
-        "改正地方自治法の施行を踏まえた武豊町の「自律的な防災体制」と「サイバーセキュリティ対策」について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-september",
-      "member_name": "青木信哉",
-      "faction": null,
-      "topics": [
-        "南海トラフ地震における被害想定と武豊町避難所運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
-      "sort_order": 15
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "鈴木絢賀",
-      "faction": "あさひ",
-      "topics": [
-        "次世代につなぐ武豊町の将来像と、その実現に向けたまちづくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "青木信哉",
-      "faction": "きずな",
-      "topics": [
-        "町民税5％減税について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "甲斐百合子",
-      "faction": "公明党議員団",
-      "topics": [
-        "小中学校におけるこどもの相談窓口と校内教育支援センターの活用について",
-        "夏休みを中心としたこどもの居場所づくりについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "南賢治",
-      "faction": "政和クラブ",
-      "topics": [
-        "「区への未加入を止めるには」について",
-        "道路脇及び民地の草刈りについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "福本貴久",
-      "faction": "たけとよ",
-      "topics": [
-        "令和9年度予算編成方針について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "石川喜次",
-      "faction": null,
-      "topics": [
-        "持続可能な行財政運営について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "久野勇",
-      "faction": null,
-      "topics": [
-        "地域計画を踏まえた持続可能な農業の推進について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "鳥居美和",
-      "faction": null,
-      "topics": [
-        "誰一人取り残さない防災対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "本村強",
-      "faction": null,
-      "topics": [
-        "「中学校給食費の無償化」について",
-        "令和9年度予算編成方針について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "松本万之",
-      "faction": null,
-      "topics": [
-        "南海トラフ地震に対しての今後のさらなる取り組みは"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "鈴木一也",
-      "faction": null,
-      "topics": [
-        "地域クラブ活動について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "石原壽朗",
-      "faction": null,
-      "topics": [
-        "南海トラフ巨大地震等を見据えた防災・減災対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "櫻井雅美",
-      "faction": null,
-      "topics": [
-        "子どもの権利と尊厳を守る監察室の役割と対応体制について",
-        "災害時に妊産婦・子どもとその家族を守る体制について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "谷川健一郎",
-      "faction": null,
-      "topics": [
-        "公園施設の整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "梶田進",
-      "faction": null,
-      "topics": [
-        "保護者負担軽減について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
-      "sort_order": 15
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "櫻井雅美",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "梶田進",
-      "role": null,
-      "faction": "たけとよ",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "鳥居美和",
-      "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "甲斐百合子",
-      "role": null,
-      "faction": "たけとよ",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "石川喜次",
-      "role": "副議長",
-      "faction": "新政会",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "谷川健一郎",
-      "role": null,
-      "faction": "新政会",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "石原壽朗",
-      "role": null,
-      "faction": "新政会",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "鈴木絢賀",
-      "role": null,
-      "faction": "たけとよ",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 9,
-      "name": "南賢治",
-      "role": null,
-      "faction": "たけとよ",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 10,
-      "name": "石川よしはる",
-      "role": "議長",
-      "faction": "たけとよ",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 11,
-      "name": "本村強",
-      "role": null,
-      "faction": "日本共産党武豊町会議員団",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 12,
-      "name": "松本万之",
-      "role": null,
-      "faction": "みらい",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 13,
-      "name": "福本貴久",
-      "role": null,
-      "faction": "みらい",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 14,
-      "name": "久野勇",
-      "role": null,
-      "faction": "たけとよ",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 15,
-      "name": "鈴木一也",
-      "role": null,
-      "faction": "新政会",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    },
-    {
-      "seat_number": 16,
-      "name": "青木信哉",
-      "role": null,
-      "faction": "新政会",
-      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-june",
+   "name": "令和8年第2回定例会（6月）",
+   "kind": "定例会",
+   "starts_on": "2026-06-03",
+   "ends_on": "2026-06-24",
+   "status": "held",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "sort_order": 1,
+   "summary": "2026年6月3日から6月24日まで開かれ、議案等18件と陳情8件を審議しました。全議案が承認・可決され、陳情8件は全て不採択でした。一般質問は6人の議員が行いました。議会だより201号のあらまし形式のため、一部議案の番号・件名は公式サイトで未確認です。"
+  },
+  {
+   "id": "r8-september",
+   "name": "令和8年第3回定例会（9月）",
+   "kind": "定例会",
+   "starts_on": "2026-08-28",
+   "ends_on": "2026-09-25",
+   "status": "held",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "sort_order": 2,
+   "summary": "2026年8月28日から9月25日まで開かれ、議案等18件と陳情1件を審議しました。全議案が承認・認定・可決され、陳情1件は採択されました。一般質問は6人の議員が行いました。議会だより202号のあらまし形式のため、一部議案の番号・件名は公式サイトで未確認です。"
+  },
+  {
+   "id": "r8-december",
+   "name": "令和8年第4回定例会（12月）",
+   "kind": "定例会",
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-22",
+   "status": "held",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 3,
+   "summary": "2026年12月1日から12月22日まで開かれ、一般質問は10人の議員が行いました（通告段階）。議案名と審議結果は、2026年12月23日時点で公式サイトで公表を確認できず未公表です。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年第1回定例会（3月）",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/25855.html",
+   "sort_order": 4,
+   "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "kota-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "報告（番号未確認）",
+   "kind": "報告",
+   "title": "令和7年度幸田町一般会計繰越明許費繰越計算書について",
+   "result": "報告",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kota-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "承認（番号未確認）",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（幸田町税条例等の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kota-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "承認（番号未確認）",
+   "kind": "承認",
+   "title": "専決処分の承認を求めることについて（件名は公式サイトで未確認）",
+   "result": "承認",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kota-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "人事（番号未確認）",
+   "kind": "人事",
+   "title": "副町長の選任について（志賀勝宏氏）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kota-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "人事（番号未確認）",
+   "kind": "人事",
+   "title": "農業委員会の委員の任命について（14人）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kota-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "第35号議案",
+   "kind": "議案",
+   "title": "幸田町税条例の一部改正について",
+   "result": "可決（賛成14・反対1）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kota-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "条例の一部改正について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kota-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "条例の一部改正について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kota-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "条例の一部改正について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kota-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "財産の取得について（タブレット端末及び附属品一式）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kota-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "財産の取得について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kota-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "財産の取得について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kota-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "財産の取得について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kota-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "令和8年度幸田町一般会計補正予算（第1号）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kota-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "補正予算について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "kota-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "議員提出議案（番号未確認）",
+   "kind": "議員提出議案",
+   "title": "議会改革推進特別委員会の設置について",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "kota-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "幸田町消防団員等公務災害補償条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "kota-r8-june-18",
+   "session_id": "r8-june",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "令和8年度幸田町一般会計補正予算（第2号）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "kota-r8-june-19",
+   "session_id": "r8-june",
+   "number_label": "陳情第2号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  },
+  {
+   "id": "kota-r8-june-20",
+   "session_id": "r8-june",
+   "number_label": "陳情第3号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 20
+  },
+  {
+   "id": "kota-r8-june-21",
+   "session_id": "r8-june",
+   "number_label": "陳情第4号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 21
+  },
+  {
+   "id": "kota-r8-june-22",
+   "session_id": "r8-june",
+   "number_label": "陳情第5号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 22
+  },
+  {
+   "id": "kota-r8-june-23",
+   "session_id": "r8-june",
+   "number_label": "陳情第6号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 23
+  },
+  {
+   "id": "kota-r8-june-24",
+   "session_id": "r8-june",
+   "number_label": "陳情第8号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "kota-r8-june-25",
+   "session_id": "r8-june",
+   "number_label": "陳情第9号",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "不採択（賛成1・反対14）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
+  },
+  {
+   "id": "kota-r8-june-26",
+   "session_id": "r8-june",
+   "number_label": "陳情第7号",
+   "kind": "陳情",
+   "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
+   "result": "不採択（賛成2・反対13）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+   "source_is_pdf": true,
+   "sort_order": 26
+  },
+  {
+   "id": "kota-r8-september-01",
+   "session_id": "r8-september",
+   "number_label": "報告（番号未確認）",
+   "kind": "報告",
+   "title": "健全化判断比率等について",
+   "result": "報告",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "kota-r8-september-02",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "人事",
+   "title": "幸田町固定資産評価審査委員会の委員の選任について（坂本幹也氏）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "kota-r8-september-03",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "幸田町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "kota-r8-september-04",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "条例の一部改正について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "kota-r8-september-05",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "財産の取得について（庁用バス40号車）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "kota-r8-september-06",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "工事の請負契約について（庁舎エレベーター更新工事）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "kota-r8-september-07",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "令和8年度幸田町一般会計補正予算（第3号）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "kota-r8-september-08",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "補正予算について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 8
+  },
+  {
+   "id": "kota-r8-september-09",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "補正予算について（件名は公式サイトで未確認）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 9
+  },
+  {
+   "id": "kota-r8-september-10",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町一般会計歳入歳出決算認定について",
+   "result": "認定（賛成13・反対1）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 10
+  },
+  {
+   "id": "kota-r8-september-11",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町土地取得特別会計決算認定について",
+   "result": "認定（全員賛成）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 11
+  },
+  {
+   "id": "kota-r8-september-12",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町国民健康保険特別会計決算認定について",
+   "result": "認定（賛成13・反対1）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 12
+  },
+  {
+   "id": "kota-r8-september-13",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町後期高齢者医療特別会計決算認定について",
+   "result": "認定（賛成13・反対1）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 13
+  },
+  {
+   "id": "kota-r8-september-14",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町介護保険特別会計決算認定について",
+   "result": "認定（賛成13・反対1）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 14
+  },
+  {
+   "id": "kota-r8-september-15",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町水道事業会計決算認定について",
+   "result": "可決及び認定（全員賛成）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 15
+  },
+  {
+   "id": "kota-r8-september-16",
+   "session_id": "r8-september",
+   "number_label": "認定（番号未確認）",
+   "kind": "認定",
+   "title": "令和7年度幸田町下水道事業会計決算認定について",
+   "result": "可決及び認定（全員賛成）",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf",
+   "source_is_pdf": true,
+   "sort_order": 16
+  },
+  {
+   "id": "kota-r8-september-17",
+   "session_id": "r8-september",
+   "number_label": "議員提出議案（番号未確認）",
+   "kind": "議員提出議案",
+   "title": "新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 17
+  },
+  {
+   "id": "kota-r8-september-18",
+   "session_id": "r8-september",
+   "number_label": "議案（番号未確認）",
+   "kind": "議案",
+   "title": "令和8年度幸田町一般会計補正予算（第4号）",
+   "result": "可決",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 18
+  },
+  {
+   "id": "kota-r8-september-19",
+   "session_id": "r8-september",
+   "number_label": "陳情（番号未確認）",
+   "kind": "陳情",
+   "title": "陳情（件名は公式サイトで未確認）",
+   "result": "採択",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf",
+   "source_is_pdf": true,
+   "sort_order": 19
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "kota-r8-june-01",
+   "level": "normal",
+   "summary": "「令和7年度幸田町一般会計繰越明許費繰越計算書について」（報告（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町一般会計繰越明許費繰越計算書について」（報告（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-02",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（幸田町税条例等の一部を改正する条例）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（幸田町税条例等の一部を改正する条例）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-03",
+   "level": "normal",
+   "summary": "「専決処分の承認を求めることについて（件名は公式サイトで未確認）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「専決処分の承認を求めることについて（件名は公式サイトで未確認）」（承認（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「承認」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-04",
+   "level": "normal",
+   "summary": "「副町長の選任について（志賀勝宏氏）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「副町長の選任について（志賀勝宏氏）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-05",
+   "level": "normal",
+   "summary": "「農業委員会の委員の任命について（14人）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「農業委員会の委員の任命について（14人）」（人事（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-06",
+   "level": "normal",
+   "summary": "「幸田町税条例の一部改正について」（第35号議案）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決（賛成14・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「幸田町税条例の一部改正について」（第35号議案）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決（賛成14・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-07",
+   "level": "normal",
+   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-08",
+   "level": "normal",
+   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-09",
+   "level": "normal",
+   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-10",
+   "level": "normal",
+   "summary": "「財産の取得について（タブレット端末及び附属品一式）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「財産の取得について（タブレット端末及び附属品一式）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-11",
+   "level": "normal",
+   "summary": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-12",
+   "level": "normal",
+   "summary": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-13",
+   "level": "normal",
+   "summary": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「財産の取得について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-14",
+   "level": "normal",
+   "summary": "「令和8年度幸田町一般会計補正予算（第1号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和8年度幸田町一般会計補正予算（第1号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-15",
+   "level": "normal",
+   "summary": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-16",
+   "level": "normal",
+   "summary": "「議会改革推進特別委員会の設置について」（議員提出議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「議会改革推進特別委員会の設置について」（議員提出議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-17",
+   "level": "normal",
+   "summary": "「幸田町消防団員等公務災害補償条例の一部改正について」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「幸田町消防団員等公務災害補償条例の一部改正について」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-18",
+   "level": "normal",
+   "summary": "「令和8年度幸田町一般会計補正予算（第2号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和8年度幸田町一般会計補正予算（第2号）」（議案（番号未確認））は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-19",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第2号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第2号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-20",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第3号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第3号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-21",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第4号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-22",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第5号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第5号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-23",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第6号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-24",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第8号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第8号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-25",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情第9号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情第9号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成1・反対14）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-june-26",
+   "level": "normal",
+   "summary": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第7号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成2・反対13）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情」（陳情第7号）は、令和8年第2回定例会（6月）の公式資料（議会だより）に掲載されています。結果は「不採択（賛成2・反対13）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-01",
+   "level": "normal",
+   "summary": "「健全化判断比率等について」（報告（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「健全化判断比率等について」（報告（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「報告」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-02",
+   "level": "normal",
+   "summary": "「幸田町固定資産評価審査委員会の委員の選任について（坂本幹也氏）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「幸田町固定資産評価審査委員会の委員の選任について（坂本幹也氏）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-03",
+   "level": "normal",
+   "summary": "「幸田町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「幸田町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-04",
+   "level": "normal",
+   "summary": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「条例の一部改正について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-05",
+   "level": "normal",
+   "summary": "「財産の取得について（庁用バス40号車）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「財産の取得について（庁用バス40号車）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-06",
+   "level": "normal",
+   "summary": "「工事の請負契約について（庁舎エレベーター更新工事）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「工事の請負契約について（庁舎エレベーター更新工事）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-07",
+   "level": "normal",
+   "summary": "「令和8年度幸田町一般会計補正予算（第3号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和8年度幸田町一般会計補正予算（第3号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-08",
+   "level": "normal",
+   "summary": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-09",
+   "level": "normal",
+   "summary": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「補正予算について（件名は公式サイトで未確認）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-10",
+   "level": "normal",
+   "summary": "「令和7年度幸田町一般会計歳入歳出決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町一般会計歳入歳出決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-11",
+   "level": "normal",
+   "summary": "「令和7年度幸田町土地取得特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町土地取得特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-12",
+   "level": "normal",
+   "summary": "「令和7年度幸田町国民健康保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町国民健康保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-13",
+   "level": "normal",
+   "summary": "「令和7年度幸田町後期高齢者医療特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町後期高齢者医療特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-14",
+   "level": "normal",
+   "summary": "「令和7年度幸田町介護保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町介護保険特別会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「認定（賛成13・反対1）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-15",
+   "level": "normal",
+   "summary": "「令和7年度幸田町水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-16",
+   "level": "normal",
+   "summary": "「令和7年度幸田町下水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和7年度幸田町下水道事業会計決算認定について」（認定（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決及び認定（全員賛成）」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19866.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-17",
+   "level": "normal",
+   "summary": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議員提出議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について」（議員提出議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-18",
+   "level": "normal",
+   "summary": "「令和8年度幸田町一般会計補正予算（第4号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「令和8年度幸田町一般会計補正予算（第4号）」（議案（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「可決」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  },
+  {
+   "bill_id": "kota-r8-september-19",
+   "level": "normal",
+   "summary": "「陳情（件名は公式サイトで未確認）」（陳情（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「採択」です。公式資料（幸田町公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式サイトで未確認）」（陳情（番号未確認））は、令和8年第3回定例会（9月）の公式資料（議会だより）に掲載されています。結果は「採択」です。公式資料（幸田町公式サイト）に基づきます。",
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19867.pdf"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "鈴木久夫",
+   "faction": "幸風会",
+   "topics": [
+    "水道事業の広域化は、値上げの懸念"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19407.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "岩本知帆",
+   "faction": null,
+   "topics": [
+    "学校だけで抱え込まない連携体制は"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19407.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "藤本和美",
+   "faction": null,
+   "topics": [
+    "全庁的に収納を管理する専門の課を"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19407.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "田境毅",
+   "faction": null,
+   "topics": [
+    "地域避難所は通信環境整備等が必要"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19408.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "丸山千代子",
+   "faction": null,
+   "topics": [
+    "町民プールの在り方と継続は"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19408.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "都築幸夫",
+   "faction": "幸風会",
+   "topics": [
+    "JA幸田支店前に押しボタン式信号を"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19408.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "岩本知帆",
+   "faction": null,
+   "topics": [
+    "登下校時の暑さ対策は"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19868.pdf",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "野坂純子",
+   "faction": null,
+   "topics": [
+    "66歳以上の肺炎球菌ワクチン接種助成を"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19868.pdf",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "丸山千代子",
+   "faction": null,
+   "topics": [
+    "ランドセルの自由化を"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "松本忠明",
+   "faction": "幸風会",
+   "topics": [
+    "DX推進について副町長の考えは"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "田境毅",
+   "faction": null,
+   "topics": [
+    "住み続けたいと思えるまちに"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-september",
+   "member_name": "藤本和美",
+   "faction": null,
+   "topics": [
+    "どんな目標で学校教育を行っていくのか"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.town.kota.lg.jp/uploaded/attachment/19869.pdf",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "鈴木久夫",
+   "faction": "幸風会",
+   "topics": [
+    "1．町民に安全安心なまちづくりを"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "吉本智明",
+   "faction": "幸風会",
+   "topics": [
+    "1．町民プールの今後の利用について",
+    "2．学校プールの再整備について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "岩本知帆",
+   "faction": null,
+   "topics": [
+    "1．総合防災訓練と防災の担い手づくりについて",
+    "2．公共交通の再編と高齢者の移動について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "長谷川進",
+   "faction": "幸風会",
+   "topics": [
+    "1．幸田町の新たなまちづくりの取り組みについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "稲吉照夫",
+   "faction": null,
+   "topics": [
+    "1．子ども会議の開催を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "野坂純子",
+   "faction": null,
+   "topics": [
+    "1．高齢者を特殊詐欺から守るための対策強化について",
+    "2．災害時におけるオストメイトへの支援体制の充実について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "丸山千代子",
+   "faction": null,
+   "topics": [
+    "1．中学校給食無償化の実施を",
+    "2．矢作川流域上下水道一本化について",
+    "3．地籍調査について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "藤本和美",
+   "faction": null,
+   "topics": [
+    "1．熊本地震から考える幸田町の防災について",
+    "2．こどもの愛着形成について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "都築幸夫",
+   "faction": "幸風会",
+   "topics": [
+    "1．矢尻池廃池埋め立て跡地の安全性確保と跡地利用について",
+    "2．国際トライアスロン競技会アイアンマンについて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-december",
+   "member_name": "田境毅",
+   "faction": null,
+   "topics": [
+    "1．笑顔があふれ夢のある幸田町について"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1140.html",
+   "sort_order": 10
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "藤本和美",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "吉本智明",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "野坂純子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "松本忠明",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "長谷川進",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "岩本知帆",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "田境毅",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "石原昇",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "鈴木久夫",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "黒木一",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "藤江徹",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "稲吉照夫",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "笹野康男",
+   "role": null,
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "丸山千代子",
+   "role": null,
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "都築幸夫",
+   "role": "副議長",
+   "faction": "幸風会",
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "廣野房男",
+   "role": "議長",
+   "faction": null,
+   "source_url": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+  }
+ ]
 }
