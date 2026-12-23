@@ -1,10 +1,10 @@
 {
-  "name": "みらい議会＠豊根村",
-  "short_name": "みらい議会＠豊根村",
+  "name": "みらい議会＠豊田市",
+  "short_name": "みらい議会＠豊田市",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#4a6e3a",
+  "theme_color": "#3a5e6e",
   "icons": [
     {
       "src": "/favicon.svg",

@@ -1,763 +1,3679 @@
 {
-  "sessions": [
-    {
-      "id": "r8-june",
-      "name": "令和8年第2回定例会（6月）",
-      "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-16",
-      "status": "held",
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/336.html",
-      "sort_order": 1,
-      "summary": "2026年6月9日から16日までの8日間開かれました。公式議事日程に報告1件と議案6件の計7件が掲載されています。審議結果は公式サイトで未確認です（議会だより最新号の確認が必要）。一般質問は4人の議員が通告しています。答弁要旨の公表は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-sept",
-      "name": "令和8年第3回定例会（9月）",
-      "kind": "定例会",
-      "starts_on": "2026-09-10",
-      "ends_on": "2026-09-18",
-      "status": "held",
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/336.html",
-      "sort_order": 2,
-      "summary": "2026年9月10日から18日までの9日間開かれ、決算特別委員会も開かれました。公式議事日程に報告2件、発議1件、議案11件、選挙1件の計15件が掲載されています。審議結果は公式サイトで未確認です（議会だより最新号の確認が必要）。一般質問は2人の議員が通告しています。答弁要旨の公表は公式資料で未確認です。"
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年第4回定例会（12月）",
-      "kind": "定例会",
-      "starts_on": "2026-12-04",
-      "ends_on": "2026-12-18",
-      "status": "held",
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/336.html",
-      "sort_order": 3,
-      "summary": "2026年12月4日から18日までの15日間として公式会期日程が掲載されています。公式議事日程に議案4件と選挙1件の計5件が掲載されています。2026年12月23日時点で審議結果は公式サイトで未公表です。一般質問は4人の議員が通告しています。"
-    },
-    {
-      "id": "r9-march",
-      "name": "令和9年3月定例会",
-      "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/336.html",
-      "sort_order": 4,
-      "summary": "開催予定です。日程と議案は公式サイトで未公表です。"
-    }
-  ],
-  "bills": [
-    {
-      "id": "toyone-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第2号",
-      "kind": "報告",
-      "title": "繰越明許費繰越計算書の報告について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "toyone-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議案第41号",
-      "kind": "議案",
-      "title": "豊根村総合計画条例の制定について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "toyone-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "豊根村特定乳幼児等通園支援事業の運営の基準に関する条例の制定について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "toyone-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "豊根村議会の議決すべき事件を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "toyone-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "令和8年度豊根村一般会計歳入歳出補正予算（第1号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "toyone-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和8年度豊根村村営バス事業特別会計歳入歳出補正予算（第1号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "toyone-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和8年度豊根村診療所特別会計歳入歳出補正予算（第1号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "toyone-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "令和7年度健全化判断比率及び資金不足比率の報告について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "toyone-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "一般財団法人茶臼山高原協会の事業及び決算の状況について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "toyone-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "発議第1号",
-      "kind": "発議",
-      "title": "豊根村議会基本条例の制定について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "toyone-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "豊根村認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "toyone-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "豊根村水道事業給水条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "toyone-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "議案第54号",
-      "kind": "議案",
-      "title": "豊根村簡易水道事業の設置等に関する条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "toyone-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "議案第55号",
-      "kind": "議案",
-      "title": "令和7年度豊根村一般会計及び各特別会計歳入歳出決算並びに豊根村簡易水道事業会計決算の認定について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "toyone-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "議案第56号",
-      "kind": "議案",
-      "title": "令和8年度豊根村一般会計歳入歳出補正予算（第3号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "toyone-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "議案第57号",
-      "kind": "議案",
-      "title": "令和8年度豊根村国民健康保険特別会計歳入歳出補正予算（第1号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "toyone-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "議案第58号",
-      "kind": "議案",
-      "title": "令和8年度豊根村村営バス事業特別会計歳入歳出補正予算（第3号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "toyone-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "議案第59号",
-      "kind": "議案",
-      "title": "令和8年度豊根村診療所特別会計歳入歳出補正予算（第3号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "toyone-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "議案第60号",
-      "kind": "議案",
-      "title": "令和8年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第1号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "toyone-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "議案第61号",
-      "kind": "議案",
-      "title": "令和8年度簡易水道事業会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "toyone-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "議案第62号",
-      "kind": "議案",
-      "title": "辺地に係る公共的施設の総合整備計画の変更について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "toyone-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "選挙第1号",
-      "kind": "選挙",
-      "title": "北設広域事務組合議会議員の選挙について",
-      "result": "結果は公式サイトで未確認",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "toyone-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "議案第65号",
-      "kind": "議案",
-      "title": "豊根村家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊根村乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "toyone-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "議案第66号",
-      "kind": "議案",
-      "title": "令和8年度豊根村一般会計歳入歳出補正予算（第4号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "toyone-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議案第67号",
-      "kind": "議案",
-      "title": "令和8年度豊根村診療所特別会計歳入歳出補正予算（第4号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "toyone-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第68号",
-      "kind": "議案",
-      "title": "北設広域事務組合規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "toyone-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "選挙第2号",
-      "kind": "選挙",
-      "title": "豊根村選挙管理委員会委員及び補充員の選挙について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    }
-  ],
-  "bill_contents": [
-    {
-      "bill_id": "toyone-r8-june-01",
-      "level": "normal",
-      "summary": "「繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式議事日程に報告第2号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「繰越明許費繰越計算書の報告について」は、令和8年第2回定例会（6月）の公式議事日程に報告第2号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-june-02",
-      "level": "normal",
-      "summary": "「豊根村総合計画条例の制定について」は、令和8年第2回定例会（6月）の公式議事日程に議案第41号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村総合計画条例の制定について」は、令和8年第2回定例会（6月）の公式議事日程に議案第41号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-june-03",
-      "level": "normal",
-      "summary": "「豊根村特定乳幼児等通園支援事業の運営の基準に関する条例の制定について」は、令和8年第2回定例会（6月）の公式議事日程に議案第42号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村特定乳幼児等通園支援事業の運営の基準に関する条例の制定について」は、令和8年第2回定例会（6月）の公式議事日程に議案第42号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-june-04",
-      "level": "normal",
-      "summary": "「豊根村議会の議決すべき事件を定める条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議事日程に議案第43号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村議会の議決すべき事件を定める条例の一部を改正する条例について」は、令和8年第2回定例会（6月）の公式議事日程に議案第43号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-june-05",
-      "level": "normal",
-      "summary": "「令和8年度豊根村一般会計歳入歳出補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議事日程に議案第44号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村一般会計歳入歳出補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議事日程に議案第44号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-june-06",
-      "level": "normal",
-      "summary": "「令和8年度豊根村村営バス事業特別会計歳入歳出補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議事日程に議案第45号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村村営バス事業特別会計歳入歳出補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議事日程に議案第45号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-june-07",
-      "level": "normal",
-      "summary": "「令和8年度豊根村診療所特別会計歳入歳出補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議事日程に議案第46号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村診療所特別会計歳入歳出補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式議事日程に議案第46号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-01",
-      "level": "normal",
-      "summary": "「令和7年度健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会（9月）の公式議事日程に報告第3号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和7年度健全化判断比率及び資金不足比率の報告について」は、令和8年第3回定例会（9月）の公式議事日程に報告第3号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-02",
-      "level": "normal",
-      "summary": "「一般財団法人茶臼山高原協会の事業及び決算の状況について」は、令和8年第3回定例会（9月）の公式議事日程に報告第4号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「一般財団法人茶臼山高原協会の事業及び決算の状況について」は、令和8年第3回定例会（9月）の公式議事日程に報告第4号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-03",
-      "level": "normal",
-      "summary": "「豊根村議会基本条例の制定について」は、令和8年第3回定例会（9月）の公式議事日程に発議第1号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村議会基本条例の制定について」は、令和8年第3回定例会（9月）の公式議事日程に発議第1号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-04",
-      "level": "normal",
-      "summary": "「豊根村認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議事日程に議案第52号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議事日程に議案第52号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-05",
-      "level": "normal",
-      "summary": "「豊根村水道事業給水条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議事日程に議案第53号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村水道事業給水条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議事日程に議案第53号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-06",
-      "level": "normal",
-      "summary": "「豊根村簡易水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議事日程に議案第54号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村簡易水道事業の設置等に関する条例の一部を改正する条例について」は、令和8年第3回定例会（9月）の公式議事日程に議案第54号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-07",
-      "level": "normal",
-      "summary": "「令和7年度豊根村一般会計及び各特別会計歳入歳出決算並びに豊根村簡易水道事業会計決算の認定について」は、令和8年第3回定例会（9月）の公式議事日程に議案第55号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和7年度豊根村一般会計及び各特別会計歳入歳出決算並びに豊根村簡易水道事業会計決算の認定について」は、令和8年第3回定例会（9月）の公式議事日程に議案第55号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-08",
-      "level": "normal",
-      "summary": "「令和8年度豊根村一般会計歳入歳出補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第56号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村一般会計歳入歳出補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第56号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-09",
-      "level": "normal",
-      "summary": "「令和8年度豊根村国民健康保険特別会計歳入歳出補正予算（第1号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第57号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村国民健康保険特別会計歳入歳出補正予算（第1号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第57号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-10",
-      "level": "normal",
-      "summary": "「令和8年度豊根村村営バス事業特別会計歳入歳出補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第58号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村村営バス事業特別会計歳入歳出補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第58号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-11",
-      "level": "normal",
-      "summary": "「令和8年度豊根村診療所特別会計歳入歳出補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第59号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村診療所特別会計歳入歳出補正予算（第3号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第59号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-12",
-      "level": "normal",
-      "summary": "「令和8年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第1号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第60号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第1号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第60号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-13",
-      "level": "normal",
-      "summary": "「令和8年度簡易水道事業会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第61号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度簡易水道事業会計補正予算（第1号）について」は、令和8年第3回定例会（9月）の公式議事日程に議案第61号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-14",
-      "level": "normal",
-      "summary": "「辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第3回定例会（9月）の公式議事日程に議案第62号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「辺地に係る公共的施設の総合整備計画の変更について」は、令和8年第3回定例会（9月）の公式議事日程に議案第62号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-sept-15",
-      "level": "normal",
-      "summary": "「北設広域事務組合議会議員の選挙について」は、令和8年第3回定例会（9月）の公式議事日程に選挙第1号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「北設広域事務組合議会議員の選挙について」は、令和8年第3回定例会（9月）の公式議事日程に選挙第1号として掲載されています。結果は公式サイトで未確認です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei3gizi.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-dec-01",
-      "level": "normal",
-      "summary": "「豊根村家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊根村乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議事日程に議案第65号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊根村乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について」は、令和8年第4回定例会（12月）の公式議事日程に議案第65号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-dec-02",
-      "level": "normal",
-      "summary": "「令和8年度豊根村一般会計歳入歳出補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式議事日程に議案第66号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村一般会計歳入歳出補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式議事日程に議案第66号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-dec-03",
-      "level": "normal",
-      "summary": "「令和8年度豊根村診療所特別会計歳入歳出補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式議事日程に議案第67号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「令和8年度豊根村診療所特別会計歳入歳出補正予算（第4号）について」は、令和8年第4回定例会（12月）の公式議事日程に議案第67号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-dec-04",
-      "level": "normal",
-      "summary": "「北設広域事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議事日程に議案第68号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「北設広域事務組合規約の変更について」は、令和8年第4回定例会（12月）の公式議事日程に議案第68号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf"
-    },
-    {
-      "bill_id": "toyone-r8-dec-05",
-      "level": "normal",
-      "summary": "「豊根村選挙管理委員会委員及び補充員の選挙について」は、令和8年第4回定例会（12月）の公式議事日程に選挙第2号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "body": "「豊根村選挙管理委員会委員及び補充員の選挙について」は、令和8年第4回定例会（12月）の公式議事日程に選挙第2号として掲載されています。結果は公式サイトで未公表です。公式資料（豊根村公式サイト）に基づきます。",
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gizinittei.pdf"
-    }
-  ],
-  "general_questions": [
-    {
-      "session_id": "r8-june",
-      "member_name": "清川長次",
-      "faction": null,
-      "topics": [
-        "安心して暮せる小さく持続する村づくり",
-        "公共施設等総合管理計画改定への取り組みについて",
-        "令和7年度～11年度第3期総合戦略（DX推進）の取組み状況について",
-        "愛知のてっぺん茶臼山高原賑わい拠点の取組みについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2ippannshitsumon.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "坂口和男",
-      "faction": null,
-      "topics": [
-        "観光交流人口100万人に向けたみどり湖の活用状況について",
-        "愛知県の「白バス」の調査結果について",
-        "横平大橋の事故について",
-        "北設情報ネットワークの民間移行について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2ippannshitsumon.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "石田吉孝",
-      "faction": null,
-      "topics": [
-        "農業振興について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2ippannshitsumon.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-june",
-      "member_name": "石田文彦",
-      "faction": null,
-      "topics": [
-        "第３期豊根村総合戦略（DX)について",
-        "北設情報ネットワーク民間移行事業の進捗状況と今後の行程について",
-        "総合戦略の各基本目標と主な具体的施策について",
-        "村内公共施設（観光施設）に対する高速通信網の設備設置について",
-        "豊根村総合戦略（DX推進）にあたり職員の知識技術向上について、現状と今後の方針"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/R8teirei2ippannshitsumon.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "清川長次",
-      "faction": null,
-      "topics": [
-        "みんなが安心して暮せるむらづくり",
-        "高齢者福祉計画策定の取り組みについて",
-        "児童生徒部活動地域展開について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/ippannshitumonn.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "石田吉孝",
-      "faction": null,
-      "topics": [
-        "指定管理制度について",
-        "大入の郷事業所について",
-        "とみやまの里事業所について",
-        "三沢高原いこいの里事業所について",
-        "茶臼山高原事業所について",
-        "道の駅グリンポート宮嶋事業所について",
-        "グリーンステージ花の木事業所について",
-        "社会福祉協議会事業所について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/ippannshitumonn.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "石田文彦",
-      "faction": null,
-      "topics": [
-        "10年後に向けた財政の動きについて",
-        "普通交付税への影響と自主財源の確保",
-        "固定資産税（大規模償却資産）の推移",
-        "人件費、公債費、扶助費の推移",
-        "DXによる職員不足の補完と人件費抑制",
-        "子育て・現役世代支援、医療・福祉の方針",
-        "公共観光施設の管理運営・大規模改修の方針",
-        "複合温浴施設の進捗状況と基本方針",
-        "移住定住対策について",
-        "空き家バンクの現状とお試し住宅の活用",
-        "空き家活用と支援策",
-        "移住者の将来に対する不安"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/ippann.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "清川長次",
-      "faction": null,
-      "topics": [
-        "みんなが希望をもって元気に安心して暮せるむらづくり",
-        "一般財団法人茶臼山高原協会の財務改善等の取組み",
-        "温浴施設等整備計画の進捗状況",
-        "木サイクルセンターについて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/ippann.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "石田吉孝",
-      "faction": null,
-      "topics": [
-        "人口減少に伴う影響と対策について",
-        "空き家バンクとお試し住宅の利用状況",
-        "石堂地区の県営単身用住宅建設計画",
-        "地区別の空き家戸数の把握",
-        "長期間利用されていない空き家の防犯・防火対策",
-        "人口減少に伴う行政区・組制度への支援策",
-        "簡易水道施設の適正規模の検討",
-        "特別養護施設ケアセンターの撤退に関する村の認識"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/ippann.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "新木久登",
-      "faction": null,
-      "topics": [
-        "複合施設の整備方針について",
-        "介護支援事業について",
-        "豊根ケアセンター閉鎖と高齢者福祉について",
-        "医療体制の充実について",
-        "村民目線に立った行政運営について",
-        "村の経済活性化と事業者支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/2/ippann.pdf",
-      "sort_order": 4
-    }
-  ],
-  "councilors": [
-    {
-      "seat_number": 1,
-      "name": "清川長次",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 2,
-      "name": "石田吉孝",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 3,
-      "name": "坂口和男",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 4,
-      "name": "田原長一郎",
-      "role": "議長",
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 5,
-      "name": "金指春男",
-      "role": "副議長",
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 6,
-      "name": "新木久登",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 7,
-      "name": "村松英文",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    },
-    {
-      "seat_number": 8,
-      "name": "石田文彦",
-      "role": null,
-      "faction": null,
-      "source_url": "https://www.vill.toyone.aichi.jp/gyosei/gikai/335.html"
-    }
-  ]
+ "sessions": [
+  {
+   "id": "r8-may-extra",
+   "name": "令和8年5月臨時会",
+   "kind": "臨時会",
+   "starts_on": "2026-05-13",
+   "ends_on": "2026-05-13",
+   "status": "held",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "sort_order": 1,
+   "summary": "2026年5月13日に開かれました。承認3件、報告2件、同意1件、議員提出議案1件の計7件が掲載され、承認・同意・原案可決と市議会だよりNo.188で確認できます。一般質問はありません。"
+  },
+  {
+   "id": "r8-june",
+   "name": "令和8年6月定例会",
+   "kind": "定例会",
+   "starts_on": "2026-06-05",
+   "ends_on": "2026-06-25",
+   "status": "held",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "sort_order": 2,
+   "summary": "2026年6月5日から25日まで開かれました。提出議案一覧24件、意見書1件、請願1件の計26件を収録しています。否決・不認定はなく、請願第1号は不採択でした。議案第70・73・75・76号は諸派が反対し、議案第79・80・84号は新しい風とよたと諸派が反対して意見が分かれましたが、いずれも原案可決でした。一般質問は20人で、答弁要旨は市議会だより掲載分の目視転記待ちです。会議録は公表済みです。"
+  },
+  {
+   "id": "r8-sept",
+   "name": "令和8年9月定例会",
+   "kind": "定例会",
+   "starts_on": "2026-08-28",
+   "ends_on": "2026-09-18",
+   "status": "held",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "sort_order": 3,
+   "summary": "2026年8月28日から9月18日まで開かれました。市議会だよりNo.190の公式集計は報告4件、承認13件、議案44件、同意2件、陳情1件の計64件です。否決・不認定・不採択はなく、承認第4・5・11・13・15・16号の認定と議案第94・123号の原案可決では諸派が反対し意見が分かれました。一般質問は16人で、答弁要旨は市議会だよりNo.190に掲載されていますが本文転記は目視転記待ちです。"
+  },
+  {
+   "id": "r8-dec",
+   "name": "令和8年12月定例会",
+   "kind": "定例会",
+   "starts_on": "2026-11-27",
+   "ends_on": "2026-12-17",
+   "status": "held",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "sort_order": 4,
+   "summary": "2026年11月27日から12月17日まで開かれました。提出議案一覧45件と請願1件の計46件を収録しています。審議結果は公式公表済みで、否決・不認定はなく、請願第2号は不採択でした。議案第135・140・150〜156号は新しい風とよたが反対し、議案第136・139・147・149・162・166・171号は諸派が反対し、議案第158号は新しい風とよたと諸派が反対して意見が分かれましたが、いずれも原案可決でした。一般質問は22人で通告段階です。答弁要旨は未公表です。"
+  },
+  {
+   "id": "r9-march",
+   "name": "令和9年3月定例会",
+   "kind": "定例会",
+   "starts_on": null,
+   "ends_on": null,
+   "status": "scheduled",
+   "source_url": "https://www.toyota-shigikai.jp/petition.html",
+   "sort_order": 5,
+   "summary": "開催予定です。会期日程と議案は公式サイトで未公表です。請願・陳情の提出期限は令和9年2月9日午後4時と公式案内されています。"
+  }
+ ],
+ "bills": [
+  {
+   "id": "toyota-r8-may-extra-01",
+   "session_id": "r8-may-extra",
+   "number_label": "承認第1号",
+   "kind": "承認",
+   "title": "専決処分の承認について（豊田市市税条例等の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "toyota-r8-may-extra-02",
+   "session_id": "r8-may-extra",
+   "number_label": "承認第2号",
+   "kind": "承認",
+   "title": "専決処分の承認について（豊田市都市計画税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "toyota-r8-may-extra-03",
+   "session_id": "r8-may-extra",
+   "number_label": "承認第3号",
+   "kind": "承認",
+   "title": "専決処分の承認について（豊田市国民健康保険税条例の一部を改正する条例）",
+   "result": "承認",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "toyota-r8-may-extra-04",
+   "session_id": "r8-may-extra",
+   "number_label": "報告第3号",
+   "kind": "報告",
+   "title": "経営状況の報告について（だより表記: 経営状況の報告（土地開発公社はじめ20件））",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "toyota-r8-may-extra-05",
+   "session_id": "r8-may-extra",
+   "number_label": "報告第4号",
+   "kind": "報告",
+   "title": "専決処分の報告について（だより表記: 専決処分の報告（損害賠償額の決定1件））",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "toyota-r8-may-extra-06",
+   "session_id": "r8-may-extra",
+   "number_label": "同意第2号",
+   "kind": "同意",
+   "title": "監査委員の選任について（だより表記: 監査委員の選任（新任：羽根田 利明 氏））",
+   "result": "同意",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "toyota-r8-may-extra-07",
+   "session_id": "r8-may-extra",
+   "number_label": "議員提出議案第1号",
+   "kind": "議員提出議案",
+   "title": "特別委員会の設置",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "toyota-r8-june-01",
+   "session_id": "r8-june",
+   "number_label": "報告第5号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "toyota-r8-june-02",
+   "session_id": "r8-june",
+   "number_label": "報告第6号",
+   "kind": "報告",
+   "title": "継続費等の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "toyota-r8-june-03",
+   "session_id": "r8-june",
+   "number_label": "議案第70号",
+   "kind": "議案",
+   "title": "豊田市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "toyota-r8-june-04",
+   "session_id": "r8-june",
+   "number_label": "議案第71号",
+   "kind": "議案",
+   "title": "豊田市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "toyota-r8-june-05",
+   "session_id": "r8-june",
+   "number_label": "議案第72号",
+   "kind": "議案",
+   "title": "豊田市職員特殊勤務手当条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "toyota-r8-june-06",
+   "session_id": "r8-june",
+   "number_label": "議案第73号",
+   "kind": "議案",
+   "title": "豊田市市税条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "toyota-r8-june-07",
+   "session_id": "r8-june",
+   "number_label": "議案第74号",
+   "kind": "議案",
+   "title": "豊田市都市計画税条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "toyota-r8-june-08",
+   "session_id": "r8-june",
+   "number_label": "議案第75号",
+   "kind": "議案",
+   "title": "豊田市手数料条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "toyota-r8-june-09",
+   "session_id": "r8-june",
+   "number_label": "議案第76号",
+   "kind": "議案",
+   "title": "豊田市印鑑条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "toyota-r8-june-10",
+   "session_id": "r8-june",
+   "number_label": "議案第77号",
+   "kind": "議案",
+   "title": "令和８年度豊田市一般会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "toyota-r8-june-11",
+   "session_id": "r8-june",
+   "number_label": "議案第78号",
+   "kind": "議案",
+   "title": "令和８年度豊田市卸売市場特別会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "toyota-r8-june-12",
+   "session_id": "r8-june",
+   "number_label": "議案第79号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について（豊田市駅西口周辺整備工事）",
+   "result": "原案可決（新しい風とよた・諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "toyota-r8-june-13",
+   "session_id": "r8-june",
+   "number_label": "議案第80号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について（市道豊田西部２号線道路新設工事）",
+   "result": "原案可決（新しい風とよた・諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "toyota-r8-june-14",
+   "session_id": "r8-june",
+   "number_label": "議案第81号",
+   "kind": "議案",
+   "title": "財産の取得について（消防ポンプ自動車）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "toyota-r8-june-15",
+   "session_id": "r8-june",
+   "number_label": "議案第82号",
+   "kind": "議案",
+   "title": "財産の取得について（指揮車）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "toyota-r8-june-16",
+   "session_id": "r8-june",
+   "number_label": "議案第83号",
+   "kind": "議案",
+   "title": "財産の処分について（タブレット端末等）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "toyota-r8-june-17",
+   "session_id": "r8-june",
+   "number_label": "議案第84号",
+   "kind": "議案",
+   "title": "財産取得に係る変更について（中央公園スポーツパーク人工芝グラウンド等）",
+   "result": "原案可決（新しい風とよた・諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "toyota-r8-june-18",
+   "session_id": "r8-june",
+   "number_label": "議案第85号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市駅西口ペデストリアンデッキ広場）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "toyota-r8-june-19",
+   "session_id": "r8-june",
+   "number_label": "議案第86号",
+   "kind": "議案",
+   "title": "指定管理者の指定の期間の変更について（豊田市足助プール）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "toyota-r8-june-20",
+   "session_id": "r8-june",
+   "number_label": "議案第87号",
+   "kind": "議案",
+   "title": "損害賠償額の決定について（道路の管理瑕疵による物損事故）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "toyota-r8-june-21",
+   "session_id": "r8-june",
+   "number_label": "議案第88号",
+   "kind": "議案",
+   "title": "豊田市消防団員等公務災害補償条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "toyota-r8-june-22",
+   "session_id": "r8-june",
+   "number_label": "同意第3号",
+   "kind": "同意",
+   "title": "農業委員会委員の選任について",
+   "result": "同意",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 22
+  },
+  {
+   "id": "toyota-r8-june-23",
+   "session_id": "r8-june",
+   "number_label": "同意第4号",
+   "kind": "同意",
+   "title": "人権擁護委員の推薦について",
+   "result": "同意",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 23
+  },
+  {
+   "id": "toyota-r8-june-24",
+   "session_id": "r8-june",
+   "number_label": "報告第7号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 24
+  },
+  {
+   "id": "toyota-r8-june-25",
+   "session_id": "r8-june",
+   "number_label": "意見書",
+   "kind": "意見書",
+   "title": "地方財政の充実・強化を求める意見書",
+   "result": "結果は目視転記待ち（議決結果一覧の確認が必要）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 25
+  },
+  {
+   "id": "toyota-r8-sept-01",
+   "session_id": "r8-sept",
+   "number_label": "報告第8号",
+   "kind": "報告",
+   "title": "経営状況の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "toyota-r8-sept-02",
+   "session_id": "r8-sept",
+   "number_label": "報告第9号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "toyota-r8-sept-03",
+   "session_id": "r8-sept",
+   "number_label": "報告第10号",
+   "kind": "報告",
+   "title": "令和７年度決算に係る健全化判断比率及び資金不足比率の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "toyota-r8-sept-04",
+   "session_id": "r8-sept",
+   "number_label": "承認第4号",
+   "kind": "承認",
+   "title": "令和７年度豊田市一般会計決算",
+   "result": "認定（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "toyota-r8-sept-05",
+   "session_id": "r8-sept",
+   "number_label": "承認第5号",
+   "kind": "承認",
+   "title": "令和７年度豊田市国民健康保険特別会計決算",
+   "result": "認定（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "toyota-r8-sept-06",
+   "session_id": "r8-sept",
+   "number_label": "承認第6号",
+   "kind": "承認",
+   "title": "令和７年度豊田市都市計画事業土地区画整理特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "toyota-r8-sept-07",
+   "session_id": "r8-sept",
+   "number_label": "承認第7号",
+   "kind": "承認",
+   "title": "令和７年度豊田市分譲住宅建設事業特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "toyota-r8-sept-08",
+   "session_id": "r8-sept",
+   "number_label": "承認第8号",
+   "kind": "承認",
+   "title": "令和７年度豊田市卸売市場特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "toyota-r8-sept-09",
+   "session_id": "r8-sept",
+   "number_label": "承認第9号",
+   "kind": "承認",
+   "title": "令和７年度豊田市水道水源保全事業特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "toyota-r8-sept-10",
+   "session_id": "r8-sept",
+   "number_label": "承認第10号",
+   "kind": "承認",
+   "title": "令和７年度豊田市母子父子寡婦福祉資金貸付事業特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "toyota-r8-sept-11",
+   "session_id": "r8-sept",
+   "number_label": "承認第11号",
+   "kind": "承認",
+   "title": "令和７年度豊田市介護保険事業特別会計決算",
+   "result": "認定（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "toyota-r8-sept-12",
+   "session_id": "r8-sept",
+   "number_label": "承認第12号",
+   "kind": "承認",
+   "title": "令和７年度豊田市財産区特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "toyota-r8-sept-13",
+   "session_id": "r8-sept",
+   "number_label": "承認第13号",
+   "kind": "承認",
+   "title": "令和７年度豊田市後期高齢者医療特別会計決算",
+   "result": "認定（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "toyota-r8-sept-14",
+   "session_id": "r8-sept",
+   "number_label": "承認第14号",
+   "kind": "承認",
+   "title": "令和７年度豊田市産業用地造成事業特別会計決算",
+   "result": "認定",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "toyota-r8-sept-15",
+   "session_id": "r8-sept",
+   "number_label": "承認第15号",
+   "kind": "承認",
+   "title": "令和７年度豊田市水道事業会計決算",
+   "result": "認定（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "toyota-r8-sept-16",
+   "session_id": "r8-sept",
+   "number_label": "承認第16号",
+   "kind": "承認",
+   "title": "令和７年度豊田市下水道事業会計決算",
+   "result": "認定（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "toyota-r8-sept-17",
+   "session_id": "r8-sept",
+   "number_label": "議案第89号",
+   "kind": "議案",
+   "title": "豊田市市税条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "toyota-r8-sept-18",
+   "session_id": "r8-sept",
+   "number_label": "議案第90号",
+   "kind": "議案",
+   "title": "豊田市財産区管理会条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "toyota-r8-sept-19",
+   "session_id": "r8-sept",
+   "number_label": "議案第91号",
+   "kind": "議案",
+   "title": "豊田市立学校施設開放条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "toyota-r8-sept-20",
+   "session_id": "r8-sept",
+   "number_label": "議案第92号",
+   "kind": "議案",
+   "title": "豊田地域文化広場条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "toyota-r8-sept-21",
+   "session_id": "r8-sept",
+   "number_label": "議案第93号",
+   "kind": "議案",
+   "title": "豊田市美術館条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "toyota-r8-sept-22",
+   "session_id": "r8-sept",
+   "number_label": "議案第94号",
+   "kind": "議案",
+   "title": "豊田市伝統的建造物群保存地区保存条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 22
+  },
+  {
+   "id": "toyota-r8-sept-23",
+   "session_id": "r8-sept",
+   "number_label": "議案第95号",
+   "kind": "議案",
+   "title": "豊田市文化財施設条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 23
+  },
+  {
+   "id": "toyota-r8-sept-24",
+   "session_id": "r8-sept",
+   "number_label": "議案第96号",
+   "kind": "議案",
+   "title": "豊田市青少年育成施設条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 24
+  },
+  {
+   "id": "toyota-r8-sept-25",
+   "session_id": "r8-sept",
+   "number_label": "議案第97号",
+   "kind": "議案",
+   "title": "豊田市体育施設条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 25
+  },
+  {
+   "id": "toyota-r8-sept-26",
+   "session_id": "r8-sept",
+   "number_label": "議案第98号",
+   "kind": "議案",
+   "title": "豊田市認可地縁団体印鑑条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 26
+  },
+  {
+   "id": "toyota-r8-sept-27",
+   "session_id": "r8-sept",
+   "number_label": "議案第99号",
+   "kind": "議案",
+   "title": "とよた市民活動センター条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 27
+  },
+  {
+   "id": "toyota-r8-sept-28",
+   "session_id": "r8-sept",
+   "number_label": "議案第100号",
+   "kind": "議案",
+   "title": "豊田市六鹿会館条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 28
+  },
+  {
+   "id": "toyota-r8-sept-29",
+   "session_id": "r8-sept",
+   "number_label": "議案第101号",
+   "kind": "議案",
+   "title": "豊田市民広場条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 29
+  },
+  {
+   "id": "toyota-r8-sept-30",
+   "session_id": "r8-sept",
+   "number_label": "議案第102号",
+   "kind": "議案",
+   "title": "豊田市交流館条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 30
+  },
+  {
+   "id": "toyota-r8-sept-31",
+   "session_id": "r8-sept",
+   "number_label": "議案第103号",
+   "kind": "議案",
+   "title": "豊田市コミュニティセンター条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 31
+  },
+  {
+   "id": "toyota-r8-sept-32",
+   "session_id": "r8-sept",
+   "number_label": "議案第104号",
+   "kind": "議案",
+   "title": "豊田市平戸橋いこいの広場条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 32
+  },
+  {
+   "id": "toyota-r8-sept-33",
+   "session_id": "r8-sept",
+   "number_label": "議案第105号",
+   "kind": "議案",
+   "title": "豊田市猿投棒の手ふれあい広場条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 33
+  },
+  {
+   "id": "toyota-r8-sept-34",
+   "session_id": "r8-sept",
+   "number_label": "議案第106号",
+   "kind": "議案",
+   "title": "豊田市石畳ふれあい広場条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 34
+  },
+  {
+   "id": "toyota-r8-sept-35",
+   "session_id": "r8-sept",
+   "number_label": "議案第107号",
+   "kind": "議案",
+   "title": "豊田市藤岡ふれあいの館条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 35
+  },
+  {
+   "id": "toyota-r8-sept-36",
+   "session_id": "r8-sept",
+   "number_label": "議案第108号",
+   "kind": "議案",
+   "title": "豊田市一般廃棄物処理施設の設置に係る生活環境影響調査結果の縦覧の手続等に関する条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 36
+  },
+  {
+   "id": "toyota-r8-sept-37",
+   "session_id": "r8-sept",
+   "number_label": "議案第109号",
+   "kind": "議案",
+   "title": "豊田市下山保健福祉センター条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 37
+  },
+  {
+   "id": "toyota-r8-sept-38",
+   "session_id": "r8-sept",
+   "number_label": "議案第110号",
+   "kind": "議案",
+   "title": "豊田市障害者総合福祉会館条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 38
+  },
+  {
+   "id": "toyota-r8-sept-39",
+   "session_id": "r8-sept",
+   "number_label": "議案第111号",
+   "kind": "議案",
+   "title": "豊田市高岡農村環境改善センター条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 39
+  },
+  {
+   "id": "toyota-r8-sept-40",
+   "session_id": "r8-sept",
+   "number_label": "議案第112号",
+   "kind": "議案",
+   "title": "豊田市農林漁家高齢者センター条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 40
+  },
+  {
+   "id": "toyota-r8-sept-41",
+   "session_id": "r8-sept",
+   "number_label": "議案第113号",
+   "kind": "議案",
+   "title": "豊田市トレーニングセンター条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 41
+  },
+  {
+   "id": "toyota-r8-sept-42",
+   "session_id": "r8-sept",
+   "number_label": "議案第114号",
+   "kind": "議案",
+   "title": "豊田市小原和紙のふるさと条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 42
+  },
+  {
+   "id": "toyota-r8-sept-43",
+   "session_id": "r8-sept",
+   "number_label": "議案第115号",
+   "kind": "議案",
+   "title": "豊田市都市公園使用料及び利用料金条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 43
+  },
+  {
+   "id": "toyota-r8-sept-44",
+   "session_id": "r8-sept",
+   "number_label": "議案第116号",
+   "kind": "議案",
+   "title": "豊田市緑化推進条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 44
+  },
+  {
+   "id": "toyota-r8-sept-45",
+   "session_id": "r8-sept",
+   "number_label": "議案第117号",
+   "kind": "議案",
+   "title": "豊田市移動等円滑化のために必要な道路の構造に関する基準を定める条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 45
+  },
+  {
+   "id": "toyota-r8-sept-46",
+   "session_id": "r8-sept",
+   "number_label": "議案第118号",
+   "kind": "議案",
+   "title": "豊田市地区計画等の区域内における建築物制限条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 46
+  },
+  {
+   "id": "toyota-r8-sept-47",
+   "session_id": "r8-sept",
+   "number_label": "議案第119号",
+   "kind": "議案",
+   "title": "豊田市営住宅条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 47
+  },
+  {
+   "id": "toyota-r8-sept-48",
+   "session_id": "r8-sept",
+   "number_label": "議案第120号",
+   "kind": "議案",
+   "title": "令和８年度豊田市一般会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 48
+  },
+  {
+   "id": "toyota-r8-sept-49",
+   "session_id": "r8-sept",
+   "number_label": "議案第121号",
+   "kind": "議案",
+   "title": "令和８年度豊田市介護保険事業特別会計補正予算",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 49
+  },
+  {
+   "id": "toyota-r8-sept-50",
+   "session_id": "r8-sept",
+   "number_label": "議案第122号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について（豊田市小原交流館長寿命化改修空調・管工事）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 50
+  },
+  {
+   "id": "toyota-r8-sept-51",
+   "session_id": "r8-sept",
+   "number_label": "議案第123号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について（豊田市駅東口ペデストリアンデッキ撤去工事）",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 51
+  },
+  {
+   "id": "toyota-r8-sept-52",
+   "session_id": "r8-sept",
+   "number_label": "議案第124号",
+   "kind": "議案",
+   "title": "財産の無償譲渡について（池田格納庫（池田町地内））",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 52
+  },
+  {
+   "id": "toyota-r8-sept-53",
+   "session_id": "r8-sept",
+   "number_label": "議案第125号",
+   "kind": "議案",
+   "title": "財産の取得について（圧雪車）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 53
+  },
+  {
+   "id": "toyota-r8-sept-54",
+   "session_id": "r8-sept",
+   "number_label": "議案第126号",
+   "kind": "議案",
+   "title": "財産の取得について（豊田地域文化広場ほか７施設の体育館・武道場の空調設備）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 54
+  },
+  {
+   "id": "toyota-r8-sept-55",
+   "session_id": "r8-sept",
+   "number_label": "議案第127号",
+   "kind": "議案",
+   "title": "財産の取得について（豊田市松平体育館ほか６施設の体育館・武道場の空調設備）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 55
+  },
+  {
+   "id": "toyota-r8-sept-56",
+   "session_id": "r8-sept",
+   "number_label": "議案第128号",
+   "kind": "議案",
+   "title": "財産の取得について（ＬＥＤ道路照明灯具等）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 56
+  },
+  {
+   "id": "toyota-r8-sept-57",
+   "session_id": "r8-sept",
+   "number_label": "議案第129号",
+   "kind": "議案",
+   "title": "財産の取得について（議事堂映像・音響システム）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 57
+  },
+  {
+   "id": "toyota-r8-sept-58",
+   "session_id": "r8-sept",
+   "number_label": "議案第130号",
+   "kind": "議案",
+   "title": "財産の取得について（複合遊具等（豊田市立越戸こども園ほか１２施設））",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 58
+  },
+  {
+   "id": "toyota-r8-sept-59",
+   "session_id": "r8-sept",
+   "number_label": "議案第131号",
+   "kind": "議案",
+   "title": "財産の取得について（複合遊具等（豊田市立松平こども園ほか９施設））",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 59
+  },
+  {
+   "id": "toyota-r8-sept-60",
+   "session_id": "r8-sept",
+   "number_label": "議案第132号",
+   "kind": "議案",
+   "title": "損害賠償額の決定について（駐車場の管理瑕疵による物損事故）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 60
+  },
+  {
+   "id": "toyota-r8-sept-61",
+   "session_id": "r8-sept",
+   "number_label": "報告第11号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 61
+  },
+  {
+   "id": "toyota-r8-sept-62",
+   "session_id": "r8-sept",
+   "number_label": "同意",
+   "kind": "同意",
+   "title": "同意案件（件名は公式資料で未確認）",
+   "result": "結果は目視転記待ち（議決結果一覧の確認が必要）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 62
+  },
+  {
+   "id": "toyota-r8-sept-63",
+   "session_id": "r8-sept",
+   "number_label": "同意",
+   "kind": "同意",
+   "title": "同意案件（件名は公式資料で未確認）",
+   "result": "結果は目視転記待ち（議決結果一覧の確認が必要）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 63
+  },
+  {
+   "id": "toyota-r8-sept-64",
+   "session_id": "r8-sept",
+   "number_label": "陳情",
+   "kind": "陳情",
+   "title": "陳情（件名は公式資料で未確認）",
+   "result": "結果は目視転記待ち（議決結果一覧の確認が必要）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html",
+   "source_is_pdf": false,
+   "sort_order": 64
+  },
+  {
+   "id": "toyota-r8-dec-01",
+   "session_id": "r8-dec",
+   "number_label": "報告第12号",
+   "kind": "報告",
+   "title": "経営状況の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 1
+  },
+  {
+   "id": "toyota-r8-dec-02",
+   "session_id": "r8-dec",
+   "number_label": "報告第13号",
+   "kind": "報告",
+   "title": "専決処分の報告について",
+   "result": "報告",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 2
+  },
+  {
+   "id": "toyota-r8-dec-03",
+   "session_id": "r8-dec",
+   "number_label": "議案第133号",
+   "kind": "議案",
+   "title": "豊田市事務分掌条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 3
+  },
+  {
+   "id": "toyota-r8-dec-04",
+   "session_id": "r8-dec",
+   "number_label": "議案第134号",
+   "kind": "議案",
+   "title": "豊田市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 4
+  },
+  {
+   "id": "toyota-r8-dec-05",
+   "session_id": "r8-dec",
+   "number_label": "議案第135号",
+   "kind": "議案",
+   "title": "豊田市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 5
+  },
+  {
+   "id": "toyota-r8-dec-06",
+   "session_id": "r8-dec",
+   "number_label": "議案第136号",
+   "kind": "議案",
+   "title": "豊田市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 6
+  },
+  {
+   "id": "toyota-r8-dec-07",
+   "session_id": "r8-dec",
+   "number_label": "議案第137号",
+   "kind": "議案",
+   "title": "豊田市非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 7
+  },
+  {
+   "id": "toyota-r8-dec-08",
+   "session_id": "r8-dec",
+   "number_label": "議案第138号",
+   "kind": "議案",
+   "title": "豊田市会計年度任用職員の報酬等に関する条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 8
+  },
+  {
+   "id": "toyota-r8-dec-09",
+   "session_id": "r8-dec",
+   "number_label": "議案第139号",
+   "kind": "議案",
+   "title": "豊田市特別職職員の給与を定める条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 9
+  },
+  {
+   "id": "toyota-r8-dec-10",
+   "session_id": "r8-dec",
+   "number_label": "議案第140号",
+   "kind": "議案",
+   "title": "豊田市職員給与条例の一部を改正する条例",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 10
+  },
+  {
+   "id": "toyota-r8-dec-11",
+   "session_id": "r8-dec",
+   "number_label": "議案第141号",
+   "kind": "議案",
+   "title": "豊田市職員退職手当条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 11
+  },
+  {
+   "id": "toyota-r8-dec-12",
+   "session_id": "r8-dec",
+   "number_label": "議案第142号",
+   "kind": "議案",
+   "title": "豊田市手数料条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 12
+  },
+  {
+   "id": "toyota-r8-dec-13",
+   "session_id": "r8-dec",
+   "number_label": "議案第143号",
+   "kind": "議案",
+   "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係条例の整備に関する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 13
+  },
+  {
+   "id": "toyota-r8-dec-14",
+   "session_id": "r8-dec",
+   "number_label": "議案第144号",
+   "kind": "議案",
+   "title": "豊田市児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 14
+  },
+  {
+   "id": "toyota-r8-dec-15",
+   "session_id": "r8-dec",
+   "number_label": "議案第145号",
+   "kind": "議案",
+   "title": "豊田市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 15
+  },
+  {
+   "id": "toyota-r8-dec-16",
+   "session_id": "r8-dec",
+   "number_label": "議案第146号",
+   "kind": "議案",
+   "title": "豊田市景観条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 16
+  },
+  {
+   "id": "toyota-r8-dec-17",
+   "session_id": "r8-dec",
+   "number_label": "議案第147号",
+   "kind": "議案",
+   "title": "豊田市水道事業給水条例の一部を改正する条例",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 17
+  },
+  {
+   "id": "toyota-r8-dec-18",
+   "session_id": "r8-dec",
+   "number_label": "議案第148号",
+   "kind": "議案",
+   "title": "豊田市公共下水道条例の一部を改正する条例",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 18
+  },
+  {
+   "id": "toyota-r8-dec-19",
+   "session_id": "r8-dec",
+   "number_label": "議案第149号",
+   "kind": "議案",
+   "title": "令和８年度豊田市一般会計補正予算",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 19
+  },
+  {
+   "id": "toyota-r8-dec-20",
+   "session_id": "r8-dec",
+   "number_label": "議案第150号",
+   "kind": "議案",
+   "title": "令和８年度豊田市国民健康保険特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 20
+  },
+  {
+   "id": "toyota-r8-dec-21",
+   "session_id": "r8-dec",
+   "number_label": "議案第151号",
+   "kind": "議案",
+   "title": "令和８年度豊田市都市計画事業土地区画整理特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 21
+  },
+  {
+   "id": "toyota-r8-dec-22",
+   "session_id": "r8-dec",
+   "number_label": "議案第152号",
+   "kind": "議案",
+   "title": "令和８年度豊田市分譲住宅建設事業特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 22
+  },
+  {
+   "id": "toyota-r8-dec-23",
+   "session_id": "r8-dec",
+   "number_label": "議案第153号",
+   "kind": "議案",
+   "title": "令和８年度豊田市卸売市場特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 23
+  },
+  {
+   "id": "toyota-r8-dec-24",
+   "session_id": "r8-dec",
+   "number_label": "議案第154号",
+   "kind": "議案",
+   "title": "令和８年度豊田市介護保険事業特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 24
+  },
+  {
+   "id": "toyota-r8-dec-25",
+   "session_id": "r8-dec",
+   "number_label": "議案第155号",
+   "kind": "議案",
+   "title": "令和８年度豊田市後期高齢者医療特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 25
+  },
+  {
+   "id": "toyota-r8-dec-26",
+   "session_id": "r8-dec",
+   "number_label": "議案第156号",
+   "kind": "議案",
+   "title": "令和８年度豊田市産業用地造成事業特別会計補正予算",
+   "result": "原案可決（新しい風とよたが反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 26
+  },
+  {
+   "id": "toyota-r8-dec-27",
+   "session_id": "r8-dec",
+   "number_label": "議案第157号",
+   "kind": "議案",
+   "title": "工事請負契約の締結について（普通河川桑原川河川改良工事）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 27
+  },
+  {
+   "id": "toyota-r8-dec-28",
+   "session_id": "r8-dec",
+   "number_label": "議案第158号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について（豊田土橋土地区画整理事業道路築造工事）",
+   "result": "原案可決（新しい風とよた・諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 28
+  },
+  {
+   "id": "toyota-r8-dec-29",
+   "session_id": "r8-dec",
+   "number_label": "議案第159号",
+   "kind": "議案",
+   "title": "工事請負契約の変更について（都市計画道路高橋細谷線道路改良工事（長興寺第１工区その４））",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 29
+  },
+  {
+   "id": "toyota-r8-dec-30",
+   "session_id": "r8-dec",
+   "number_label": "議案第160号",
+   "kind": "議案",
+   "title": "財産の取得について（豊田市役所東庁舎ＬＥＤ照明器具）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 30
+  },
+  {
+   "id": "toyota-r8-dec-31",
+   "session_id": "r8-dec",
+   "number_label": "議案第161号",
+   "kind": "議案",
+   "title": "損害賠償額の決定について（市有地の管理瑕疵による物損事故）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 31
+  },
+  {
+   "id": "toyota-r8-dec-32",
+   "session_id": "r8-dec",
+   "number_label": "議案第162号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市民芸館ほか３施設）",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 32
+  },
+  {
+   "id": "toyota-r8-dec-33",
+   "session_id": "r8-dec",
+   "number_label": "議案第163号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（城跡公園足助城）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 33
+  },
+  {
+   "id": "toyota-r8-dec-34",
+   "session_id": "r8-dec",
+   "number_label": "議案第164号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市総合体育館及び豊田市武道館）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 34
+  },
+  {
+   "id": "toyota-r8-dec-35",
+   "session_id": "r8-dec",
+   "number_label": "議案第165号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市梅坪浄水運動広場）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 35
+  },
+  {
+   "id": "toyota-r8-dec-36",
+   "session_id": "r8-dec",
+   "number_label": "議案第166号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市足助プール）",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 36
+  },
+  {
+   "id": "toyota-r8-dec-37",
+   "session_id": "r8-dec",
+   "number_label": "議案第167号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市百年草）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 37
+  },
+  {
+   "id": "toyota-r8-dec-38",
+   "session_id": "r8-dec",
+   "number_label": "議案第168号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（旭農林会館）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 38
+  },
+  {
+   "id": "toyota-r8-dec-39",
+   "session_id": "r8-dec",
+   "number_label": "議案第169号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市森林会館）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 39
+  },
+  {
+   "id": "toyota-r8-dec-40",
+   "session_id": "r8-dec",
+   "number_label": "議案第170号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（豊田市香嵐渓施設）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 40
+  },
+  {
+   "id": "toyota-r8-dec-41",
+   "session_id": "r8-dec",
+   "number_label": "議案第171号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（井上公園水泳場）",
+   "result": "原案可決（諸派が反対）",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 41
+  },
+  {
+   "id": "toyota-r8-dec-42",
+   "session_id": "r8-dec",
+   "number_label": "議案第172号",
+   "kind": "議案",
+   "title": "指定管理者の指定について（貝津駅前駐車場ほか４駐車場）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 42
+  },
+  {
+   "id": "toyota-r8-dec-43",
+   "session_id": "r8-dec",
+   "number_label": "議案第173号",
+   "kind": "議案",
+   "title": "豊田市土地開発公社定款の変更について",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 43
+  },
+  {
+   "id": "toyota-r8-dec-44",
+   "session_id": "r8-dec",
+   "number_label": "議案第174号",
+   "kind": "議案",
+   "title": "和解の成立について（豊田市博物館常設展示室整備追完請求事件）",
+   "result": "原案可決",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 44
+  },
+  {
+   "id": "toyota-r8-dec-45",
+   "session_id": "r8-dec",
+   "number_label": "同意第7号",
+   "kind": "同意",
+   "title": "人権擁護委員の推薦について",
+   "result": "同意",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 45
+  },
+  {
+   "id": "toyota-r8-june-26",
+   "session_id": "r8-june",
+   "number_label": "請願第1号",
+   "kind": "請願",
+   "title": "請願（件名は公式資料で未確認）",
+   "result": "不採択",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html",
+   "source_is_pdf": false,
+   "sort_order": 26
+  },
+  {
+   "id": "toyota-r8-dec-46",
+   "session_id": "r8-dec",
+   "number_label": "請願第2号",
+   "kind": "請願",
+   "title": "請願（件名は公式資料で未確認）",
+   "result": "不採択",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html",
+   "source_is_pdf": false,
+   "sort_order": 46
+  }
+ ],
+ "bill_contents": [
+  {
+   "bill_id": "toyota-r8-may-extra-01",
+   "level": "normal",
+   "summary": "「専決処分の承認について（豊田市市税条例等の一部を改正する条例）」は、令和8年5月臨時会の公式提出議案一覧等に承認第1号として掲載されています。結果は「承認」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の承認について（豊田市市税条例等の一部を改正する条例）」は、令和8年5月臨時会の公式提出議案一覧等に承認第1号として掲載されています。結果は「承認」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-may-extra-02",
+   "level": "normal",
+   "summary": "「専決処分の承認について（豊田市都市計画税条例の一部を改正する条例）」は、令和8年5月臨時会の公式提出議案一覧等に承認第2号として掲載されています。結果は「承認」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の承認について（豊田市都市計画税条例の一部を改正する条例）」は、令和8年5月臨時会の公式提出議案一覧等に承認第2号として掲載されています。結果は「承認」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-may-extra-03",
+   "level": "normal",
+   "summary": "「専決処分の承認について（豊田市国民健康保険税条例の一部を改正する条例）」は、令和8年5月臨時会の公式提出議案一覧等に承認第3号として掲載されています。結果は「承認」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の承認について（豊田市国民健康保険税条例の一部を改正する条例）」は、令和8年5月臨時会の公式提出議案一覧等に承認第3号として掲載されています。結果は「承認」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-may-extra-04",
+   "level": "normal",
+   "summary": "「経営状況の報告について（だより表記: 経営状況の報告（土地開発公社はじめ20件））」は、令和8年5月臨時会の公式提出議案一覧等に報告第3号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「経営状況の報告について（だより表記: 経営状況の報告（土地開発公社はじめ20件））」は、令和8年5月臨時会の公式提出議案一覧等に報告第3号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-may-extra-05",
+   "level": "normal",
+   "summary": "「専決処分の報告について（だより表記: 専決処分の報告（損害賠償額の決定1件））」は、令和8年5月臨時会の公式提出議案一覧等に報告第4号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について（だより表記: 専決処分の報告（損害賠償額の決定1件））」は、令和8年5月臨時会の公式提出議案一覧等に報告第4号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-may-extra-06",
+   "level": "normal",
+   "summary": "「監査委員の選任について（だより表記: 監査委員の選任（新任：羽根田 利明 氏））」は、令和8年5月臨時会の公式提出議案一覧等に同意第2号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「監査委員の選任について（だより表記: 監査委員の選任（新任：羽根田 利明 氏））」は、令和8年5月臨時会の公式提出議案一覧等に同意第2号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-may-extra-07",
+   "level": "normal",
+   "summary": "「特別委員会の設置」は、令和8年5月臨時会の公式提出議案一覧等に議員提出議案第1号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「特別委員会の設置」は、令和8年5月臨時会の公式提出議案一覧等に議員提出議案第1号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1887.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-01",
+   "level": "normal",
+   "summary": "「専決処分の報告について」は、令和8年6月定例会の公式提出議案一覧等に報告第5号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」は、令和8年6月定例会の公式提出議案一覧等に報告第5号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-02",
+   "level": "normal",
+   "summary": "「継続費等の報告について」は、令和8年6月定例会の公式提出議案一覧等に報告第6号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「継続費等の報告について」は、令和8年6月定例会の公式提出議案一覧等に報告第6号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-03",
+   "level": "normal",
+   "summary": "「豊田市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第70号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第70号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-04",
+   "level": "normal",
+   "summary": "「豊田市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第71号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第71号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-05",
+   "level": "normal",
+   "summary": "「豊田市職員特殊勤務手当条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第72号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市職員特殊勤務手当条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第72号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-06",
+   "level": "normal",
+   "summary": "「豊田市市税条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第73号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市市税条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第73号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-07",
+   "level": "normal",
+   "summary": "「豊田市都市計画税条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第74号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市都市計画税条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第74号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-08",
+   "level": "normal",
+   "summary": "「豊田市手数料条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第75号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市手数料条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第75号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-09",
+   "level": "normal",
+   "summary": "「豊田市印鑑条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第76号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市印鑑条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第76号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-10",
+   "level": "normal",
+   "summary": "「令和８年度豊田市一般会計補正予算」は、令和8年6月定例会の公式提出議案一覧等に議案第77号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市一般会計補正予算」は、令和8年6月定例会の公式提出議案一覧等に議案第77号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-11",
+   "level": "normal",
+   "summary": "「令和８年度豊田市卸売市場特別会計補正予算」は、令和8年6月定例会の公式提出議案一覧等に議案第78号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市卸売市場特別会計補正予算」は、令和8年6月定例会の公式提出議案一覧等に議案第78号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-12",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について（豊田市駅西口周辺整備工事）」は、令和8年6月定例会の公式提出議案一覧等に議案第79号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の変更について（豊田市駅西口周辺整備工事）」は、令和8年6月定例会の公式提出議案一覧等に議案第79号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-13",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について（市道豊田西部２号線道路新設工事）」は、令和8年6月定例会の公式提出議案一覧等に議案第80号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の変更について（市道豊田西部２号線道路新設工事）」は、令和8年6月定例会の公式提出議案一覧等に議案第80号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-14",
+   "level": "normal",
+   "summary": "「財産の取得について（消防ポンプ自動車）」は、令和8年6月定例会の公式提出議案一覧等に議案第81号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（消防ポンプ自動車）」は、令和8年6月定例会の公式提出議案一覧等に議案第81号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-15",
+   "level": "normal",
+   "summary": "「財産の取得について（指揮車）」は、令和8年6月定例会の公式提出議案一覧等に議案第82号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（指揮車）」は、令和8年6月定例会の公式提出議案一覧等に議案第82号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-16",
+   "level": "normal",
+   "summary": "「財産の処分について（タブレット端末等）」は、令和8年6月定例会の公式提出議案一覧等に議案第83号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の処分について（タブレット端末等）」は、令和8年6月定例会の公式提出議案一覧等に議案第83号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-17",
+   "level": "normal",
+   "summary": "「財産取得に係る変更について（中央公園スポーツパーク人工芝グラウンド等）」は、令和8年6月定例会の公式提出議案一覧等に議案第84号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産取得に係る変更について（中央公園スポーツパーク人工芝グラウンド等）」は、令和8年6月定例会の公式提出議案一覧等に議案第84号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-18",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市駅西口ペデストリアンデッキ広場）」は、令和8年6月定例会の公式提出議案一覧等に議案第85号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市駅西口ペデストリアンデッキ広場）」は、令和8年6月定例会の公式提出議案一覧等に議案第85号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-19",
+   "level": "normal",
+   "summary": "「指定管理者の指定の期間の変更について（豊田市足助プール）」は、令和8年6月定例会の公式提出議案一覧等に議案第86号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定の期間の変更について（豊田市足助プール）」は、令和8年6月定例会の公式提出議案一覧等に議案第86号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-20",
+   "level": "normal",
+   "summary": "「損害賠償額の決定について（道路の管理瑕疵による物損事故）」は、令和8年6月定例会の公式提出議案一覧等に議案第87号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「損害賠償額の決定について（道路の管理瑕疵による物損事故）」は、令和8年6月定例会の公式提出議案一覧等に議案第87号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-21",
+   "level": "normal",
+   "summary": "「豊田市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第88号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式提出議案一覧等に議案第88号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-22",
+   "level": "normal",
+   "summary": "「農業委員会委員の選任について」は、令和8年6月定例会の公式提出議案一覧等に同意第3号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「農業委員会委員の選任について」は、令和8年6月定例会の公式提出議案一覧等に同意第3号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-23",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦について」は、令和8年6月定例会の公式提出議案一覧等に同意第4号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦について」は、令和8年6月定例会の公式提出議案一覧等に同意第4号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-24",
+   "level": "normal",
+   "summary": "「専決処分の報告について」は、令和8年6月定例会の公式提出議案一覧等に報告第7号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」は、令和8年6月定例会の公式提出議案一覧等に報告第7号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-25",
+   "level": "normal",
+   "summary": "「地方財政の充実・強化を求める意見書」は、令和8年6月定例会の公式提出議案一覧等に意見書として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「地方財政の充実・強化を求める意見書」は、令和8年6月定例会の公式提出議案一覧等に意見書として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-01",
+   "level": "normal",
+   "summary": "「経営状況の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第8号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「経営状況の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第8号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-02",
+   "level": "normal",
+   "summary": "「専決処分の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第9号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第9号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-03",
+   "level": "normal",
+   "summary": "「令和７年度決算に係る健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第10号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度決算に係る健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第10号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-04",
+   "level": "normal",
+   "summary": "「令和７年度豊田市一般会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第4号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市一般会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第4号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-05",
+   "level": "normal",
+   "summary": "「令和７年度豊田市国民健康保険特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第5号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市国民健康保険特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第5号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-06",
+   "level": "normal",
+   "summary": "「令和７年度豊田市都市計画事業土地区画整理特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第6号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市都市計画事業土地区画整理特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第6号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-07",
+   "level": "normal",
+   "summary": "「令和７年度豊田市分譲住宅建設事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第7号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市分譲住宅建設事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第7号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-08",
+   "level": "normal",
+   "summary": "「令和７年度豊田市卸売市場特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第8号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市卸売市場特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第8号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-09",
+   "level": "normal",
+   "summary": "「令和７年度豊田市水道水源保全事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第9号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市水道水源保全事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第9号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-10",
+   "level": "normal",
+   "summary": "「令和７年度豊田市母子父子寡婦福祉資金貸付事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第10号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市母子父子寡婦福祉資金貸付事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第10号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-11",
+   "level": "normal",
+   "summary": "「令和７年度豊田市介護保険事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第11号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市介護保険事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第11号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-12",
+   "level": "normal",
+   "summary": "「令和７年度豊田市財産区特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第12号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市財産区特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第12号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-13",
+   "level": "normal",
+   "summary": "「令和７年度豊田市後期高齢者医療特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第13号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市後期高齢者医療特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第13号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-14",
+   "level": "normal",
+   "summary": "「令和７年度豊田市産業用地造成事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第14号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市産業用地造成事業特別会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第14号として掲載されています。結果は「認定」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-15",
+   "level": "normal",
+   "summary": "「令和７年度豊田市水道事業会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第15号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市水道事業会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第15号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-16",
+   "level": "normal",
+   "summary": "「令和７年度豊田市下水道事業会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第16号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和７年度豊田市下水道事業会計決算」は、令和8年9月定例会の公式提出議案一覧等に承認第16号として掲載されています。結果は「認定（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-17",
+   "level": "normal",
+   "summary": "「豊田市市税条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第89号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市市税条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第89号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-18",
+   "level": "normal",
+   "summary": "「豊田市財産区管理会条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第90号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市財産区管理会条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第90号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-19",
+   "level": "normal",
+   "summary": "「豊田市立学校施設開放条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第91号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市立学校施設開放条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第91号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-20",
+   "level": "normal",
+   "summary": "「豊田地域文化広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第92号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田地域文化広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第92号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-21",
+   "level": "normal",
+   "summary": "「豊田市美術館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第93号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市美術館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第93号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-22",
+   "level": "normal",
+   "summary": "「豊田市伝統的建造物群保存地区保存条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第94号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市伝統的建造物群保存地区保存条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第94号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-23",
+   "level": "normal",
+   "summary": "「豊田市文化財施設条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第95号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市文化財施設条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第95号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-24",
+   "level": "normal",
+   "summary": "「豊田市青少年育成施設条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第96号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市青少年育成施設条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第96号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-25",
+   "level": "normal",
+   "summary": "「豊田市体育施設条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第97号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市体育施設条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第97号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-26",
+   "level": "normal",
+   "summary": "「豊田市認可地縁団体印鑑条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第98号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市認可地縁団体印鑑条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第98号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-27",
+   "level": "normal",
+   "summary": "「とよた市民活動センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第99号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「とよた市民活動センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第99号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-28",
+   "level": "normal",
+   "summary": "「豊田市六鹿会館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第100号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市六鹿会館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第100号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-29",
+   "level": "normal",
+   "summary": "「豊田市民広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第101号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市民広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第101号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-30",
+   "level": "normal",
+   "summary": "「豊田市交流館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第102号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市交流館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第102号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-31",
+   "level": "normal",
+   "summary": "「豊田市コミュニティセンター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第103号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市コミュニティセンター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第103号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-32",
+   "level": "normal",
+   "summary": "「豊田市平戸橋いこいの広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第104号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市平戸橋いこいの広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第104号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-33",
+   "level": "normal",
+   "summary": "「豊田市猿投棒の手ふれあい広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第105号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市猿投棒の手ふれあい広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第105号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-34",
+   "level": "normal",
+   "summary": "「豊田市石畳ふれあい広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第106号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市石畳ふれあい広場条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第106号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-35",
+   "level": "normal",
+   "summary": "「豊田市藤岡ふれあいの館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第107号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市藤岡ふれあいの館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第107号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-36",
+   "level": "normal",
+   "summary": "「豊田市一般廃棄物処理施設の設置に係る生活環境影響調査結果の縦覧の手続等に関する条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第108号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市一般廃棄物処理施設の設置に係る生活環境影響調査結果の縦覧の手続等に関する条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第108号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-37",
+   "level": "normal",
+   "summary": "「豊田市下山保健福祉センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第109号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市下山保健福祉センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第109号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-38",
+   "level": "normal",
+   "summary": "「豊田市障害者総合福祉会館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第110号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市障害者総合福祉会館条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第110号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-39",
+   "level": "normal",
+   "summary": "「豊田市高岡農村環境改善センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第111号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市高岡農村環境改善センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第111号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-40",
+   "level": "normal",
+   "summary": "「豊田市農林漁家高齢者センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第112号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市農林漁家高齢者センター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第112号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-41",
+   "level": "normal",
+   "summary": "「豊田市トレーニングセンター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第113号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市トレーニングセンター条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第113号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-42",
+   "level": "normal",
+   "summary": "「豊田市小原和紙のふるさと条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第114号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市小原和紙のふるさと条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第114号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-43",
+   "level": "normal",
+   "summary": "「豊田市都市公園使用料及び利用料金条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第115号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市都市公園使用料及び利用料金条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第115号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-44",
+   "level": "normal",
+   "summary": "「豊田市緑化推進条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第116号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市緑化推進条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第116号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-45",
+   "level": "normal",
+   "summary": "「豊田市移動等円滑化のために必要な道路の構造に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第117号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市移動等円滑化のために必要な道路の構造に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第117号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-46",
+   "level": "normal",
+   "summary": "「豊田市地区計画等の区域内における建築物制限条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第118号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市地区計画等の区域内における建築物制限条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第118号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-47",
+   "level": "normal",
+   "summary": "「豊田市営住宅条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第119号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市営住宅条例の一部を改正する条例」は、令和8年9月定例会の公式提出議案一覧等に議案第119号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-48",
+   "level": "normal",
+   "summary": "「令和８年度豊田市一般会計補正予算」は、令和8年9月定例会の公式提出議案一覧等に議案第120号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市一般会計補正予算」は、令和8年9月定例会の公式提出議案一覧等に議案第120号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-49",
+   "level": "normal",
+   "summary": "「令和８年度豊田市介護保険事業特別会計補正予算」は、令和8年9月定例会の公式提出議案一覧等に議案第121号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市介護保険事業特別会計補正予算」は、令和8年9月定例会の公式提出議案一覧等に議案第121号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-50",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について（豊田市小原交流館長寿命化改修空調・管工事）」は、令和8年9月定例会の公式提出議案一覧等に議案第122号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について（豊田市小原交流館長寿命化改修空調・管工事）」は、令和8年9月定例会の公式提出議案一覧等に議案第122号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-51",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について（豊田市駅東口ペデストリアンデッキ撤去工事）」は、令和8年9月定例会の公式提出議案一覧等に議案第123号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について（豊田市駅東口ペデストリアンデッキ撤去工事）」は、令和8年9月定例会の公式提出議案一覧等に議案第123号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-52",
+   "level": "normal",
+   "summary": "「財産の無償譲渡について（池田格納庫（池田町地内））」は、令和8年9月定例会の公式提出議案一覧等に議案第124号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の無償譲渡について（池田格納庫（池田町地内））」は、令和8年9月定例会の公式提出議案一覧等に議案第124号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-53",
+   "level": "normal",
+   "summary": "「財産の取得について（圧雪車）」は、令和8年9月定例会の公式提出議案一覧等に議案第125号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（圧雪車）」は、令和8年9月定例会の公式提出議案一覧等に議案第125号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-54",
+   "level": "normal",
+   "summary": "「財産の取得について（豊田地域文化広場ほか７施設の体育館・武道場の空調設備）」は、令和8年9月定例会の公式提出議案一覧等に議案第126号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（豊田地域文化広場ほか７施設の体育館・武道場の空調設備）」は、令和8年9月定例会の公式提出議案一覧等に議案第126号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-55",
+   "level": "normal",
+   "summary": "「財産の取得について（豊田市松平体育館ほか６施設の体育館・武道場の空調設備）」は、令和8年9月定例会の公式提出議案一覧等に議案第127号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（豊田市松平体育館ほか６施設の体育館・武道場の空調設備）」は、令和8年9月定例会の公式提出議案一覧等に議案第127号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-56",
+   "level": "normal",
+   "summary": "「財産の取得について（ＬＥＤ道路照明灯具等）」は、令和8年9月定例会の公式提出議案一覧等に議案第128号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（ＬＥＤ道路照明灯具等）」は、令和8年9月定例会の公式提出議案一覧等に議案第128号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-57",
+   "level": "normal",
+   "summary": "「財産の取得について（議事堂映像・音響システム）」は、令和8年9月定例会の公式提出議案一覧等に議案第129号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（議事堂映像・音響システム）」は、令和8年9月定例会の公式提出議案一覧等に議案第129号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-58",
+   "level": "normal",
+   "summary": "「財産の取得について（複合遊具等（豊田市立越戸こども園ほか１２施設））」は、令和8年9月定例会の公式提出議案一覧等に議案第130号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（複合遊具等（豊田市立越戸こども園ほか１２施設））」は、令和8年9月定例会の公式提出議案一覧等に議案第130号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-59",
+   "level": "normal",
+   "summary": "「財産の取得について（複合遊具等（豊田市立松平こども園ほか９施設））」は、令和8年9月定例会の公式提出議案一覧等に議案第131号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（複合遊具等（豊田市立松平こども園ほか９施設））」は、令和8年9月定例会の公式提出議案一覧等に議案第131号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-60",
+   "level": "normal",
+   "summary": "「損害賠償額の決定について（駐車場の管理瑕疵による物損事故）」は、令和8年9月定例会の公式提出議案一覧等に議案第132号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「損害賠償額の決定について（駐車場の管理瑕疵による物損事故）」は、令和8年9月定例会の公式提出議案一覧等に議案第132号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-61",
+   "level": "normal",
+   "summary": "「専決処分の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第11号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」は、令和8年9月定例会の公式提出議案一覧等に報告第11号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-62",
+   "level": "normal",
+   "summary": "「同意案件（件名は公式資料で未確認）」は、令和8年9月定例会の公式提出議案一覧等に同意として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「同意案件（件名は公式資料で未確認）」は、令和8年9月定例会の公式提出議案一覧等に同意として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-63",
+   "level": "normal",
+   "summary": "「同意案件（件名は公式資料で未確認）」は、令和8年9月定例会の公式提出議案一覧等に同意として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「同意案件（件名は公式資料で未確認）」は、令和8年9月定例会の公式提出議案一覧等に同意として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-sept-64",
+   "level": "normal",
+   "summary": "「陳情（件名は公式資料で未確認）」は、令和8年9月定例会の公式提出議案一覧等に陳情として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「陳情（件名は公式資料で未確認）」は、令和8年9月定例会の公式提出議案一覧等に陳情として掲載されています。結果は「結果は目視転記待ち（議決結果一覧の確認が必要）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1908.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-01",
+   "level": "normal",
+   "summary": "「経営状況の報告について」は、令和8年12月定例会の公式提出議案一覧等に報告第12号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「経営状況の報告について」は、令和8年12月定例会の公式提出議案一覧等に報告第12号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-02",
+   "level": "normal",
+   "summary": "「専決処分の報告について」は、令和8年12月定例会の公式提出議案一覧等に報告第13号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「専決処分の報告について」は、令和8年12月定例会の公式提出議案一覧等に報告第13号として掲載されています。結果は「報告」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-03",
+   "level": "normal",
+   "summary": "「豊田市事務分掌条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第133号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市事務分掌条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第133号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-04",
+   "level": "normal",
+   "summary": "「豊田市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第134号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第134号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-05",
+   "level": "normal",
+   "summary": "「豊田市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第135号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第135号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-06",
+   "level": "normal",
+   "summary": "「豊田市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第136号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第136号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-07",
+   "level": "normal",
+   "summary": "「豊田市非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第137号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第137号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-08",
+   "level": "normal",
+   "summary": "「豊田市会計年度任用職員の報酬等に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第138号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市会計年度任用職員の報酬等に関する条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第138号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-09",
+   "level": "normal",
+   "summary": "「豊田市特別職職員の給与を定める条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第139号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市特別職職員の給与を定める条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第139号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-10",
+   "level": "normal",
+   "summary": "「豊田市職員給与条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第140号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市職員給与条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第140号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-11",
+   "level": "normal",
+   "summary": "「豊田市職員退職手当条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第141号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市職員退職手当条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第141号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-12",
+   "level": "normal",
+   "summary": "「豊田市手数料条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第142号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市手数料条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第142号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-13",
+   "level": "normal",
+   "summary": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係条例の整備に関する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第143号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係条例の整備に関する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第143号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-14",
+   "level": "normal",
+   "summary": "「豊田市児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第144号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第144号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-15",
+   "level": "normal",
+   "summary": "「豊田市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第145号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第145号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-16",
+   "level": "normal",
+   "summary": "「豊田市景観条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第146号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市景観条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第146号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-17",
+   "level": "normal",
+   "summary": "「豊田市水道事業給水条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第147号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市水道事業給水条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第147号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-18",
+   "level": "normal",
+   "summary": "「豊田市公共下水道条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第148号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市公共下水道条例の一部を改正する条例」は、令和8年12月定例会の公式提出議案一覧等に議案第148号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-19",
+   "level": "normal",
+   "summary": "「令和８年度豊田市一般会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第149号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市一般会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第149号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-20",
+   "level": "normal",
+   "summary": "「令和８年度豊田市国民健康保険特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第150号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市国民健康保険特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第150号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-21",
+   "level": "normal",
+   "summary": "「令和８年度豊田市都市計画事業土地区画整理特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第151号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市都市計画事業土地区画整理特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第151号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-22",
+   "level": "normal",
+   "summary": "「令和８年度豊田市分譲住宅建設事業特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第152号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市分譲住宅建設事業特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第152号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-23",
+   "level": "normal",
+   "summary": "「令和８年度豊田市卸売市場特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第153号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市卸売市場特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第153号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-24",
+   "level": "normal",
+   "summary": "「令和８年度豊田市介護保険事業特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第154号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市介護保険事業特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第154号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-25",
+   "level": "normal",
+   "summary": "「令和８年度豊田市後期高齢者医療特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第155号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市後期高齢者医療特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第155号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-26",
+   "level": "normal",
+   "summary": "「令和８年度豊田市産業用地造成事業特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第156号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「令和８年度豊田市産業用地造成事業特別会計補正予算」は、令和8年12月定例会の公式提出議案一覧等に議案第156号として掲載されています。結果は「原案可決（新しい風とよたが反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-27",
+   "level": "normal",
+   "summary": "「工事請負契約の締結について（普通河川桑原川河川改良工事）」は、令和8年12月定例会の公式提出議案一覧等に議案第157号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の締結について（普通河川桑原川河川改良工事）」は、令和8年12月定例会の公式提出議案一覧等に議案第157号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-28",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について（豊田土橋土地区画整理事業道路築造工事）」は、令和8年12月定例会の公式提出議案一覧等に議案第158号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の変更について（豊田土橋土地区画整理事業道路築造工事）」は、令和8年12月定例会の公式提出議案一覧等に議案第158号として掲載されています。結果は「原案可決（新しい風とよた・諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-29",
+   "level": "normal",
+   "summary": "「工事請負契約の変更について（都市計画道路高橋細谷線道路改良工事（長興寺第１工区その４））」は、令和8年12月定例会の公式提出議案一覧等に議案第159号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「工事請負契約の変更について（都市計画道路高橋細谷線道路改良工事（長興寺第１工区その４））」は、令和8年12月定例会の公式提出議案一覧等に議案第159号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-30",
+   "level": "normal",
+   "summary": "「財産の取得について（豊田市役所東庁舎ＬＥＤ照明器具）」は、令和8年12月定例会の公式提出議案一覧等に議案第160号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「財産の取得について（豊田市役所東庁舎ＬＥＤ照明器具）」は、令和8年12月定例会の公式提出議案一覧等に議案第160号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-31",
+   "level": "normal",
+   "summary": "「損害賠償額の決定について（市有地の管理瑕疵による物損事故）」は、令和8年12月定例会の公式提出議案一覧等に議案第161号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「損害賠償額の決定について（市有地の管理瑕疵による物損事故）」は、令和8年12月定例会の公式提出議案一覧等に議案第161号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-32",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市民芸館ほか３施設）」は、令和8年12月定例会の公式提出議案一覧等に議案第162号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市民芸館ほか３施設）」は、令和8年12月定例会の公式提出議案一覧等に議案第162号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-33",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（城跡公園足助城）」は、令和8年12月定例会の公式提出議案一覧等に議案第163号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（城跡公園足助城）」は、令和8年12月定例会の公式提出議案一覧等に議案第163号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-34",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市総合体育館及び豊田市武道館）」は、令和8年12月定例会の公式提出議案一覧等に議案第164号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市総合体育館及び豊田市武道館）」は、令和8年12月定例会の公式提出議案一覧等に議案第164号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-35",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市梅坪浄水運動広場）」は、令和8年12月定例会の公式提出議案一覧等に議案第165号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市梅坪浄水運動広場）」は、令和8年12月定例会の公式提出議案一覧等に議案第165号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-36",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市足助プール）」は、令和8年12月定例会の公式提出議案一覧等に議案第166号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市足助プール）」は、令和8年12月定例会の公式提出議案一覧等に議案第166号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-37",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市百年草）」は、令和8年12月定例会の公式提出議案一覧等に議案第167号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市百年草）」は、令和8年12月定例会の公式提出議案一覧等に議案第167号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-38",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（旭農林会館）」は、令和8年12月定例会の公式提出議案一覧等に議案第168号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（旭農林会館）」は、令和8年12月定例会の公式提出議案一覧等に議案第168号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-39",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市森林会館）」は、令和8年12月定例会の公式提出議案一覧等に議案第169号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市森林会館）」は、令和8年12月定例会の公式提出議案一覧等に議案第169号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-40",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（豊田市香嵐渓施設）」は、令和8年12月定例会の公式提出議案一覧等に議案第170号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（豊田市香嵐渓施設）」は、令和8年12月定例会の公式提出議案一覧等に議案第170号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-41",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（井上公園水泳場）」は、令和8年12月定例会の公式提出議案一覧等に議案第171号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（井上公園水泳場）」は、令和8年12月定例会の公式提出議案一覧等に議案第171号として掲載されています。結果は「原案可決（諸派が反対）」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-42",
+   "level": "normal",
+   "summary": "「指定管理者の指定について（貝津駅前駐車場ほか４駐車場）」は、令和8年12月定例会の公式提出議案一覧等に議案第172号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「指定管理者の指定について（貝津駅前駐車場ほか４駐車場）」は、令和8年12月定例会の公式提出議案一覧等に議案第172号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-43",
+   "level": "normal",
+   "summary": "「豊田市土地開発公社定款の変更について」は、令和8年12月定例会の公式提出議案一覧等に議案第173号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「豊田市土地開発公社定款の変更について」は、令和8年12月定例会の公式提出議案一覧等に議案第173号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-44",
+   "level": "normal",
+   "summary": "「和解の成立について（豊田市博物館常設展示室整備追完請求事件）」は、令和8年12月定例会の公式提出議案一覧等に議案第174号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「和解の成立について（豊田市博物館常設展示室整備追完請求事件）」は、令和8年12月定例会の公式提出議案一覧等に議案第174号として掲載されています。結果は「原案可決」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-45",
+   "level": "normal",
+   "summary": "「人権擁護委員の推薦について」は、令和8年12月定例会の公式提出議案一覧等に同意第7号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「人権擁護委員の推薦について」は、令和8年12月定例会の公式提出議案一覧等に同意第7号として掲載されています。結果は「同意」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  },
+  {
+   "bill_id": "toyota-r8-june-26",
+   "level": "normal",
+   "summary": "「請願（件名は公式資料で未確認）」は、令和8年6月定例会に請願第1号として提出されました。結果は「不採択」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「請願（件名は公式資料で未確認）」は、令和8年6月定例会に請願第1号として提出されました。結果は「不採択」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation1893.html"
+  },
+  {
+   "bill_id": "toyota-r8-dec-46",
+   "level": "normal",
+   "summary": "「請願（件名は公式資料で未確認）」は、令和8年12月定例会に請願第2号として提出されました。結果は「不採択」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "body": "「請願（件名は公式資料で未確認）」は、令和8年12月定例会に請願第2号として提出されました。結果は「不採択」です。公式資料（豊田市議会公式サイト）に基づきます。",
+   "source_url": "https://www.toyota-shigikai.jp/presentation.html"
+  }
+ ],
+ "general_questions": [
+  {
+   "session_id": "r8-june",
+   "member_name": "水野博史",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "市民生活向上につなげる総合計画",
+    "賑わいのある東口まちなか広場の創出"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "吉野英国",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "さらなる市内産業の発展に向けた取組"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "近藤厚司",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "超高齢社会におけるこれからの地域福祉",
+    "生活と産業を支える上下水道の未来を考える"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "杉浦健史",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "未来を見据えた公園のあり方",
+    "産業の担い手確保と人材支援機能の深化"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "小島政直",
+   "faction": "公明党豊田市議団",
+   "topics": [
+    "子どもが安心できる居場所づくり",
+    "誰もが健やかに暮らせるまち・とよたを目指して"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "奥村峰生",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "豊田市駅周辺整備と活性化に向けた取組"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "鈴本昌秋",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "災害から市民の生命・財産を守るべき備え",
+    "AI活用の現状と動向"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "山本義勝",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "災害対応力を高める危機管理体制の強化"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "中島竜二",
+   "faction": "新しい風とよた",
+   "topics": [
+    "学校給食における「はしセット」のあり方",
+    "豊田市駅西口における視覚障がい者通行への支援"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "酒井斉",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "誰もが「つながり合う」まちづくり",
+    "未来を拓く学校図書館"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "西田ひさよ",
+   "faction": "新しい風とよた",
+   "topics": [
+    "豊田市平和都市宣言と国の安全保障戦略",
+    "子どもたちのデジタル機器利用に関する懸念"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "岡田耕一",
+   "faction": "新しい風とよた",
+   "topics": [
+    "市立学校における働きやすさと働きがいの両立",
+    "本市の公共施設の適正利用について考える"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "福岡靖純",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "共に創る多文化共生のまちへ"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "武田一夫",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "拠点連携型都市に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "木本文也",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "とよた地域クラブ活動の未来に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "石川要一",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "防犯拠点となる地域安全安心ステーションの展開",
+    "学校給食の牛乳パック年間18万本廃棄への対応"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "中村孝浩",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "将来を担う子ども達の新しい教育への取組"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 17
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "日當浩介",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "マイナンバーカード利活用の推進",
+    "多文化共生社会の実現に向けた日本語教育の推進"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 18
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "根本美春",
+   "faction": "諸派",
+   "topics": [
+    "きめ細かな教育の推進",
+    "学校教育に係る費用の負担軽減",
+    "公園の整備計画"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 19
+  },
+  {
+   "session_id": "r8-june",
+   "member_name": "松原一也",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "プラスチック資源循環の加速",
+    "地域に潜む感染症リスク"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/representation1897.html",
+   "sort_order": 20
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "寺田康生",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "防災連携体制の強化に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "都築清之",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "「クルマのまち」の公共交通と自動運転"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "田代研",
+   "faction": "公明党豊田市議団",
+   "topics": [
+    "高齢者肺炎球菌結合型ワクチン独自助成創設"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "塩谷雅樹",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "学校給食の取組"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "鈴木孝英",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "こども誰でも通園制度プラスの充実"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "窪谷文克",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "都市部のまちづくり"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "深津秀仁",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "大規模林野火災の備え"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "中村竹夫",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "市民窓口サービスの在り方"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "西田ひさよ",
+   "faction": "新しい風とよた",
+   "topics": [
+    "労働基準法に基づく教員の労働環境整備"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "兵藤慎也",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "最新被害予測を踏まえた地震防災対策"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "石川嘉仁",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "安心して暮らし続けることができる道路整備"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "安藤寿昭",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "山村地域の居住環境づくり"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "古木吉昭",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "持続可能な自治区運営の実現に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "岡田耕一",
+   "faction": "新しい風とよた",
+   "topics": [
+    "工事請負契約等の変更に係る議決前着工のあり方"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "根本美春",
+   "faction": "諸派",
+   "topics": [
+    "おいでんバス無料化と利便性向上"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-sept",
+   "member_name": "中尾俊和",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "暑さ対策の推進"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://toyota-shigikai.jp/system/?code=download&s=1920&n=1",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "海老澤要造",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "未来のまちづくりへの財政出動",
+    "高齢者の移動支援に資する地域公共交通"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 1
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "西田ひさよ",
+   "faction": "新しい風とよた",
+   "topics": [
+    "こども性暴力防止法と包括的性教育"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 2
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "吉野英国",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "誰もが利用しやすい窓口サービス",
+    "豪雨災害への対策の推進"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 3
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "日當浩介",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "熊本地震の教訓を生かした防災対策"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 4
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "松原一也",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "市民生活と産業を支える水素社会",
+    "文化を生かしたまちづくりと学芸員の体制"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 5
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "大石智里",
+   "faction": "公明党豊田市議団",
+   "topics": [
+    "合葬式墓地の整備と墓じまい支援",
+    "障がい者の外出を阻まないトイレの環境整備"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 6
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "杉浦健史",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "わがまち自慢の公園をめざして"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 7
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "榎屋小百合",
+   "faction": "公明党豊田市議団",
+   "topics": [
+    "大規模災害時における人的受援体制の実効性向上",
+    "異常気象から児童生徒を守る学校の安全対策"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 8
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "鈴木章",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "歴史ツーリズムを活用した地域活性化"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 9
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "岡田耕一",
+   "faction": "新しい風とよた",
+   "topics": [
+    "中央公園への中日ファーム拠点誘致問題を考える"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 10
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "鈴本昌秋",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "放課後児童クラブ「子ども中心の質の向上」",
+    "限界集落維持に向けた現状と今後の取組"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 11
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "福岡靖純",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "都市計画と道路行政の関係性"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 12
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "武田一夫",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "生き抜く力を育てる取組",
+    "地域とともにある学校の取組"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 13
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "近藤厚司",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "管理不足の空き家を減らすために",
+    "安心して介護サービスを受けられる社会に向けて",
+    "藤岡支所周辺における生活拠点整備に向けて"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 14
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "奥村峰生",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "豊田おいでんまつりの新たな展開"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 15
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "山本義勝",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "現場対応力を備えた消防・救急体制",
+    "豊田市の目指す交通安全の姿"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 16
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "酒井斉",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "市民目線の窓口サービス",
+    "生活を支える地域公共交通"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 17
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "太田博康",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "まちづくりにおける土地区画整理事業の考え方"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 18
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "石川要一",
+   "faction": "豊田市議会自民クラブ議員団",
+   "topics": [
+    "これまでの一般質問を振り返って"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 19
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "中村孝浩",
+   "faction": "豊田市議会市民フォーラム",
+   "topics": [
+    "高齢者の交通安全の取組",
+    "高齢者の移動手段の充実"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 20
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "中島竜二",
+   "faction": "新しい風とよた",
+   "topics": [
+    "本市におけるプール施設のあり方"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 21
+  },
+  {
+   "session_id": "r8-dec",
+   "member_name": "根本美春",
+   "faction": "諸派",
+   "topics": [
+    "核兵器廃絶への本市の取組",
+    "市民が憩う、森と緑の豊かな公園を"
+   ],
+   "answer_summary": null,
+   "notice_only": true,
+   "source_url": "https://www.toyota-shigikai.jp/representation.html",
+   "sort_order": 22
+  }
+ ],
+ "councilors": [
+  {
+   "seat_number": 1,
+   "name": "板垣清志",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 2,
+   "name": "水野博史",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 3,
+   "name": "寺田康生",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 4,
+   "name": "海老澤要造",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 5,
+   "name": "鈴木章",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 6,
+   "name": "太田博康",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 7,
+   "name": "羽根田利明",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 8,
+   "name": "山田主成",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 9,
+   "name": "木本文也",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 10,
+   "name": "窪谷文克",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 11,
+   "name": "北川敏崇",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 12,
+   "name": "杉本寛文",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 13,
+   "name": "浅井保孝",
+   "role": "副議長",
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 14,
+   "name": "岩田淳",
+   "role": "議長",
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 15,
+   "name": "奥村峰生",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 16,
+   "name": "福岡靖純",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 17,
+   "name": "深津秀仁",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 18,
+   "name": "石川嘉仁",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 19,
+   "name": "杉浦健史",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 20,
+   "name": "近藤厚司",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 21,
+   "name": "安藤寿昭",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 22,
+   "name": "中村竹夫",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 23,
+   "name": "松原一也",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 24,
+   "name": "鈴本昌秋",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 25,
+   "name": "石川要一",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 26,
+   "name": "酒井斉",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 27,
+   "name": "都築清之",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 28,
+   "name": "兵藤慎也",
+   "role": null,
+   "faction": "豊田市議会自民クラブ議員団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 29,
+   "name": "塩谷雅樹",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 30,
+   "name": "吉野英国",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 31,
+   "name": "山本義勝",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 32,
+   "name": "中村孝浩",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 33,
+   "name": "古木吉昭",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 34,
+   "name": "日當浩介",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 35,
+   "name": "鈴木孝英",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 36,
+   "name": "中尾俊和",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 37,
+   "name": "武田一夫",
+   "role": null,
+   "faction": "豊田市議会市民フォーラム",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 38,
+   "name": "田代研",
+   "role": null,
+   "faction": "公明党豊田市議団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 39,
+   "name": "榎屋小百合",
+   "role": null,
+   "faction": "公明党豊田市議団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 40,
+   "name": "大石智里",
+   "role": null,
+   "faction": "公明党豊田市議団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 41,
+   "name": "小島政直",
+   "role": null,
+   "faction": "公明党豊田市議団",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 42,
+   "name": "中島竜二",
+   "role": null,
+   "faction": "新しい風とよた",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 43,
+   "name": "岡田耕一",
+   "role": null,
+   "faction": "新しい風とよた",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 44,
+   "name": "西田ひさよ",
+   "role": null,
+   "faction": "新しい風とよた",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  },
+  {
+   "seat_number": 45,
+   "name": "根本美春",
+   "role": null,
+   "faction": "諸派",
+   "source_url": "https://www.toyota-shigikai.jp/member.html"
+  }
+ ]
 }
