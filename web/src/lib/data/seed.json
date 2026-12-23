@@ -2,69 +2,47 @@
   "sessions": [
     {
       "id": "r8-april-extra",
-      "name": "令和8年第2回臨時会（4月）",
+      "name": "令和8年第3回臨時会（4月）",
       "kind": "臨時会",
-      "starts_on": "2026-04-21",
-      "ends_on": "2026-04-21",
+      "starts_on": "2026-04-24",
+      "ends_on": "2026-04-24",
       "status": "held",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
       "sort_order": 1,
-      "summary": "2026年4月21日に開かれ、議案等6件を即日審議しました。全件全員賛成で承認・可決されました。一般質問の記載は議会だよりNo.187にありません。"
+      "summary": "2026年4月24日に開かれ、議案等5件を審議しました。全件が同意・承認・原案可決でした。一般質問の有無は公式サイトで未確認です。"
     },
     {
       "id": "r8-june",
       "name": "令和8年第2回定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-03",
-      "ends_on": "2026-06-18",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-23",
       "status": "held",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "sort_order": 2,
-      "summary": "2026年6月3日から18日まで開かれ、議案等14件を議決しました。採決した全件が賛成11・反対0で、意見が分かれた案件はありませんでした。一般質問は7人で、答弁要旨は議会だよりNo.187掲載分ですが本文の転記がまだのため目視転記待ちです。"
-    },
-    {
-      "id": "r8-august-extra3",
-      "name": "令和8年第3回臨時会（8月）",
-      "kind": "臨時会",
-      "starts_on": "2026-08-12",
-      "ends_on": "2026-08-12",
-      "status": "held",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0808_gian.pdf",
-      "sort_order": 3,
-      "summary": "2026年8月12日に開かれ、議案等6件を審議しました。一般会計補正予算（第3号）は賛成5・反対6で否決され、その後開かれた第4回臨時会で一般会計補正予算（第4号）が可決されました。"
-    },
-    {
-      "id": "r8-august-extra4",
-      "name": "令和8年第4回臨時会（8月）",
-      "kind": "臨時会",
-      "starts_on": "2026-08-12",
-      "ends_on": "2026-08-12",
-      "status": "held",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R080812_gian.pdf",
-      "sort_order": 4,
-      "summary": "2026年8月12日に開かれ、一般会計補正予算（第4号）1件を賛成11・反対0で可決しました。"
+      "summary": "2026年6月2日から23日まで開かれ、議案等15件を議決しました。全件が答申・承認・原案可決で、否決・不認定・不採択はありませんでした。一般質問は14人で、答弁要旨は議会だより196号（2026年8月1日発行）掲載分ですが本文の転記がまだのため目視転記待ちです。"
     },
     {
       "id": "r8-september",
       "name": "令和8年第3回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-09-03",
-      "ends_on": "2026-09-18",
+      "starts_on": "2026-08-28",
+      "ends_on": "2026-09-25",
       "status": "held",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
-      "sort_order": 5,
-      "summary": "2026年9月3日から18日まで開かれ、議案等18件を議決しました。保育所条例改正は賛成10・反対2、一般会計補正予算は賛成8・反対3、歯科保健の請願と意見書は賛成7・反対4で採択・可決されました。一般質問は5人で、答弁要旨は議会だより188号掲載分ですが本文の転記がまだのため目視転記待ちです。"
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
+      "sort_order": 3,
+      "summary": "2026年8月28日から9月25日まで開かれ、議案等18件を議決しました。令和7年度決算6件は全て認定され、否決・不認定・不採択はありませんでした。一般質問は15人で、答弁要旨は議会だより197号（2026年11月1日発行）掲載分ですが本文の転記がまだのため目視転記待ちです。"
     },
     {
       "id": "r8-december",
       "name": "令和8年第4回定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-03",
-      "ends_on": "2026-12-17",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-22",
       "status": "held",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
-      "sort_order": 6,
-      "summary": "2026年12月3日から17日まで開かれ、議案等18件を議決しました。審議結果は公表済みで、廃棄物条例改正のみ賛成9・反対1、他は反対なしでした。一般質問は10人で、答弁要旨は未公表のため通告段階です。"
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "sort_order": 4,
+      "summary": "2026年12月1日から22日まで開かれ、議案等33件を議決しました。審議結果は公表済みで、全件が同意・答申・原案可決でした。一般質問は15人で、答弁要旨は未確認のため通告段階です。"
     },
     {
       "id": "r9-march",
@@ -73,1532 +51,1952 @@
       "starts_on": null,
       "ends_on": null,
       "status": "scheduled",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
-      "sort_order": 7,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002822.html",
+      "sort_order": 5,
       "summary": "開催予定です。日程・議案・一般質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "mihama-r8-april-extra-01",
+      "id": "taketoyo-r8-april-extra-01",
       "session_id": "r8-april-extra",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0804_gian.pdf",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "武豊町固定資産評価員の選任について",
+      "result": "同意",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mihama-r8-april-extra-02",
+      "id": "taketoyo-r8-april-extra-02",
       "session_id": "r8-april-extra",
       "number_label": "承認第2号",
       "kind": "承認",
-      "title": "専決処分事項の報告承認について（美浜町税条例の一部改正）",
-      "result": "承認（全員賛成）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "title": "専決処分の承認を求めることについて「武豊町税条例の一部を改正する条例」",
+      "result": "承認",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mihama-r8-april-extra-03",
+      "id": "taketoyo-r8-april-extra-03",
       "session_id": "r8-april-extra",
       "number_label": "承認第3号",
       "kind": "承認",
-      "title": "専決処分事項の報告承認について（美浜町都市計画税条例の一部改正）",
-      "result": "承認（全員賛成）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "title": "専決処分の承認を求めることについて「武豊町都市計画税条例の一部を改正する条例」",
+      "result": "承認",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mihama-r8-april-extra-04",
+      "id": "taketoyo-r8-april-extra-04",
       "session_id": "r8-april-extra",
       "number_label": "承認第4号",
       "kind": "承認",
-      "title": "専決処分事項の報告承認について（美浜町国民健康保険税条例の一部改正）",
-      "result": "承認（全員賛成）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "title": "専決処分の承認を求めることについて「武豊町国民健康保険税条例の一部を改正する条例」",
+      "result": "承認",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mihama-r8-april-extra-05",
+      "id": "taketoyo-r8-april-extra-05",
       "session_id": "r8-april-extra",
-      "number_label": "議案第36号",
+      "number_label": "議案第49号",
       "kind": "議案",
-      "title": "町道奥田・河和線（旧ひえぞ橋）道路改良工事（週休2日）請負契約の締結について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "title": "令和8年度武豊町一般会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mihama-r8-april-extra-06",
-      "session_id": "r8-april-extra",
-      "number_label": "議案第37号",
-      "kind": "議案",
-      "title": "令和8年度美浜町一般会計補正予算（第1号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "mihama-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "令和7年度美浜町一般会計継続費逓次繰越しについて",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "mihama-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "令和7年度美浜町一般会計繰越明許費について",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "mihama-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "令和7年度美浜町一般会計事故繰越しについて",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "mihama-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "令和7年度美浜町水道事業会計予算の繰越しについて",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "mihama-r8-june-05",
+      "id": "taketoyo-r8-june-01",
       "session_id": "r8-june",
       "number_label": "諮問第1号",
       "kind": "諮問",
-      "title": "美浜町人権擁護委員の候補者の推薦について",
-      "result": "答申・異議なし",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "答申",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "taketoyo-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "専決処分の承認を求めることについて「損害賠償の額の決定及び和解の専決処分について」",
+      "result": "承認",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "taketoyo-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "令和8年度武豊町一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "taketoyo-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "武豊町税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "taketoyo-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "武豊町消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mihama-r8-june-06",
+      "id": "taketoyo-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第38号",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "美浜町運動公園の整備事業に関する令和8年度委託業務協定書の締結について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "武豊町水道事業の設置等に関する条例及び武豊町下水道事業の設置等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "mihama-r8-june-07",
+      "id": "taketoyo-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第39号",
+      "number_label": "議案第54号",
       "kind": "議案",
-      "title": "美浜町消防団員等公務災害補償条例の一部を改正する条例について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "武豊町学校給食センター設置条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "mihama-r8-june-08",
+      "id": "taketoyo-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第40号",
+      "number_label": "議案第55号",
       "kind": "議案",
-      "title": "美浜町印鑑の登録及び証明に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "新たに土地が生じたことの確認について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "mihama-r8-june-09",
+      "id": "taketoyo-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第41号",
+      "number_label": "議案第56号",
       "kind": "議案",
-      "title": "美浜町介護保険条例の一部を改正する条例について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "公有水面の埋め立てに伴う字の区域の設定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "mihama-r8-june-10",
+      "id": "taketoyo-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第42号",
+      "number_label": "議案第57号",
       "kind": "議案",
-      "title": "美浜町都市公園条例の一部を改正する条例について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "財産の取得（学校給食センター（新築）厨房用品）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "mihama-r8-june-11",
+      "id": "taketoyo-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議案第43号",
+      "number_label": "議案第58号",
       "kind": "議案",
-      "title": "令和8年度美浜町一般会計補正予算（第2号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "財産の取得（学校給食センター（新築）事務用品）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "mihama-r8-june-12",
+      "id": "taketoyo-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議案第44号",
+      "number_label": "議案第59号",
       "kind": "議案",
-      "title": "令和8年度美浜町介護保険特別会計補正予算（第1号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "財産の処分（小中学校教育用タブレット）について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "mihama-r8-june-13",
+      "id": "taketoyo-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議案第45号",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "美浜町役場冷温水発生機更新工事請負契約の締結について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "衣浦小学校南館校舎トイレ改修工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "mihama-r8-june-14",
+      "id": "taketoyo-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議案第46号",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "体育館空調設備設置工事（週休2日）請負契約の締結について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf",
+      "title": "武豊町総合体育館第3競技場空調設備設置工事請負契約の締結について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "mihama-r8-august-extra3-01",
-      "session_id": "r8-august-extra3",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0808_gian.pdf",
+      "id": "taketoyo-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議員派遣の件",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf",
       "source_is_pdf": true,
-      "sort_order": 1
+      "sort_order": 15
     },
     {
-      "id": "mihama-r8-august-extra3-02",
-      "session_id": "r8-august-extra3",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0808_gian.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "mihama-r8-august-extra3-03",
-      "session_id": "r8-august-extra3",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分事項の報告承認について",
-      "result": "承認（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "mihama-r8-august-extra3-04",
-      "session_id": "r8-august-extra3",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "可搬型発電機物品売買契約の締結について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "mihama-r8-august-extra3-05",
-      "session_id": "r8-august-extra3",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "スポットエアコン一体型セット物品売買契約の締結について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "mihama-r8-august-extra3-06",
-      "session_id": "r8-august-extra3",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和8年度美浜町一般会計補正予算（第3号）",
-      "result": "否決（賛成5・反対6）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "mihama-r8-august-extra4-01",
-      "session_id": "r8-august-extra4",
-      "number_label": "議案第50号",
-      "kind": "議案",
-      "title": "令和8年度美浜町一般会計補正予算（第4号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai2.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "mihama-r8-september-01",
+      "id": "taketoyo-r8-september-01",
       "session_id": "r8-september",
-      "number_label": "同意第2号",
+      "number_label": "同意第5号",
       "kind": "同意",
-      "title": "美浜町教育委員会委員の任命について",
-      "result": "同意（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "武豊町名誉町民の選定について",
+      "result": "同意",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mihama-r8-september-02",
+      "id": "taketoyo-r8-september-02",
       "session_id": "r8-september",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "美浜町の特定の事務を取り扱わせる郵便局の指定等の取消しについて",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "武豊町教育委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mihama-r8-september-03",
+      "id": "taketoyo-r8-september-03",
       "session_id": "r8-september",
-      "number_label": "議案第52号",
+      "number_label": "議案第62号",
       "kind": "議案",
-      "title": "美浜町行政手続条例の一部を改正する条例について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和8年度武豊町一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mihama-r8-september-04",
+      "id": "taketoyo-r8-september-04",
       "session_id": "r8-september",
-      "number_label": "議案第53号",
+      "number_label": "議案第63号",
       "kind": "議案",
-      "title": "美浜町税条例の一部を改正する条例について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和8年度武豊町国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mihama-r8-september-05",
+      "id": "taketoyo-r8-september-05",
       "session_id": "r8-september",
-      "number_label": "議案第54号",
+      "number_label": "議案第64号",
       "kind": "議案",
-      "title": "美浜町立保育所設置及び管理に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対2）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和8年度武豊町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mihama-r8-september-06",
+      "id": "taketoyo-r8-september-06",
       "session_id": "r8-september",
-      "number_label": "議案第55号",
+      "number_label": "議案第65号",
       "kind": "議案",
-      "title": "令和8年度美浜町一般会計補正予算（第5号）",
-      "result": "原案可決（賛成8・反対3）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和8年度武豊町介護保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "mihama-r8-september-07",
+      "id": "taketoyo-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "議案第56号",
+      "number_label": "議案第66号",
       "kind": "議案",
-      "title": "令和8年度美浜町国民健康保険特別会計補正予算（第1号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和8年度武豊町水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "mihama-r8-september-08",
+      "id": "taketoyo-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "議案第57号",
+      "number_label": "議案第67号",
       "kind": "議案",
-      "title": "令和8年度美浜町介護保険特別会計補正予算（第2号）",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "mihama-r8-september-09",
+      "id": "taketoyo-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和7年度武豊町下水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "taketoyo-r8-september-10",
       "session_id": "r8-september",
       "number_label": "認定第1号",
       "kind": "認定",
-      "title": "令和7年度美浜町一般会計歳入歳出決算認定について",
-      "result": "認定（賛成10・反対1）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "mihama-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度美浜町国民健康保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町一般会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "mihama-r8-september-11",
+      "id": "taketoyo-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "認定第3号",
+      "number_label": "認定第2号",
       "kind": "認定",
-      "title": "令和7年度美浜町後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町国民健康保険事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "mihama-r8-september-12",
+      "id": "taketoyo-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "認定第4号",
+      "number_label": "認定第3号",
       "kind": "認定",
-      "title": "令和7年度美浜町介護保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "mihama-r8-september-13",
+      "id": "taketoyo-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "認定第5号",
+      "number_label": "認定第4号",
       "kind": "認定",
-      "title": "令和7年度美浜町土地取得特別会計歳入歳出決算認定について",
-      "result": "認定（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町介護保険事業特別会計歳入歳出決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "mihama-r8-september-14",
+      "id": "taketoyo-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "認定第6号",
+      "number_label": "認定第5号",
       "kind": "認定",
-      "title": "令和7年度美浜町水道事業会計剰余金の処分及び決算の認定について",
-      "result": "原案可決及び認定（賛成10・反対1）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "mihama-r8-september-15",
+      "id": "taketoyo-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "認定第7号",
+      "number_label": "認定第6号",
       "kind": "認定",
-      "title": "令和7年度美浜町農業集落排水事業会計決算の認定について",
-      "result": "認定（賛成10・反対1）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "title": "令和7年度武豊町下水道事業会計決算認定について",
+      "result": "認定",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "mihama-r8-september-16",
+      "id": "taketoyo-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "発議第3号",
-      "kind": "発議",
-      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について",
-      "result": "原案可決（賛成11・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "number_label": "意見書第1号",
+      "kind": "意見書",
+      "title": "「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "mihama-r8-september-17",
+      "id": "taketoyo-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "歯科保健事業を拡充し、保険でより良い歯科医療の実現を求める意見書の採択を求める請願",
-      "result": "採択（賛成7・反対4）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議員派遣の件",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "mihama-r8-september-18",
+      "id": "taketoyo-r8-september-18",
       "session_id": "r8-september",
-      "number_label": "発議第4号",
-      "kind": "発議",
-      "title": "歯科保健事業を拡充し、保険でより良い歯科医療の実現を求める意見書について",
-      "result": "原案可決（賛成7・反対4）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "閉会中の継続調査について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "mihama-r8-december-01",
+      "id": "taketoyo-r8-december-01",
       "session_id": "r8-december",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "武豊町教育委員会の委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "mihama-r8-december-02",
+      "id": "taketoyo-r8-december-02",
       "session_id": "r8-december",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "専決処分事項の報告について",
-      "result": "報告済（議決なし）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "答申",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "mihama-r8-december-03",
+      "id": "taketoyo-r8-december-03",
       "session_id": "r8-december",
-      "number_label": "議案第58号",
+      "number_label": "議案第69号",
       "kind": "議案",
-      "title": "美浜町職員の給与に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "令和8年度武豊町一般会計補正予算（第5号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "mihama-r8-december-04",
+      "id": "taketoyo-r8-december-04",
       "session_id": "r8-december",
-      "number_label": "議案第59号",
+      "number_label": "議案第70号",
       "kind": "議案",
-      "title": "美浜町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "令和8年度武豊町国民健康保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "mihama-r8-december-05",
+      "id": "taketoyo-r8-december-05",
       "session_id": "r8-december",
-      "number_label": "議案第60号",
+      "number_label": "議案第71号",
       "kind": "議案",
-      "title": "美浜町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "令和8年度武豊町介護保険事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "mihama-r8-december-06",
+      "id": "taketoyo-r8-december-06",
       "session_id": "r8-december",
-      "number_label": "議案第61号",
+      "number_label": "議案第72号",
       "kind": "議案",
-      "title": "美浜町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "令和8年度武豊町水道事業会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "mihama-r8-december-07",
+      "id": "taketoyo-r8-december-07",
       "session_id": "r8-december",
-      "number_label": "議案第62号",
+      "number_label": "議案第73号",
       "kind": "議案",
-      "title": "美浜町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "令和8年度武豊町下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "mihama-r8-december-08",
+      "id": "taketoyo-r8-december-08",
       "session_id": "r8-december",
-      "number_label": "議案第63号",
+      "number_label": "議案第74号",
       "kind": "議案",
-      "title": "美浜町手数料条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町砂川会館の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "mihama-r8-december-09",
+      "id": "taketoyo-r8-december-09",
       "session_id": "r8-december",
-      "number_label": "議案第64号",
+      "number_label": "議案第75号",
       "kind": "議案",
-      "title": "美浜町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成9・反対1）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町地域交流施設の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "mihama-r8-december-10",
+      "id": "taketoyo-r8-december-10",
       "session_id": "r8-december",
-      "number_label": "議案第65号",
+      "number_label": "議案第76号",
       "kind": "議案",
-      "title": "町道路線の廃止及び認定について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町公民館の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "mihama-r8-december-11",
+      "id": "taketoyo-r8-december-11",
       "session_id": "r8-december",
-      "number_label": "議案第66号",
+      "number_label": "議案第77号",
       "kind": "議案",
-      "title": "令和8年度美浜町一般会計補正予算（第6号）",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町総合体育館の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "mihama-r8-december-12",
+      "id": "taketoyo-r8-december-12",
       "session_id": "r8-december",
-      "number_label": "議案第67号",
+      "number_label": "議案第78号",
       "kind": "議案",
-      "title": "令和8年度美浜町国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町屋内温水プールの設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "mihama-r8-december-13",
+      "id": "taketoyo-r8-december-13",
       "session_id": "r8-december",
-      "number_label": "議案第68号",
+      "number_label": "議案第79号",
       "kind": "議案",
-      "title": "令和8年度美浜町介護保険特別会計補正予算（第3号）",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町運動公園等の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "mihama-r8-december-14",
+      "id": "taketoyo-r8-december-14",
       "session_id": "r8-december",
-      "number_label": "議案第69号",
+      "number_label": "議案第80号",
       "kind": "議案",
-      "title": "令和8年度美浜町水道事業会計補正予算（第1号）",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町立学校施設の開放に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "mihama-r8-december-15",
+      "id": "taketoyo-r8-december-15",
       "session_id": "r8-december",
-      "number_label": "議案第70号",
+      "number_label": "議案第81号",
       "kind": "議案",
-      "title": "令和8年度美浜町農業集落排水事業会計補正予算（第1号）",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "title": "武豊町民会館の設置及び管理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "mihama-r8-december-16",
+      "id": "taketoyo-r8-december-16",
       "session_id": "r8-december",
-      "number_label": "発議第5号",
-      "kind": "発議",
-      "title": "美浜町議会の個人情報の保護に関する条例の一部を改正する条例について",
-      "result": "原案可決（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "number_label": "議案第82号",
+      "kind": "議案",
+      "title": "武豊町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "mihama-r8-december-17",
+      "id": "taketoyo-r8-december-17",
       "session_id": "r8-december",
-      "number_label": "同意第3号",
-      "kind": "同意",
-      "title": "美浜町副町長の選任について",
-      "result": "同意（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "number_label": "議案第83号",
+      "kind": "議案",
+      "title": "武豊町長、副町長の給与に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "mihama-r8-december-18",
+      "id": "taketoyo-r8-december-18",
       "session_id": "r8-december",
-      "number_label": "同意第4号",
-      "kind": "同意",
-      "title": "美浜町固定資産評価員の選任について",
-      "result": "同意（賛成10・反対0）",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf",
+      "number_label": "議案第84号",
+      "kind": "議案",
+      "title": "武豊町教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
       "source_is_pdf": true,
       "sort_order": 18
+    },
+    {
+      "id": "taketoyo-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "武豊町職員の給与に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "taketoyo-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "武豊町一般職の任期付職員の採用に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "taketoyo-r8-december-21",
+      "session_id": "r8-december",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "武豊町フルタイム会計年度任用職員の給与に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "taketoyo-r8-december-22",
+      "session_id": "r8-december",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "武豊町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "taketoyo-r8-december-23",
+      "session_id": "r8-december",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "武豊町部設置条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "taketoyo-r8-december-24",
+      "session_id": "r8-december",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "武豊町廃棄物の減量及び処理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "taketoyo-r8-december-25",
+      "session_id": "r8-december",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "武豊町立図書館の指定管理者の指定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "taketoyo-r8-december-26",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第5号",
+      "kind": "議員提出議案",
+      "title": "武豊町議会ハラスメント防止条例の制定について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "taketoyo-r8-december-27",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第6号",
+      "kind": "議員提出議案",
+      "title": "武豊町議会基本条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "taketoyo-r8-december-28",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第7号",
+      "kind": "議員提出議案",
+      "title": "武豊町議会議員の政治倫理に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "taketoyo-r8-december-29",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第8号",
+      "kind": "議員提出議案",
+      "title": "武豊町議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "taketoyo-r8-december-30",
+      "session_id": "r8-december",
+      "number_label": "議員提出議案第9号",
+      "kind": "議員提出議案",
+      "title": "武豊町議会会議規則の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "taketoyo-r8-december-31",
+      "session_id": "r8-december",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "令和8年度武豊町一般会計補正予算（第6号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "taketoyo-r8-december-32",
+      "session_id": "r8-december",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "令和8年度武豊町水道事業会計補正予算（第3号）",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "taketoyo-r8-december-33",
+      "session_id": "r8-december",
+      "number_label": "番号なし",
+      "kind": "その他",
+      "title": "議員派遣の件",
+      "result": "原案可決",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "mihama-r8-april-extra-01",
+      "bill_id": "taketoyo-r8-april-extra-01",
       "level": "normal",
-      "summary": "「専決処分事項の報告について」（報告第3号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告について」（報告第3号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0804_gian.pdf"
+      "summary": "「武豊町固定資産評価員の選任について」（同意第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町固定資産評価員の選任について」（同意第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
     },
     {
-      "bill_id": "mihama-r8-april-extra-02",
+      "bill_id": "taketoyo-r8-april-extra-02",
       "level": "normal",
-      "summary": "「専決処分事項の報告承認について（美浜町税条例の一部改正）」（承認第2号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告承認について（美浜町税条例の一部改正）」（承認第2号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+      "summary": "「専決処分の承認を求めることについて「武豊町税条例の一部を改正する条例」」（承認第2号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて「武豊町税条例の一部を改正する条例」」（承認第2号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
     },
     {
-      "bill_id": "mihama-r8-april-extra-03",
+      "bill_id": "taketoyo-r8-april-extra-03",
       "level": "normal",
-      "summary": "「専決処分事項の報告承認について（美浜町都市計画税条例の一部改正）」（承認第3号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告承認について（美浜町都市計画税条例の一部改正）」（承認第3号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+      "summary": "「専決処分の承認を求めることについて「武豊町都市計画税条例の一部を改正する条例」」（承認第3号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて「武豊町都市計画税条例の一部を改正する条例」」（承認第3号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
     },
     {
-      "bill_id": "mihama-r8-april-extra-04",
+      "bill_id": "taketoyo-r8-april-extra-04",
       "level": "normal",
-      "summary": "「専決処分事項の報告承認について（美浜町国民健康保険税条例の一部改正）」（承認第4号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告承認について（美浜町国民健康保険税条例の一部改正）」（承認第4号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+      "summary": "「専決処分の承認を求めることについて「武豊町国民健康保険税条例の一部を改正する条例」」（承認第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて「武豊町国民健康保険税条例の一部を改正する条例」」（承認第4号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
     },
     {
-      "bill_id": "mihama-r8-april-extra-05",
+      "bill_id": "taketoyo-r8-april-extra-05",
       "level": "normal",
-      "summary": "「町道奥田・河和線（旧ひえぞ橋）道路改良工事（週休2日）請負契約の締結について」（議案第36号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「町道奥田・河和線（旧ひえぞ橋）道路改良工事（週休2日）請負契約の締結について」（議案第36号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+      "summary": "「令和8年度武豊町一般会計補正予算（第1号）」（議案第49号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町一般会計補正予算（第1号）」（議案第49号）は、令和8年第3回臨時会（4月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/kekka.pdf"
     },
     {
-      "bill_id": "mihama-r8-april-extra-06",
+      "bill_id": "taketoyo-r8-june-01",
       "level": "normal",
-      "summary": "「令和8年度美浜町一般会計補正予算（第1号）」（議案第37号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町一般会計補正予算（第1号）」（議案第37号）は、令和8年第2回臨時会（4月）の公式資料に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf"
+      "summary": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」（諮問第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-01",
+      "bill_id": "taketoyo-r8-june-02",
       "level": "normal",
-      "summary": "「令和7年度美浜町一般会計継続費逓次繰越しについて」（報告第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町一般会計継続費逓次繰越しについて」（報告第4号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「専決処分の承認を求めることについて「損害賠償の額の決定及び和解の専決処分について」」（承認第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「専決処分の承認を求めることについて「損害賠償の額の決定及び和解の専決処分について」」（承認第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「承認」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-02",
+      "bill_id": "taketoyo-r8-june-03",
       "level": "normal",
-      "summary": "「令和7年度美浜町一般会計繰越明許費について」（報告第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町一般会計繰越明許費について」（報告第5号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「令和8年度武豊町一般会計補正予算（第2号）」（議案第50号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町一般会計補正予算（第2号）」（議案第50号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-03",
+      "bill_id": "taketoyo-r8-june-04",
       "level": "normal",
-      "summary": "「令和7年度美浜町一般会計事故繰越しについて」（報告第6号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町一般会計事故繰越しについて」（報告第6号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「武豊町税条例の一部改正について」（議案第51号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町税条例の一部改正について」（議案第51号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-04",
+      "bill_id": "taketoyo-r8-june-05",
       "level": "normal",
-      "summary": "「令和7年度美浜町水道事業会計予算の繰越しについて」（報告第7号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町水道事業会計予算の繰越しについて」（報告第7号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「武豊町消防団員等公務災害補償条例の一部改正について」（議案第52号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町消防団員等公務災害補償条例の一部改正について」（議案第52号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-05",
+      "bill_id": "taketoyo-r8-june-06",
       "level": "normal",
-      "summary": "「美浜町人権擁護委員の候補者の推薦について」（諮問第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「答申・異議なし」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町人権擁護委員の候補者の推薦について」（諮問第1号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「答申・異議なし」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「武豊町水道事業の設置等に関する条例及び武豊町下水道事業の設置等に関する条例の一部改正について」（議案第53号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町水道事業の設置等に関する条例及び武豊町下水道事業の設置等に関する条例の一部改正について」（議案第53号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-06",
+      "bill_id": "taketoyo-r8-june-07",
       "level": "normal",
-      "summary": "「美浜町運動公園の整備事業に関する令和8年度委託業務協定書の締結について」（議案第38号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町運動公園の整備事業に関する令和8年度委託業務協定書の締結について」（議案第38号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「武豊町学校給食センター設置条例の一部改正について」（議案第54号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町学校給食センター設置条例の一部改正について」（議案第54号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-07",
+      "bill_id": "taketoyo-r8-june-08",
       "level": "normal",
-      "summary": "「美浜町消防団員等公務災害補償条例の一部を改正する条例について」（議案第39号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町消防団員等公務災害補償条例の一部を改正する条例について」（議案第39号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「新たに土地が生じたことの確認について」（議案第55号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「新たに土地が生じたことの確認について」（議案第55号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-08",
+      "bill_id": "taketoyo-r8-june-09",
       "level": "normal",
-      "summary": "「美浜町印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第40号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町印鑑の登録及び証明に関する条例の一部を改正する条例について」（議案第40号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「公有水面の埋め立てに伴う字の区域の設定について」（議案第56号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「公有水面の埋め立てに伴う字の区域の設定について」（議案第56号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-09",
+      "bill_id": "taketoyo-r8-june-10",
       "level": "normal",
-      "summary": "「美浜町介護保険条例の一部を改正する条例について」（議案第41号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町介護保険条例の一部を改正する条例について」（議案第41号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「財産の取得（学校給食センター（新築）厨房用品）について」（議案第57号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「財産の取得（学校給食センター（新築）厨房用品）について」（議案第57号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-10",
+      "bill_id": "taketoyo-r8-june-11",
       "level": "normal",
-      "summary": "「美浜町都市公園条例の一部を改正する条例について」（議案第42号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町都市公園条例の一部を改正する条例について」（議案第42号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「財産の取得（学校給食センター（新築）事務用品）について」（議案第58号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「財産の取得（学校給食センター（新築）事務用品）について」（議案第58号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-11",
+      "bill_id": "taketoyo-r8-june-12",
       "level": "normal",
-      "summary": "「令和8年度美浜町一般会計補正予算（第2号）」（議案第43号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町一般会計補正予算（第2号）」（議案第43号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「財産の処分（小中学校教育用タブレット）について」（議案第59号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「財産の処分（小中学校教育用タブレット）について」（議案第59号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-12",
+      "bill_id": "taketoyo-r8-june-13",
       "level": "normal",
-      "summary": "「令和8年度美浜町介護保険特別会計補正予算（第1号）」（議案第44号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町介護保険特別会計補正予算（第1号）」（議案第44号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「衣浦小学校南館校舎トイレ改修工事請負契約の締結について」（議案第60号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「衣浦小学校南館校舎トイレ改修工事請負契約の締結について」（議案第60号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-13",
+      "bill_id": "taketoyo-r8-june-14",
       "level": "normal",
-      "summary": "「美浜町役場冷温水発生機更新工事請負契約の締結について」（議案第45号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町役場冷温水発生機更新工事請負契約の締結について」（議案第45号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「武豊町総合体育館第3競技場空調設備設置工事請負契約の締結について」（議案第61号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町総合体育館第3競技場空調設備設置工事請負契約の締結について」（議案第61号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-june-14",
+      "bill_id": "taketoyo-r8-june-15",
       "level": "normal",
-      "summary": "「体育館空調設備設置工事（週休2日）請負契約の締結について」（議案第46号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「体育館空調設備設置工事（週休2日）請負契約の締結について」（議案第46号）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0806teireikai.pdf"
+      "summary": "「議員派遣の件」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「議員派遣の件」（番号なし）は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.6_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra3-01",
+      "bill_id": "taketoyo-r8-september-01",
       "level": "normal",
-      "summary": "「専決処分事項の報告について」（報告第8号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告について」（報告第8号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0808_gian.pdf"
+      "summary": "「武豊町名誉町民の選定について」（同意第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町名誉町民の選定について」（同意第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra3-02",
+      "bill_id": "taketoyo-r8-september-02",
       "level": "normal",
-      "summary": "「専決処分事項の報告について」（報告第9号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告について」（報告第9号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/5/R0808_gian.pdf"
+      "summary": "「武豊町教育委員会の委員の任命について」（同意第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町教育委員会の委員の任命について」（同意第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra3-03",
+      "bill_id": "taketoyo-r8-september-03",
       "level": "normal",
-      "summary": "「専決処分事項の報告承認について」（承認第5号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「承認（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告承認について」（承認第5号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「承認（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf"
+      "summary": "「令和8年度武豊町一般会計補正予算（第4号）」（議案第62号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町一般会計補正予算（第4号）」（議案第62号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra3-04",
+      "bill_id": "taketoyo-r8-september-04",
       "level": "normal",
-      "summary": "「可搬型発電機物品売買契約の締結について」（議案第47号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「可搬型発電機物品売買契約の締結について」（議案第47号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf"
+      "summary": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第1号）」（議案第63号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra3-05",
+      "bill_id": "taketoyo-r8-september-05",
       "level": "normal",
-      "summary": "「スポットエアコン一体型セット物品売買契約の締結について」（議案第48号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「スポットエアコン一体型セット物品売買契約の締結について」（議案第48号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf"
+      "summary": "「令和8年度武豊町後期高齢者医療特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町後期高齢者医療特別会計補正予算（第1号）」（議案第64号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra3-06",
+      "bill_id": "taketoyo-r8-september-06",
       "level": "normal",
-      "summary": "「令和8年度美浜町一般会計補正予算（第3号）」（議案第49号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「否決（賛成5・反対6）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町一般会計補正予算（第3号）」（議案第49号）は、令和8年第3回臨時会（8月）の公式資料に掲載されています。結果は「否決（賛成5・反対6）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai.pdf"
+      "summary": "「令和8年度武豊町介護保険事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町介護保険事業特別会計補正予算（第1号）」（議案第65号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-august-extra4-01",
+      "bill_id": "taketoyo-r8-september-07",
       "level": "normal",
-      "summary": "「令和8年度美浜町一般会計補正予算（第4号）」（議案第50号）は、令和8年第4回臨時会（8月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町一般会計補正予算（第4号）」（議案第50号）は、令和8年第4回臨時会（8月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0808rinjikai2.pdf"
+      "summary": "「令和8年度武豊町水道事業会計補正予算（第1号）」（議案第66号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町水道事業会計補正予算（第1号）」（議案第66号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-01",
+      "bill_id": "taketoyo-r8-september-08",
       "level": "normal",
-      "summary": "「美浜町教育委員会委員の任命について」（同意第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町教育委員会委員の任命について」（同意第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「同意（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町水道事業会計未処分利益剰余金の処分について」（議案第67号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町水道事業会計未処分利益剰余金の処分について」（議案第67号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-02",
+      "bill_id": "taketoyo-r8-september-09",
       "level": "normal",
-      "summary": "「美浜町の特定の事務を取り扱わせる郵便局の指定等の取消しについて」（議案第51号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町の特定の事務を取り扱わせる郵便局の指定等の取消しについて」（議案第51号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町下水道事業会計未処分利益剰余金の処分について」（議案第68号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町下水道事業会計未処分利益剰余金の処分について」（議案第68号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-03",
+      "bill_id": "taketoyo-r8-september-10",
       "level": "normal",
-      "summary": "「美浜町行政手続条例の一部を改正する条例について」（議案第52号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町行政手続条例の一部を改正する条例について」（議案第52号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-04",
+      "bill_id": "taketoyo-r8-september-11",
       "level": "normal",
-      "summary": "「美浜町税条例の一部を改正する条例について」（議案第53号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町税条例の一部を改正する条例について」（議案第53号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町国民健康保険事業特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-05",
+      "bill_id": "taketoyo-r8-september-12",
       "level": "normal",
-      "summary": "「美浜町立保育所設置及び管理に関する条例の一部を改正する条例について」（議案第54号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対2）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町立保育所設置及び管理に関する条例の一部を改正する条例について」（議案第54号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対2）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町後期高齢者医療特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町後期高齢者医療特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-06",
+      "bill_id": "taketoyo-r8-september-13",
       "level": "normal",
-      "summary": "「令和8年度美浜町一般会計補正予算（第5号）」（議案第55号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成8・反対3）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町一般会計補正予算（第5号）」（議案第55号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成8・反対3）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町介護保険事業特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町介護保険事業特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-07",
+      "bill_id": "taketoyo-r8-september-14",
       "level": "normal",
-      "summary": "「令和8年度美浜町国民健康保険特別会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町国民健康保険特別会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町水道事業会計決算認定について」（認定第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町水道事業会計決算認定について」（認定第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-08",
+      "bill_id": "taketoyo-r8-september-15",
       "level": "normal",
-      "summary": "「令和8年度美浜町介護保険特別会計補正予算（第2号）」（議案第57号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町介護保険特別会計補正予算（第2号）」（議案第57号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和7年度武豊町下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和7年度武豊町下水道事業会計決算認定について」（認定第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-09",
+      "bill_id": "taketoyo-r8-september-16",
       "level": "normal",
-      "summary": "「令和7年度美浜町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成10・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成10・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-10",
+      "bill_id": "taketoyo-r8-september-17",
       "level": "normal",
-      "summary": "「令和7年度美浜町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「議員派遣の件」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「議員派遣の件」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-11",
+      "bill_id": "taketoyo-r8-september-18",
       "level": "normal",
-      "summary": "「令和7年度美浜町後期高齢者医療特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町後期高齢者医療特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「閉会中の継続調査について」（番号なし）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.9_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-12",
+      "bill_id": "taketoyo-r8-december-01",
       "level": "normal",
-      "summary": "「令和7年度美浜町介護保険特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町介護保険特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「武豊町教育委員会の委員の任命について」（同意第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町教育委員会の委員の任命について」（同意第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-13",
+      "bill_id": "taketoyo-r8-december-02",
       "level": "normal",
-      "summary": "「令和7年度美浜町土地取得特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町土地取得特別会計歳入歳出決算認定について」（認定第5号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「人権擁護委員候補者の推薦について」（諮問第2号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」（諮問第2号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「答申」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-14",
+      "bill_id": "taketoyo-r8-december-03",
       "level": "normal",
-      "summary": "「令和7年度美浜町水道事業会計剰余金の処分及び決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決及び認定（賛成10・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町水道事業会計剰余金の処分及び決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決及び認定（賛成10・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和8年度武豊町一般会計補正予算（第5号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町一般会計補正予算（第5号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-15",
+      "bill_id": "taketoyo-r8-december-04",
       "level": "normal",
-      "summary": "「令和7年度美浜町農業集落排水事業会計決算の認定について」（認定第7号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成10・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和7年度美浜町農業集落排水事業会計決算の認定について」（認定第7号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成10・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町国民健康保険事業特別会計補正予算（第2号）」（議案第70号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-16",
+      "bill_id": "taketoyo-r8-december-05",
       "level": "normal",
-      "summary": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について」（発議第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「「新たな『定数改善計画』」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書について」（発議第3号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成11・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和8年度武豊町介護保険事業特別会計補正予算（第2号）」（議案第71号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町介護保険事業特別会計補正予算（第2号）」（議案第71号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-17",
+      "bill_id": "taketoyo-r8-december-06",
       "level": "normal",
-      "summary": "「歯科保健事業を拡充し、保険でより良い歯科医療の実現を求める意見書の採択を求める請願」（請願第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「採択（賛成7・反対4）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「歯科保健事業を拡充し、保険でより良い歯科医療の実現を求める意見書の採択を求める請願」（請願第1号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「採択（賛成7・反対4）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和8年度武豊町水道事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町水道事業会計補正予算（第2号）」（議案第72号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-september-18",
+      "bill_id": "taketoyo-r8-december-07",
       "level": "normal",
-      "summary": "「歯科保健事業を拡充し、保険でより良い歯科医療の実現を求める意見書について」（発議第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対4）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「歯科保健事業を拡充し、保険でより良い歯科医療の実現を求める意見書について」（発議第4号）は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成7・反対4）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0809teireikai.pdf"
+      "summary": "「令和8年度武豊町下水道事業会計補正予算（第1号）」（議案第73号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町下水道事業会計補正予算（第1号）」（議案第73号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-01",
+      "bill_id": "taketoyo-r8-december-08",
       "level": "normal",
-      "summary": "「専決処分事項の報告について」（報告第10号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告について」（報告第10号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町砂川会館の設置及び管理に関する条例の一部改正について」（議案第74号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町砂川会館の設置及び管理に関する条例の一部改正について」（議案第74号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-02",
+      "bill_id": "taketoyo-r8-december-09",
       "level": "normal",
-      "summary": "「専決処分事項の報告について」（報告第11号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「専決処分事項の報告について」（報告第11号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「報告済（議決なし）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町地域交流施設の設置及び管理に関する条例の一部改正について」（議案第75号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町地域交流施設の設置及び管理に関する条例の一部改正について」（議案第75号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-03",
+      "bill_id": "taketoyo-r8-december-10",
       "level": "normal",
-      "summary": "「美浜町職員の給与に関する条例の一部を改正する条例について」（議案第58号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町職員の給与に関する条例の一部を改正する条例について」（議案第58号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町公民館の設置及び管理に関する条例の一部改正について」（議案第76号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町公民館の設置及び管理に関する条例の一部改正について」（議案第76号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-04",
+      "bill_id": "taketoyo-r8-december-11",
       "level": "normal",
-      "summary": "「美浜町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第59号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について」（議案第59号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町総合体育館の設置及び管理に関する条例の一部改正について」（議案第77号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町総合体育館の設置及び管理に関する条例の一部改正について」（議案第77号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-05",
+      "bill_id": "taketoyo-r8-december-12",
       "level": "normal",
-      "summary": "「美浜町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第60号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について」（議案第60号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町屋内温水プールの設置及び管理に関する条例の一部改正について」（議案第78号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町屋内温水プールの設置及び管理に関する条例の一部改正について」（議案第78号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-06",
+      "bill_id": "taketoyo-r8-december-13",
       "level": "normal",
-      "summary": "「美浜町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について」（議案第61号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について」（議案第61号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町運動公園等の設置及び管理に関する条例の一部改正について」（議案第79号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町運動公園等の設置及び管理に関する条例の一部改正について」（議案第79号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-07",
+      "bill_id": "taketoyo-r8-december-14",
       "level": "normal",
-      "summary": "「美浜町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第62号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について」（議案第62号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町立学校施設の開放に関する条例の一部改正について」（議案第80号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町立学校施設の開放に関する条例の一部改正について」（議案第80号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-08",
+      "bill_id": "taketoyo-r8-december-15",
       "level": "normal",
-      "summary": "「美浜町手数料条例の一部を改正する条例について」（議案第63号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町手数料条例の一部を改正する条例について」（議案第63号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町民会館の設置及び管理に関する条例の一部改正について」（議案第81号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町民会館の設置及び管理に関する条例の一部改正について」（議案第81号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-09",
+      "bill_id": "taketoyo-r8-december-16",
       "level": "normal",
-      "summary": "「美浜町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第64号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成9・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町廃棄物の処理及び清掃に関する条例の一部を改正する条例について」（議案第64号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成9・反対1）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第82号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第82号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-10",
+      "bill_id": "taketoyo-r8-december-17",
       "level": "normal",
-      "summary": "「町道路線の廃止及び認定について」（議案第65号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「町道路線の廃止及び認定について」（議案第65号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町長、副町長の給与に関する条例の一部改正について」（議案第83号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町長、副町長の給与に関する条例の一部改正について」（議案第83号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-11",
+      "bill_id": "taketoyo-r8-december-18",
       "level": "normal",
-      "summary": "「令和8年度美浜町一般会計補正予算（第6号）」（議案第66号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町一般会計補正予算（第6号）」（議案第66号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部改正について」（議案第84号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部改正について」（議案第84号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-12",
+      "bill_id": "taketoyo-r8-december-19",
       "level": "normal",
-      "summary": "「令和8年度美浜町国民健康保険特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町国民健康保険特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町職員の給与に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町職員の給与に関する条例の一部改正について」（議案第85号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-13",
+      "bill_id": "taketoyo-r8-december-20",
       "level": "normal",
-      "summary": "「令和8年度美浜町介護保険特別会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町介護保険特別会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町一般職の任期付職員の採用に関する条例の一部改正について」（議案第86号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町一般職の任期付職員の採用に関する条例の一部改正について」（議案第86号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-14",
+      "bill_id": "taketoyo-r8-december-21",
       "level": "normal",
-      "summary": "「令和8年度美浜町水道事業会計補正予算（第1号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町水道事業会計補正予算（第1号）」（議案第69号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町フルタイム会計年度任用職員の給与に関する条例の一部改正について」（議案第87号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町フルタイム会計年度任用職員の給与に関する条例の一部改正について」（議案第87号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-15",
+      "bill_id": "taketoyo-r8-december-22",
       "level": "normal",
-      "summary": "「令和8年度美浜町農業集落排水事業会計補正予算（第1号）」（議案第70号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「令和8年度美浜町農業集落排水事業会計補正予算（第1号）」（議案第70号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第88号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正について」（議案第88号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-16",
+      "bill_id": "taketoyo-r8-december-23",
       "level": "normal",
-      "summary": "「美浜町議会の個人情報の保護に関する条例の一部を改正する条例について」（発議第5号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町議会の個人情報の保護に関する条例の一部を改正する条例について」（発議第5号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町部設置条例の一部改正について」（議案第89号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町部設置条例の一部改正について」（議案第89号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-17",
+      "bill_id": "taketoyo-r8-december-24",
       "level": "normal",
-      "summary": "「美浜町副町長の選任について」（同意第3号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町副町長の選任について」（同意第3号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町廃棄物の減量及び処理に関する条例の一部改正について」（議案第90号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町廃棄物の減量及び処理に関する条例の一部改正について」（議案第90号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     },
     {
-      "bill_id": "mihama-r8-december-18",
+      "bill_id": "taketoyo-r8-december-25",
       "level": "normal",
-      "summary": "「美浜町固定資産評価員の選任について」（同意第4号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "body": "「美浜町固定資産評価員の選任について」（同意第4号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「同意（賛成10・反対0）」です。公式資料（美浜町公式サイト）に基づきます。",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0812teireikai.pdf"
+      "summary": "「武豊町立図書館の指定管理者の指定について」（議案第91号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町立図書館の指定管理者の指定について」（議案第91号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-26",
+      "level": "normal",
+      "summary": "「武豊町議会ハラスメント防止条例の制定について」（議員提出議案第5号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町議会ハラスメント防止条例の制定について」（議員提出議案第5号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-27",
+      "level": "normal",
+      "summary": "「武豊町議会基本条例の一部改正について」（議員提出議案第6号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町議会基本条例の一部改正について」（議員提出議案第6号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-28",
+      "level": "normal",
+      "summary": "「武豊町議会議員の政治倫理に関する条例の一部改正について」（議員提出議案第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町議会議員の政治倫理に関する条例の一部改正について」（議員提出議案第7号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-29",
+      "level": "normal",
+      "summary": "「武豊町議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第8号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町議会の個人情報の保護に関する条例の一部改正について」（議員提出議案第8号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-30",
+      "level": "normal",
+      "summary": "「武豊町議会会議規則の一部改正について」（議員提出議案第9号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「武豊町議会会議規則の一部改正について」（議員提出議案第9号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-31",
+      "level": "normal",
+      "summary": "「令和8年度武豊町一般会計補正予算（第6号）」（議案第92号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町一般会計補正予算（第6号）」（議案第92号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-32",
+      "level": "normal",
+      "summary": "「令和8年度武豊町水道事業会計補正予算（第3号）」（議案第93号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「令和8年度武豊町水道事業会計補正予算（第3号）」（議案第93号）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
+    },
+    {
+      "bill_id": "taketoyo-r8-december-33",
+      "level": "normal",
+      "summary": "「議員派遣の件」（番号なし）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "body": "「議員派遣の件」（番号なし）は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「原案可決」です。公式資料（武豊町公式サイト）に基づきます。",
+      "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8.12_giketu.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "大岩靖",
-      "faction": "チャレンジみはま",
+      "member_name": "谷川健一郎",
+      "faction": "あさひ",
       "topics": [
-        "美浜町河和南部地区の環境改善について"
+        "公共施設再編について",
+        "三井家住宅について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "都筑新悟",
-      "faction": "美浜みらい",
+      "member_name": "南賢治",
+      "faction": "政和クラブ",
       "topics": [
-        "学校再編について",
-        "伝統文化・伝統行事について",
-        "中学校部活動の地域展開について"
+        "民間木造住宅等耐震改修費補助金について",
+        "ポイ捨てゴミの現状と不法投棄場所の改善について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "荒井勝彦",
-      "faction": "チャレンジみはま",
+      "member_name": "福本貴久",
+      "faction": "たけとよ",
       "topics": [
-        "美浜町における安全・安心な生活について",
-        "アジア・アジアパラ競技大会と本町の関連性について",
-        "名鉄知多新線利用促進について"
+        "道路整備促進と広域交通ネットワークの強化について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "野田謙弥",
-      "faction": "創世会",
+      "member_name": "青木信哉",
+      "faction": "きずな",
       "topics": [
-        "都市計画道路知多東部線・西部線について",
-        "美浜町学校再編について"
+        "企業誘致と産業基盤整備について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "橋場友昭",
-      "faction": "創世会",
+      "member_name": "甲斐百合子",
+      "faction": "公明党議員団",
       "topics": [
-        "農地利用について",
-        "保育所について",
-        "学校再編について"
+        "認知症施策について",
+        "やすらぎの森墓園について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "茶谷佳宏",
-      "faction": "無会派",
+      "member_name": "鳥居美和",
+      "faction": null,
       "topics": [
-        "建築物耐震改修促進について",
-        "保育所の統合について"
+        "災害関連死を防ぐ取り組みについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "大嵜暁美",
-      "faction": "美浜みらい",
+      "member_name": "石川喜次",
+      "faction": null,
       "topics": [
-        "多世代交流型子育て拠点施設「みはまーれ」について",
-        "住民の文化活動の振興について",
-        "学生のバス通学定期券購入への補助を"
+        "本町の公民連携について",
+        "観光振興政策と地域の活性化について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/187202608.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "本村強",
+      "faction": null,
+      "topics": [
+        "イラン情勢による原油輸入の停滞等による各種影響について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "久野勇",
+      "faction": null,
+      "topics": [
+        "区活動を継続する為には"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "石原壽朗",
+      "faction": null,
+      "topics": [
+        "改正道路交通法（青切符制度）について",
+        "防犯力の一層の強化に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "鈴木絢賀",
+      "faction": null,
+      "topics": [
+        "妊婦のための支援給付について",
+        "夏季の酷暑対策と、子供たちが安心して過ごせる居場所の確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "梶田進",
+      "faction": null,
+      "topics": [
+        "地球温暖化問題について",
+        "学校の開放運動施設におけるトイレの整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "松本万之",
+      "faction": null,
+      "topics": [
+        "CCNCプールたけとよの状況にについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "櫻井雅美",
+      "faction": null,
+      "topics": [
+        "新教育大綱・指針における「安全と個の尊重、子どもの権利保障」の実効性について",
+        "子どもの権利の全庁的な周知と「子ども条例」制定に向けたプロセスの進捗について",
+        "選挙環境の最適化と有権者への情報発信の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1006716.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "石川喜次",
+      "faction": "あさひ",
+      "topics": [
+        "公共交流拠点整備事業について",
+        "保育園の熱中症対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "久野勇",
+      "faction": "たけとよ",
+      "topics": [
+        "AEDの使用実績と今後の課題"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木一也",
+      "faction": "きずな",
+      "topics": [
+        "武豊町役場新庁舎建設について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鳥居美和",
+      "faction": "公明党議員団",
+      "topics": [
+        "住民目線の行政窓口改革について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "南賢治",
+      "faction": "政和クラブ",
+      "topics": [
+        "中央公園や施設の有意義な活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "松本万之",
+      "faction": null,
+      "topics": [
+        "アスパ製造作業の今後について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "福本貴久",
+      "faction": null,
+      "topics": [
+        "役場における労働安全衛生体制などについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
       "sort_order": 7
     },
     {
       "session_id": "r8-september",
-      "member_name": "荒井勝彦",
-      "faction": "チャレンジみはま",
+      "member_name": "本村強",
+      "faction": null,
       "topics": [
-        "美浜町の人口減少対策について",
-        "美浜町の道路について"
+        "学校教室の照明器具照度とLED化工事のスケジュールについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "櫻井雅美",
+      "faction": null,
+      "topics": [
+        "被災時における届出避難所制度の導入と民間事業所のBCP連動について",
+        "すべてのこどもの学びの保障と個別最適化の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "甲斐百合子",
+      "faction": null,
+      "topics": [
+        "高齢者の見守り支援について",
+        "帯状疱疹ワクチンの接種機会の確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "石原壽朗",
+      "faction": null,
+      "topics": [
+        "本町各種計画の進捗状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "谷川健一郎",
+      "faction": null,
+      "topics": [
+        "区が担う地域機能の維持について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "梶田進",
+      "faction": null,
+      "topics": [
+        "散策路整備について",
+        "町民税減税について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木絢賀",
+      "faction": null,
+      "topics": [
+        "改正地方自治法の施行を踏まえた武豊町の「自律的な防災体制」と「サイバーセキュリティ対策」について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "青木信哉",
+      "faction": null,
+      "topics": [
+        "南海トラフ地震における被害想定と武豊町避難所運営について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007319.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "鈴木絢賀",
+      "faction": "あさひ",
+      "topics": [
+        "次世代につなぐ武豊町の将来像と、その実現に向けたまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "大嵜暁美",
-      "faction": "美浜みらい",
+      "session_id": "r8-december",
+      "member_name": "青木信哉",
+      "faction": "きずな",
       "topics": [
-        "災害時の受援体制について",
-        "避難所について"
+        "町民税5％減税について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "廣澤毅",
-      "faction": "チャレンジみはま",
+      "session_id": "r8-december",
+      "member_name": "甲斐百合子",
+      "faction": "公明党議員団",
       "topics": [
-        "税収アップと人口増加の施策及び事業について",
-        "「津波警報」が発令された時の避難場所について"
+        "小中学校におけるこどもの相談窓口と校内教育支援センターの活用について",
+        "夏休みを中心としたこどもの居場所づくりについて"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "橋場友昭",
-      "faction": "創世会",
+      "session_id": "r8-december",
+      "member_name": "南賢治",
+      "faction": "政和クラブ",
       "topics": [
-        "保育所の統廃合について",
-        "役場の開庁時間について",
-        "美浜町物価高騰生活応援クーポン券について",
-        "漁業の被害について",
-        "町制70周年事業について"
+        "「区への未加入を止めるには」について",
+        "道路脇及び民地の草刈りについて"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 4
     },
     {
-      "session_id": "r8-september",
-      "member_name": "茶谷佳宏",
-      "faction": "無会派",
+      "session_id": "r8-december",
+      "member_name": "福本貴久",
+      "faction": "たけとよ",
       "topics": [
-        "保育所再編について",
-        "高齢者の外出支援の拡充について",
-        "第10期介護保険事業計画について"
+        "令和9年度予算編成方針について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/188202611_2.pdf",
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 5
     },
     {
       "session_id": "r8-december",
-      "member_name": "荒井勝彦",
-      "faction": "チャレンジみはま",
+      "member_name": "石川喜次",
+      "faction": null,
       "topics": [
-        "美浜町における空家・空室対策について",
-        "校庭の授業外スポーツ利用について"
+        "持続可能な行財政運営について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "大岩靖",
-      "faction": "チャレンジみはま",
-      "topics": [
-        "今後の美浜町のまちづくりと公共施設の再編、地域活性化の方向性について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "丸田博雅",
-      "faction": "チャレンジみはま",
-      "topics": [
-        "本町における災害対策について",
-        "都市計画道路知多東部線について",
-        "保育並びに教育環境の基本方針は。"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "野田謙弥",
-      "faction": "創世会",
-      "topics": [
-        "美浜町の歴史・文化の伝承について",
-        "美浜町の介護保険施策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "橋場友昭",
-      "faction": "創世会",
-      "topics": [
-        "町営住宅について",
-        "風力発電について",
-        "小中学校再編について",
-        "名古屋鉄道の踏切について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-december",
-      "member_name": "廣澤毅",
-      "faction": "チャレンジみはま",
-      "topics": [
-        "スポーツを核としたまちづくりと地域経済活性化について",
-        "総合公園第2グランドの今後の運営方法と施設整備の充実化について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 6
     },
     {
       "session_id": "r8-december",
-      "member_name": "大嵜暁美",
-      "faction": "美浜みらい",
+      "member_name": "久野勇",
+      "faction": null,
       "topics": [
-        "知多南部Magnetics（マグネティクス）地域産業クラスター事業について",
-        "中学校部活動の地域展開の現状と課題について",
-        "個別最適な学びと主体的に学ぶ力の育成について"
+        "地域計画を踏まえた持続可能な農業の推進について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 7
     },
     {
       "session_id": "r8-december",
-      "member_name": "茶谷佳宏",
-      "faction": "無会派",
+      "member_name": "鳥居美和",
+      "faction": null,
       "topics": [
-        "利用しやすい巡回バスについて",
-        "体育館の空調設備使用について",
-        "スポーツを核としたまちづくりについて"
+        "誰一人取り残さない防災対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 8
     },
     {
       "session_id": "r8-december",
-      "member_name": "都筑新悟",
-      "faction": "美浜みらい",
+      "member_name": "本村強",
+      "faction": null,
       "topics": [
-        "美浜町の災害対策について",
-        "放課後児童クラブについて"
+        "「中学校給食費の無償化」について",
+        "令和9年度予算編成方針について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 9
     },
     {
       "session_id": "r8-december",
-      "member_name": "森川元晴",
-      "faction": "創世会",
+      "member_name": "松本万之",
+      "faction": null,
       "topics": [
-        "行政ネットワークへの不正アクセスについて",
-        "八谷町長の今後の展望について"
+        "南海トラフ地震に対しての今後のさらなる取り組みは"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/3316.html",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
       "sort_order": 10
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "鈴木一也",
+      "faction": null,
+      "topics": [
+        "地域クラブ活動について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "石原壽朗",
+      "faction": null,
+      "topics": [
+        "南海トラフ巨大地震等を見据えた防災・減災対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "櫻井雅美",
+      "faction": null,
+      "topics": [
+        "子どもの権利と尊厳を守る監察室の役割と対応体制について",
+        "災害時に妊産婦・子どもとその家族を守る体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "谷川健一郎",
+      "faction": null,
+      "topics": [
+        "公園施設の整備について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "梶田進",
+      "faction": null,
+      "topics": [
+        "保護者負担軽減について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002802/1002823/1007449.html",
+      "sort_order": 15
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "茶谷佳宏",
+      "name": "櫻井雅美",
       "role": null,
-      "faction": "無会派",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "公明党",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 2,
-      "name": "都筑新悟",
+      "name": "梶田進",
       "role": null,
-      "faction": "美浜みらい",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "たけとよ",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 3,
-      "name": "大嵜暁美",
+      "name": "鳥居美和",
       "role": null,
-      "faction": "美浜みらい",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "公明党",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 4,
-      "name": "廣澤毅",
-      "role": "副議長",
-      "faction": "チャレンジみはま",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "name": "甲斐百合子",
+      "role": null,
+      "faction": "たけとよ",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 5,
-      "name": "荒井勝彦",
-      "role": null,
-      "faction": "チャレンジみはま",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "name": "石川喜次",
+      "role": "副議長",
+      "faction": "新政会",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 6,
-      "name": "大岩靖",
+      "name": "谷川健一郎",
       "role": null,
-      "faction": "チャレンジみはま",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "新政会",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 7,
-      "name": "丸田博雅",
+      "name": "石原壽朗",
       "role": null,
-      "faction": "チャレンジみはま",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "新政会",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 8,
-      "name": "橋場友昭",
+      "name": "鈴木絢賀",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "たけとよ",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 9,
-      "name": "野田謙弥",
+      "name": "南賢治",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "たけとよ",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 10,
-      "name": "中須賀敬",
-      "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "name": "石川よしはる",
+      "role": "議長",
+      "faction": "たけとよ",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 11,
-      "name": "野田増男",
-      "role": "議長",
-      "faction": "創世会",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "name": "本村強",
+      "role": null,
+      "faction": "日本共産党武豊町会議員団",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     },
     {
       "seat_number": 12,
-      "name": "森川元晴",
+      "name": "松本万之",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/36/giinmeibo071226.pdf"
+      "faction": "みらい",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
+    },
+    {
+      "seat_number": 13,
+      "name": "福本貴久",
+      "role": null,
+      "faction": "みらい",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
+    },
+    {
+      "seat_number": 14,
+      "name": "久野勇",
+      "role": null,
+      "faction": "たけとよ",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "鈴木一也",
+      "role": null,
+      "faction": "新政会",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
+    },
+    {
+      "seat_number": 16,
+      "name": "青木信哉",
+      "role": null,
+      "faction": "新政会",
+      "source_url": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
     }
   ]
 }
