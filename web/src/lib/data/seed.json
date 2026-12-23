@@ -4,1334 +4,1337 @@
       "id": "r8-june",
       "name": "令和8年第2回定例会（6月）",
       "kind": "定例会",
-      "starts_on": "2026-06-09",
-      "ends_on": "2026-06-18",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-19",
       "status": "held",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002195/1003206/1003275.html",
       "sort_order": 1,
-      "summary": "2026年6月9日から18日まで10日間開かれました。上程案件の内訳は承認案2件、条例一部改正等4件、令和8年度一般会計補正予算1件・特別会計補正予算2件、同意案3件、報告5件、陳情1件と議会だよりNo.155に掲載されています。mRNAワクチン接種事業中止の意見書提出を求める陳情書は全員不採択で、損害賠償の額の確定、一般会計補正予算（第1号）、農業委員会委員の任命の同意で賛否が分かれました。一般質問は6人の議員が行いました。答弁要旨は議会だよりNo.155掲載・目視転記待ちです。"
+      "summary": "2026年6月2日に招集され、19日までの18日間開かれました。議会だより令和8年8月号のあらましでは、条例改正6件、補正予算2件、工事請負契約1件、農業委員の任命同意20件、その他1件の計30議案に、最終日に意見書1件が追加され、いずれも原案承認・可決・同意・採択とされています。条例改正6件、農業委員の任命同意20件、意見書1件は個別件名が公式資料で未確認のため、内訳件数どおり収録済みとして明記しています。一般質問は8人の議員が行いました。答弁要旨は議会だより掲載・目視転記待ちです。"
     },
     {
-      "id": "r8-september",
+      "id": "r8-sept",
       "name": "令和8年第3回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-09-07",
-      "ends_on": "2026-09-17",
+      "starts_on": "2026-08-31",
+      "ends_on": "2026-09-18",
       "status": "held",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002195/1003206/1003322.html",
       "sort_order": 2,
-      "summary": "2026年9月7日から17日まで11日間開かれ、審議された案件は全会一致または賛成多数で原案通り可決されました（議会だよりNo.156）。決算認定5件などで賛否が分かれました。一般質問は4人の議員が行いました。答弁要旨は議会だよりNo.156掲載・目視転記待ちです。"
+      "summary": "2026年8月31日に招集され、9月18日までの19日間開かれました。議会だより令和8年11月号（最新号）のあらましでは、条例改正2件、補正予算3件、令和7年度決算認定7件、工事請負契約1件、人事2件、その他2件の計17議案に、最終日に工事請負契約の変更1件と意見書1件が追加され、いずれも原案承認・可決・認定・同意・採択とされています。決算認定7件の会計名、人事2件とその他1件、工事請負契約の変更1件は個別件名が公式資料で未確認のため、内訳件数どおり収録済みとして明記しています。一般質問は8人の議員が行いました。答弁要旨は議会だより掲載・目視転記待ちです。"
     },
     {
-      "id": "r8-oct-extra",
-      "name": "令和8年第3回議会臨時会（10月）",
-      "kind": "臨時会",
-      "starts_on": "2026-10-19",
-      "ends_on": "2026-10-19",
-      "status": "held",
-      "source_url": "https://www.town.toei.aichi.jp/5695.htm",
-      "sort_order": 3,
-      "summary": "2026年10月19日に開かれ、上程案件1件が公式サイトで公表されています。審議結果は公式サイトで未公表です。"
-    },
-    {
-      "id": "r8-december",
+      "id": "r8-dec",
       "name": "令和8年第4回定例会（12月）",
       "kind": "定例会",
       "starts_on": null,
       "ends_on": null,
       "status": "held",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "sort_order": 4,
-      "summary": "議案16件、諮問4件、報告1件が公式サイトで公表されています。審議結果と一般質問者は2026年12月23日時点で公表ページとして確認できず未公表です。"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 3,
+      "summary": "会期・議案・審議結果は公式サイトで公表が確認できていないため、議案は未公表として収録していません。一般質問通告8人分のみ公式サイトで公表されています。答弁要旨は未公表です。"
     },
     {
       "id": "r9-march",
-      "name": "令和9年3月定例会",
+      "name": "令和9年第1回定例会（3月）",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2027-03-01",
+      "ends_on": "2027-03-19",
       "status": "scheduled",
-      "source_url": "https://www.town.toei.aichi.jp/5695.htm",
-      "sort_order": 5,
-      "summary": "開催予定です。日程・議案は公式サイトで未公表です。"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002190.html",
+      "sort_order": 4,
+      "summary": "2027年3月1日から19日まで開催予定です。議案は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "toei-r8-june-01",
+      "id": "tobishima-r8-june-01",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "承認",
-      "title": "専決処分の承認（東栄町税条例の一部改正）",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "議案",
+      "title": "条例改正（個別件名は公式資料で未確認、6件のうち1件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "toei-r8-june-02",
+      "id": "tobishima-r8-june-02",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "承認",
-      "title": "専決処分の承認（東栄町国民健康保険税条例の一部改正）",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "議案",
+      "title": "条例改正（個別件名は公式資料で未確認、6件のうち2件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "toei-r8-june-03",
+      "id": "tobishima-r8-june-03",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "東栄町特別会計条例の一部改正",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "条例改正（個別件名は公式資料で未確認、6件のうち3件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "toei-r8-june-04",
+      "id": "tobishima-r8-june-04",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "東栄町後期高齢者医療に関する条例の一部改正",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "条例改正（個別件名は公式資料で未確認、6件のうち4件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "toei-r8-june-05",
+      "id": "tobishima-r8-june-05",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "東栄町介護保険条例の一部改正",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "条例改正（個別件名は公式資料で未確認、6件のうち5件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "toei-r8-june-06",
+      "id": "tobishima-r8-june-06",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "東栄町学校給食費徴収条例の制定",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "条例改正（個別件名は公式資料で未確認、6件のうち6件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "toei-r8-june-07",
+      "id": "tobishima-r8-june-07",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "東栄町指定金融機関の指定について",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "令和8年度飛島村一般会計補正予算（第1号）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "toei-r8-june-08",
+      "id": "tobishima-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "番号は公式サイトで未公表",
+      "number_label": "議案第33号",
       "kind": "議案",
-      "title": "令和8年度東栄町国民健康保険特別会計補正予算（第1号）について",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "令和8年度飛島村介護保険特別会計補正予算（第1号）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/078/r8_kaigohoken_hoseiyosan_1.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "toei-r8-june-09",
+      "id": "tobishima-r8-june-09",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
       "kind": "議案",
-      "title": "令和8年度東栄町診療所特別会計補正予算（第1号）について",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "title": "工事請負契約の締結（農林同調舗装その1）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "toei-r8-june-10",
+      "id": "tobishima-r8-june-10",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町固定資産評価審査委員会委員の選任について",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち1件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "toei-r8-june-11",
+      "id": "tobishima-r8-june-11",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町教育委員会委員の任命について",
-      "result": "全員賛成",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち2件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "toei-r8-june-12",
+      "id": "tobishima-r8-june-12",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "報告",
-      "title": "令和7年度東栄町一般会計繰越明許費繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち3件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "toei-r8-june-13",
+      "id": "tobishima-r8-june-13",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "報告",
-      "title": "令和7年度東栄町一般会計継続費繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち4件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "toei-r8-june-14",
+      "id": "tobishima-r8-june-14",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "報告",
-      "title": "株式会社とうえいの経営状況について",
-      "result": "報告",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち5件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "toei-r8-june-15",
+      "id": "tobishima-r8-june-15",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "報告",
-      "title": "令和7年度東栄町農業集落排水事業特別会計繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち6件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "toei-r8-june-16",
+      "id": "tobishima-r8-june-16",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "報告",
-      "title": "令和7年度東栄町特定環境保全公共下水道事業特別会計継続費繰越計算書について",
-      "result": "報告",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち7件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "toei-r8-june-17",
+      "id": "tobishima-r8-june-17",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "陳情",
-      "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
-      "result": "不採択（全員不採択）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち8件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "toei-r8-june-18",
+      "id": "tobishima-r8-june-18",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "損害賠償の額の確定について",
-      "result": "賛否が分かれた（詳細は公式サイトで未確認）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち9件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "toei-r8-june-19",
+      "id": "tobishima-r8-june-19",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "令和8年度東栄町一般会計補正予算（第1号）について",
-      "result": "賛否が分かれた（詳細は公式サイトで未確認）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち10件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "toei-r8-june-20",
+      "id": "tobishima-r8-june-20",
       "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町農業委員会委員の任命につき同意を求めることについて",
-      "result": "賛否が分かれた（詳細は公式サイトで未確認）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち11件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "toei-r8-september-01",
-      "session_id": "r8-september",
+      "id": "tobishima-r8-june-21",
+      "session_id": "r8-june",
       "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "町道の路線廃止",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "toei-r8-september-02",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "町道の路線認定",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "toei-r8-september-03",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "愛知県市町村職員退職手当組合規約の変更",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "toei-r8-september-04",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町国民健康保険税条例の一部を改正する条例",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "toei-r8-september-05",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町過疎地域持続的発展計画の策定",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "toei-r8-september-06",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町子ども・子育て支援事業計画の変更",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "toei-r8-september-07",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "防災・減災、国土強靱化の更なる推進のための予算確保に関する意見書（案）の提出",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "toei-r8-september-08",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）の提出",
-      "result": "原案可決（全会一致）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "toei-r8-september-09",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "認定",
-      "title": "令和7年度東栄町一般会計歳入歳出決算認定",
-      "result": "認定（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "toei-r8-september-10",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "認定",
-      "title": "令和7年度東栄町国民健康保険特別会計歳入歳出決算認定",
-      "result": "認定（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "toei-r8-september-11",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "認定",
-      "title": "令和7年度東栄町簡易水道事業特別会計歳入歳出決算認定",
-      "result": "認定（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "toei-r8-september-12",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "認定",
-      "title": "令和7年度東栄町特定環境保全公共下水道事業特別会計歳入歳出決算認定",
-      "result": "認定（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "toei-r8-september-13",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "認定",
-      "title": "令和7年度東栄町農業集落排水事業特別会計歳入歳出決算認定",
-      "result": "認定（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "toei-r8-september-14",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "小型動力ポンプ付積載車物品の売買契約",
-      "result": "原案可決（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "toei-r8-september-15",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "柿平橋橋梁補修工事（週休2日・余裕期間）請負契約",
-      "result": "原案可決（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "toei-r8-september-16",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "東栄町国民健康保険東栄診療所施設整備費積立基金の設置管理処分に関する条例を廃止する条例",
-      "result": "原案可決（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "toei-r8-september-17",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "令和8年度東栄町国民健康保険特別会計補正予算（第2号）",
-      "result": "原案可決（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "toei-r8-september-18",
-      "session_id": "r8-september",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "令和8年度東栄町一般会計補正予算（第3号）",
-      "result": "原案可決（賛成多数）",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "toei-r8-oct-extra-01",
-      "session_id": "r8-oct-extra",
-      "number_label": "番号は公式サイトで未公表",
-      "kind": "議案",
-      "title": "令和8年度東栄町一般会計補正予算（第4号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/5695.htm",
-      "source_is_pdf": false,
-      "sort_order": 1
-    },
-    {
-      "id": "toei-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第69号",
-      "kind": "議案",
-      "title": "東栄町犯罪被害者等支援条例の制定",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "toei-r8-december-02",
-      "session_id": "r8-december",
-      "number_label": "議案第70号",
-      "kind": "議案",
-      "title": "東栄町職員給与条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "toei-r8-december-03",
-      "session_id": "r8-december",
-      "number_label": "議案第71号",
-      "kind": "議案",
-      "title": "特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "toei-r8-december-04",
-      "session_id": "r8-december",
-      "number_label": "議案第72号",
-      "kind": "議案",
-      "title": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "toei-r8-december-05",
-      "session_id": "r8-december",
-      "number_label": "議案第73号",
-      "kind": "議案",
-      "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "toei-r8-december-06",
-      "session_id": "r8-december",
-      "number_label": "議案第74号",
-      "kind": "議案",
-      "title": "東栄町消防団設置条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "toei-r8-december-07",
-      "session_id": "r8-december",
-      "number_label": "議案第75号",
-      "kind": "議案",
-      "title": "東栄町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "toei-r8-december-08",
-      "session_id": "r8-december",
-      "number_label": "議案第76号",
-      "kind": "議案",
-      "title": "東栄町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "toei-r8-december-09",
-      "session_id": "r8-december",
-      "number_label": "議案第77号",
-      "kind": "議案",
-      "title": "東栄町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "toei-r8-december-10",
-      "session_id": "r8-december",
-      "number_label": "議案第78号",
-      "kind": "議案",
-      "title": "北設広域事務組合規約の一部改正",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "toei-r8-december-11",
-      "session_id": "r8-december",
-      "number_label": "議案第79号",
-      "kind": "議案",
-      "title": "令和8年度東栄町一般会計補正予算（第6号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "toei-r8-december-12",
-      "session_id": "r8-december",
-      "number_label": "議案第80号",
-      "kind": "議案",
-      "title": "令和8年度東栄町国民健康保険特別会計補正予算（第3号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "toei-r8-december-13",
-      "session_id": "r8-december",
-      "number_label": "議案第81号",
-      "kind": "議案",
-      "title": "令和8年度東栄町診療所特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "toei-r8-december-14",
-      "session_id": "r8-december",
-      "number_label": "議案第82号",
-      "kind": "議案",
-      "title": "令和8年度東栄町介護保険特別会計補正予算（第2号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "toei-r8-december-15",
-      "session_id": "r8-december",
-      "number_label": "議案第83号",
-      "kind": "議案",
-      "title": "令和8年度東栄町後期高齢者医療特別会計補正予算（第1号）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "toei-r8-december-16",
-      "session_id": "r8-december",
-      "number_label": "議案第84号",
-      "kind": "議案",
-      "title": "指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "toei-r8-december-17",
-      "session_id": "r8-december",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "toei-r8-december-18",
-      "session_id": "r8-december",
-      "number_label": "諮問第2号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "toei-r8-december-19",
-      "session_id": "r8-december",
-      "number_label": "諮問第3号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "toei-r8-december-20",
-      "session_id": "r8-december",
-      "number_label": "諮問第4号",
-      "kind": "諮問",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "toei-r8-december-21",
-      "session_id": "r8-december",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "教育に関する事務の管理及び執行の状況の点検及び評価について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち12件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "source_is_pdf": true,
       "sort_order": 21
+    },
+    {
+      "id": "tobishima-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち13件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "tobishima-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち14件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "tobishima-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち15件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "tobishima-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち16件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "tobishima-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち17件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "tobishima-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち18件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "tobishima-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち19件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "tobishima-r8-june-29",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "同意",
+      "title": "農業委員の任命同意（個別件名は公式資料で未確認、20件のうち20件目）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "tobishima-r8-june-30",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "承認",
+      "title": "専決処分の承認",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "tobishima-r8-june-31",
+      "session_id": "r8-june",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "意見書",
+      "title": "意見書（個別件名は公式資料で未確認）",
+      "result": "原案承認・可決・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "tobishima-r8-sept-01",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "認可地縁団体印鑑登録証明に関する条例の一部改正",
+      "result": "可決（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "tobishima-r8-sept-02",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "廃棄物の処理及び清掃に関する条例の一部改正",
+      "result": "可決（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "tobishima-r8-sept-03",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度飛島村一般会計補正予算（第2号）",
+      "result": "可決（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "tobishima-r8-sept-04",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度飛島村国民健康保険特別会計補正予算（第1号）",
+      "result": "可決（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "tobishima-r8-sept-05",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "令和8年度飛島村介護保険特別会計補正予算（第2号）",
+      "result": "可決（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "tobishima-r8-sept-06",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち1件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "tobishima-r8-sept-07",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち2件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "tobishima-r8-sept-08",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち3件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "tobishima-r8-sept-09",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち4件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "tobishima-r8-sept-10",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち5件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "tobishima-r8-sept-11",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち6件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "tobishima-r8-sept-12",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "認定",
+      "title": "令和7年度決算認定（会計名は公式資料で未確認、7会計のうち7件目）",
+      "result": "認定（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "tobishima-r8-sept-13",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "工事請負契約の締結（三福・梅之郷地区処理施設改修）",
+      "result": "可決（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "tobishima-r8-sept-14",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "人事",
+      "title": "人事案件（個別件名は公式資料で未確認、2件のうち1件目）",
+      "result": "原案承認・可決・認定・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "tobishima-r8-sept-15",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "人事",
+      "title": "人事案件（個別件名は公式資料で未確認、2件のうち2件目）",
+      "result": "原案承認・可決・認定・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "tobishima-r8-sept-16",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "承認",
+      "title": "専決処分の承認",
+      "result": "承認（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "tobishima-r8-sept-17",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "その他",
+      "title": "その他案件（個別件名は公式資料で未確認）",
+      "result": "原案承認・可決・認定・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "tobishima-r8-sept-18",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "議案",
+      "title": "工事請負契約の変更（個別件名は公式資料で未確認）",
+      "result": "原案承認・可決・認定・同意・採択（議会だよりの総括表示）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "tobishima-r8-sept-19",
+      "session_id": "r8-sept",
+      "number_label": "番号は公式サイトで未公表",
+      "kind": "意見書",
+      "title": "意見書「新たな定数改善計画」に関するもの",
+      "result": "採択（全員賛成）",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "toei-r8-june-01",
+      "bill_id": "tobishima-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分の承認（東栄町税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「専決処分の承認（東栄町税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「条例改正（個別件名は公式資料で未確認、6件のうち1件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「条例改正（個別件名は公式資料で未確認、6件のうち1件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-02",
+      "bill_id": "tobishima-r8-june-02",
       "level": "normal",
-      "summary": "「専決処分の承認（東栄町国民健康保険税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「専決処分の承認（東栄町国民健康保険税条例の一部改正）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「条例改正（個別件名は公式資料で未確認、6件のうち2件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「条例改正（個別件名は公式資料で未確認、6件のうち2件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-03",
+      "bill_id": "tobishima-r8-june-03",
       "level": "normal",
-      "summary": "「東栄町特別会計条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町特別会計条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「条例改正（個別件名は公式資料で未確認、6件のうち3件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「条例改正（個別件名は公式資料で未確認、6件のうち3件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-04",
+      "bill_id": "tobishima-r8-june-04",
       "level": "normal",
-      "summary": "「東栄町後期高齢者医療に関する条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町後期高齢者医療に関する条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「条例改正（個別件名は公式資料で未確認、6件のうち4件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「条例改正（個別件名は公式資料で未確認、6件のうち4件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-05",
+      "bill_id": "tobishima-r8-june-05",
       "level": "normal",
-      "summary": "「東栄町介護保険条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町介護保険条例の一部改正」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「条例改正（個別件名は公式資料で未確認、6件のうち5件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「条例改正（個別件名は公式資料で未確認、6件のうち5件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-06",
+      "bill_id": "tobishima-r8-june-06",
       "level": "normal",
-      "summary": "「東栄町学校給食費徴収条例の制定」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町学校給食費徴収条例の制定」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「条例改正（個別件名は公式資料で未確認、6件のうち6件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「条例改正（個別件名は公式資料で未確認、6件のうち6件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-07",
+      "bill_id": "tobishima-r8-june-07",
       "level": "normal",
-      "summary": "「東栄町指定金融機関の指定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町指定金融機関の指定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「令和8年度飛島村一般会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和8年度飛島村一般会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-08",
+      "bill_id": "tobishima-r8-june-08",
       "level": "normal",
-      "summary": "「令和8年度東栄町国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町国民健康保険特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「令和8年度飛島村介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和8年度飛島村介護保険特別会計補正予算（第1号）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/078/r8_kaigohoken_hoseiyosan_1.pdf"
     },
     {
-      "bill_id": "toei-r8-june-09",
+      "bill_id": "tobishima-r8-june-09",
       "level": "normal",
-      "summary": "「令和8年度東栄町診療所特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町診療所特別会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「工事請負契約の締結（農林同調舗装その1）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結（農林同調舗装その1）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-10",
+      "bill_id": "tobishima-r8-june-10",
       "level": "normal",
-      "summary": "「東栄町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町固定資産評価審査委員会委員の選任について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち1件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち1件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-11",
+      "bill_id": "tobishima-r8-june-11",
       "level": "normal",
-      "summary": "「東栄町教育委員会委員の任命について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町教育委員会委員の任命について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「全員賛成」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち2件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち2件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-12",
+      "bill_id": "tobishima-r8-june-12",
       "level": "normal",
-      "summary": "「令和7年度東栄町一般会計繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町一般会計繰越明許費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち3件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち3件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-13",
+      "bill_id": "tobishima-r8-june-13",
       "level": "normal",
-      "summary": "「令和7年度東栄町一般会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町一般会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち4件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち4件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-14",
+      "bill_id": "tobishima-r8-june-14",
       "level": "normal",
-      "summary": "「株式会社とうえいの経営状況について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「株式会社とうえいの経営状況について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち5件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち5件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-15",
+      "bill_id": "tobishima-r8-june-15",
       "level": "normal",
-      "summary": "「令和7年度東栄町農業集落排水事業特別会計繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町農業集落排水事業特別会計繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち6件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち6件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-16",
+      "bill_id": "tobishima-r8-june-16",
       "level": "normal",
-      "summary": "「令和7年度東栄町特定環境保全公共下水道事業特別会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町特定環境保全公共下水道事業特別会計継続費繰越計算書について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「報告」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち7件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち7件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-17",
+      "bill_id": "tobishima-r8-june-17",
       "level": "normal",
-      "summary": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「不採択（全員不採択）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「不採択（全員不採択）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち8件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち8件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-18",
+      "bill_id": "tobishima-r8-june-18",
       "level": "normal",
-      "summary": "「損害賠償の額の確定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「損害賠償の額の確定について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち9件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち9件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-19",
+      "bill_id": "tobishima-r8-june-19",
       "level": "normal",
-      "summary": "「令和8年度東栄町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町一般会計補正予算（第1号）について」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち10件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち10件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-june-20",
+      "bill_id": "tobishima-r8-june-20",
       "level": "normal",
-      "summary": "「東栄町農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町農業委員会委員の任命につき同意を求めることについて」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「賛否が分かれた（詳細は公式サイトで未確認）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち11件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち11件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-01",
+      "bill_id": "tobishima-r8-june-21",
       "level": "normal",
-      "summary": "「町道の路線廃止」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「町道の路線廃止」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち12件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち12件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-02",
+      "bill_id": "tobishima-r8-june-22",
       "level": "normal",
-      "summary": "「町道の路線認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「町道の路線認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち13件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち13件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-03",
+      "bill_id": "tobishima-r8-june-23",
       "level": "normal",
-      "summary": "「愛知県市町村職員退職手当組合規約の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「愛知県市町村職員退職手当組合規約の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち14件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち14件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-04",
+      "bill_id": "tobishima-r8-june-24",
       "level": "normal",
-      "summary": "「東栄町国民健康保険税条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町国民健康保険税条例の一部を改正する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち15件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち15件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-05",
+      "bill_id": "tobishima-r8-june-25",
       "level": "normal",
-      "summary": "「東栄町過疎地域持続的発展計画の策定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町過疎地域持続的発展計画の策定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち16件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち16件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-06",
+      "bill_id": "tobishima-r8-june-26",
       "level": "normal",
-      "summary": "「東栄町子ども・子育て支援事業計画の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町子ども・子育て支援事業計画の変更」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち17件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち17件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-07",
+      "bill_id": "tobishima-r8-june-27",
       "level": "normal",
-      "summary": "「防災・減災、国土強靱化の更なる推進のための予算確保に関する意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「防災・減災、国土強靱化の更なる推進のための予算確保に関する意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち18件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち18件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-08",
+      "bill_id": "tobishima-r8-june-28",
       "level": "normal",
-      "summary": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書（案）の提出」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち19件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち19件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-09",
+      "bill_id": "tobishima-r8-june-29",
       "level": "normal",
-      "summary": "「令和7年度東栄町一般会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町一般会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち20件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「農業委員の任命同意（個別件名は公式資料で未確認、20件のうち20件目）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-10",
+      "bill_id": "tobishima-r8-june-30",
       "level": "normal",
-      "summary": "「令和7年度東栄町国民健康保険特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町国民健康保険特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「専決処分の承認」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「専決処分の承認」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-11",
+      "bill_id": "tobishima-r8-june-31",
       "level": "normal",
-      "summary": "「令和7年度東栄町簡易水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町簡易水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「意見書（個別件名は公式資料で未確認）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「意見書（個別件名は公式資料で未確認）」は、令和8年第2回定例会（6月）の公式資料に掲載されています。結果は「原案承認・可決・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-12",
+      "bill_id": "tobishima-r8-sept-01",
       "level": "normal",
-      "summary": "「令和7年度東栄町特定環境保全公共下水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町特定環境保全公共下水道事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「認可地縁団体印鑑登録証明に関する条例の一部改正」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「認可地縁団体印鑑登録証明に関する条例の一部改正」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-13",
+      "bill_id": "tobishima-r8-sept-02",
       "level": "normal",
-      "summary": "「令和7年度東栄町農業集落排水事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和7年度東栄町農業集落排水事業特別会計歳入歳出決算認定」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「廃棄物の処理及び清掃に関する条例の一部改正」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「廃棄物の処理及び清掃に関する条例の一部改正」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-14",
+      "bill_id": "tobishima-r8-sept-03",
       "level": "normal",
-      "summary": "「小型動力ポンプ付積載車物品の売買契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「小型動力ポンプ付積載車物品の売買契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「令和8年度飛島村一般会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和8年度飛島村一般会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-15",
+      "bill_id": "tobishima-r8-sept-04",
       "level": "normal",
-      "summary": "「柿平橋橋梁補修工事（週休2日・余裕期間）請負契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「柿平橋橋梁補修工事（週休2日・余裕期間）請負契約」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「令和8年度飛島村国民健康保険特別会計補正予算（第1号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和8年度飛島村国民健康保険特別会計補正予算（第1号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-16",
+      "bill_id": "tobishima-r8-sept-05",
       "level": "normal",
-      "summary": "「東栄町国民健康保険東栄診療所施設整備費積立基金の設置管理処分に関する条例を廃止する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町国民健康保険東栄診療所施設整備費積立基金の設置管理処分に関する条例を廃止する条例」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「令和8年度飛島村介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和8年度飛島村介護保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-17",
+      "bill_id": "tobishima-r8-sept-06",
       "level": "normal",
-      "summary": "「令和8年度東栄町国民健康保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町国民健康保険特別会計補正予算（第2号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち1件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち1件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-september-18",
+      "bill_id": "tobishima-r8-sept-07",
       "level": "normal",
-      "summary": "「令和8年度東栄町一般会計補正予算（第3号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町一般会計補正予算（第3号）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち2件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち2件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-oct-extra-01",
+      "bill_id": "tobishima-r8-sept-08",
       "level": "normal",
-      "summary": "「令和8年度東栄町一般会計補正予算（第4号）について」は、令和8年第3回議会臨時会（10月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町一般会計補正予算（第4号）について」は、令和8年第3回議会臨時会（10月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/5695.htm"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち3件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち3件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-01",
+      "bill_id": "tobishima-r8-sept-09",
       "level": "normal",
-      "summary": "「東栄町犯罪被害者等支援条例の制定」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町犯罪被害者等支援条例の制定」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち4件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち4件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-02",
+      "bill_id": "tobishima-r8-sept-10",
       "level": "normal",
-      "summary": "「東栄町職員給与条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町職員給与条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち5件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち5件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-03",
+      "bill_id": "tobishima-r8-sept-11",
       "level": "normal",
-      "summary": "「特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち6件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち6件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-04",
+      "bill_id": "tobishima-r8-sept-12",
       "level": "normal",
-      "summary": "「特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち7件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「令和7年度決算認定（会計名は公式資料で未確認、7会計のうち7件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「認定（全員賛成）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-05",
+      "bill_id": "tobishima-r8-sept-13",
       "level": "normal",
-      "summary": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「議会の議員の議員報酬及び費用弁償等に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「工事請負契約の締結（三福・梅之郷地区処理施設改修）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結（三福・梅之郷地区処理施設改修）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「可決（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-06",
+      "bill_id": "tobishima-r8-sept-14",
       "level": "normal",
-      "summary": "「東栄町消防団設置条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町消防団設置条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「人事案件（個別件名は公式資料で未確認、2件のうち1件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「人事案件（個別件名は公式資料で未確認、2件のうち1件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-07",
+      "bill_id": "tobishima-r8-sept-15",
       "level": "normal",
-      "summary": "「東栄町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「人事案件（個別件名は公式資料で未確認、2件のうち2件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「人事案件（個別件名は公式資料で未確認、2件のうち2件目）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-08",
+      "bill_id": "tobishima-r8-sept-16",
       "level": "normal",
-      "summary": "「東栄町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「専決処分の承認」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「専決処分の承認」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「承認（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-09",
+      "bill_id": "tobishima-r8-sept-17",
       "level": "normal",
-      "summary": "「東栄町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「東栄町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「その他案件（個別件名は公式資料で未確認）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「その他案件（個別件名は公式資料で未確認）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-10",
+      "bill_id": "tobishima-r8-sept-18",
       "level": "normal",
-      "summary": "「北設広域事務組合規約の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「北設広域事務組合規約の一部改正」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「工事請負契約の変更（個別件名は公式資料で未確認）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「工事請負契約の変更（個別件名は公式資料で未確認）」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「原案承認・可決・認定・同意・採択（議会だよりの総括表示）」です。個別件名は公式資料で未確認のため、議会だよりの内訳件数どおり収録済みとして掲載しています。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     },
     {
-      "bill_id": "toei-r8-december-11",
+      "bill_id": "tobishima-r8-sept-19",
       "level": "normal",
-      "summary": "「令和8年度東栄町一般会計補正予算（第6号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町一般会計補正予算（第6号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-12",
-      "level": "normal",
-      "summary": "「令和8年度東栄町国民健康保険特別会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町国民健康保険特別会計補正予算（第3号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-13",
-      "level": "normal",
-      "summary": "「令和8年度東栄町診療所特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町診療所特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-14",
-      "level": "normal",
-      "summary": "「令和8年度東栄町介護保険特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町介護保険特別会計補正予算（第2号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-15",
-      "level": "normal",
-      "summary": "「令和8年度東栄町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「令和8年度東栄町後期高齢者医療特別会計補正予算（第1号）」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-16",
-      "level": "normal",
-      "summary": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「指定管理者の指定について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-17",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-18",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-19",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-20",
-      "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
-    },
-    {
-      "bill_id": "toei-r8-december-21",
-      "level": "normal",
-      "summary": "「教育に関する事務の管理及び執行の状況の点検及び評価について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "body": "「教育に関する事務の管理及び執行の状況の点検及び評価について」は、令和8年第4回定例会（12月）の公式資料に掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（東栄町公式サイト）に基づきます。",
-      "source_url": "https://www.town.toei.aichi.jp/secure/1377/R8.12taikousetsumei.pdf"
+      "summary": "「意見書「新たな定数改善計画」に関するもの」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "body": "「意見書「新たな定数改善計画」に関するもの」は、令和8年第3回定例会（9月）の公式資料に掲載されています。結果は「採択（全員賛成）」です。公式資料（飛島村公式サイト）に基づきます。",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "佐々木一也",
+      "member_name": "小川政徳",
       "faction": null,
       "topics": [
-        "指定管理者制度について"
+        "赤枠ナンバー車相手の事故は十分な補償が受けられない",
+        "栃木のトクリュウ事件は飛島村にもあり得る"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "櫻井孝憲",
+      "member_name": "中山恵美賀",
       "faction": null,
       "topics": [
-        "公共施設の維持管理のあり方と財政負担の最適化について"
+        "外国籍の方に生活ルールの周知を",
+        "飛島学園での外国籍の生徒の配慮は"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "岡田浩二",
+      "member_name": "伊藤豊",
       "faction": null,
       "topics": [
-        "町長給与引き下げと財源の使い道",
-        "東栄町国民健康保険東栄診療所施設整備費積立基金の設置、管理及び処分に関する条例について",
-        "旧東栄小学校校舎を活用する予定だった企業の進捗は"
+        "本村の人口戦略と雇用創出"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "浅尾もと子",
+      "member_name": "伊藤和利",
       "faction": null,
       "topics": [
-        "町選管の信頼回復",
-        "違法な処分を反省し、働きやすい役場",
-        "投票所の削減の撤回を",
-        "野焼きへの対応"
+        "飛島村の10年後の農業はどうなるのか"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "西谷賢治",
+      "member_name": "鈴木康祐",
       "faction": null,
       "topics": [
-        "災害時のトイレ対策について"
+        "物価高対応商品券配布事業の再考を",
+        "県道に歩道整備を",
+        "側溝施エマニュアルを"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "伊藤真千子",
+      "member_name": "八木敏一",
       "faction": null,
       "topics": [
-        "中学校の給食無償化と学びの保障"
+        "村づくり（村政運営）は、誰が行うのか",
+        "管理運営費が赤字である推進計画でふれあいの郷再編整備事業を進めていくのか",
+        "ほか3問（個別件名は公式資料で未確認）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/giakidayoriNo.155_web.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-september",
-      "member_name": "岡田浩二",
+      "session_id": "r8-june",
+      "member_name": "服部高志",
       "faction": null,
       "topics": [
-        "持続可能な財政運営と中期財政見通し",
-        "公債費について",
-        "町民への説明責任について",
-        "今後の町政経営について"
+        "住民税の過請求・過徴収についてを問う"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "橋本渉",
+      "faction": null,
+      "topics": [
+        "民間住宅建設費への補助をせよ"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/275/page_2.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "小川政徳",
+      "faction": null,
+      "topics": [
+        "宅地以外の土地に建つ違法建築"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-september",
-      "member_name": "佐々木一也",
+      "session_id": "r8-sept",
+      "member_name": "服部高志",
       "faction": null,
       "topics": [
-        "大規模地震時の避難所対応",
-        "要配慮者の避難",
-        "燃料の確保",
-        "復旧・復興活動"
+        "災害等非常時における学園生徒の登校基準見直しを",
+        "児童クラブ夏季休暇時の運用検証と冬休み・夏休みの祖父母同居要件撤廃を"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-september",
-      "member_name": "村本敏美",
+      "session_id": "r8-sept",
+      "member_name": "伊藤豊",
       "faction": null,
       "topics": [
-        "公の施設の指定管理のあり方について",
-        "簡易水道事業について"
+        "AI時代における情報モラル教育"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-september",
-      "member_name": "浅尾もと子",
+      "session_id": "r8-sept",
+      "member_name": "八木敏一",
       "faction": null,
       "topics": [
-        "救急搬送の帰宅支援",
-        "地震から町民を守る災害対策",
-        "町民の投票権を守るために"
+        "教育委員会は、飛島学園の将来をどう考えているか",
+        "魅力的な施設づくりと経費削減の両立をどう目指すのか",
+        "ほか1問（個別件名は公式資料で未確認）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1219/gikaidayorino.156.pdf",
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
       "sort_order": 4
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "中山恵美賀",
+      "faction": null,
+      "topics": [
+        "クビアカツヤカミキリの対策は",
+        "交通空白地帯に公共ライドシェア導入を"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "鈴木康祐",
+      "faction": null,
+      "topics": [
+        "ふれあいの郷再編における産直市の計画は",
+        "水路上の違法建築物の撤去は",
+        "地下道の交通ルールは"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "伊藤和利",
+      "faction": null,
+      "topics": [
+        "大雨、線状降水帯時に日光川の排水規制により、排水機で排水できない時の対応、対策はどうなるのか"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-sept",
+      "member_name": "橋本渉",
+      "faction": null,
+      "topics": [
+        "介護保険料を値下げすべきです"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/003/322/page_2.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "小川政徳",
+      "faction": null,
+      "topics": [
+        "服岡排水機場更新計画とは",
+        "自宅の隣にヤードが来たらどうするか"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊藤豊",
+      "faction": null,
+      "topics": [
+        "本村の買い物困難者への対応",
+        "サイバー攻撃対策"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "八木敏一",
+      "faction": null,
+      "topics": [
+        "職員募集を問う",
+        "商業の充実を問う",
+        "敬老センターのふれあい温泉補修を問う",
+        "給食費の公会計化を問う",
+        "公の施設管理を問う",
+        "ごみの分別を問う",
+        "公共交通を問う"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊藤秀樹",
+      "faction": null,
+      "topics": [
+        "県道境政成新田蟹江線に歩道の設置を求む",
+        "老朽化した施設の改修を求む",
+        "その他　村政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "中山恵美賀",
+      "faction": null,
+      "topics": [
+        "飛島学園休日部活動の地域移行（地域展開）について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "伊藤和利",
+      "faction": null,
+      "topics": [
+        "飛島村消防団の現況と今後について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "服部高志",
+      "faction": null,
+      "topics": [
+        "村内唯一のスーパー（Aコープとびしま店）閉店後の対応施策は",
+        "ドラッグストア誘致を",
+        "ふれあいの郷再編整備事業は"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-dec",
+      "member_name": "橋本渉",
+      "faction": null,
+      "topics": [
+        "高齢者の補聴器購入に補助して下さい",
+        "Aコープの閉店について",
+        "村長の施政について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002191.html",
+      "sort_order": 8
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "岡田浩二",
+      "name": "服部高志",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 2,
-      "name": "佐々木一也",
+      "name": "伊藤和利",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 3,
-      "name": "浅尾もと子",
-      "role": null,
+      "name": "中山恵美賀",
+      "role": "副議長",
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 4,
-      "name": "櫻井孝憲",
-      "role": null,
+      "name": "上田光彦",
+      "role": "議長",
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 5,
-      "name": "伊藤真千子",
+      "name": "伊藤豊",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 6,
-      "name": "西谷賢治",
+      "name": "八木敏一",
       "role": null,
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 7,
-      "name": "村本敏美",
-      "role": "副議長",
+      "name": "小川政徳",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     },
     {
       "seat_number": 8,
-      "name": "加藤彰男",
-      "role": "議長",
+      "name": "伊藤秀樹",
+      "role": null,
       "faction": null,
-      "source_url": "https://www.town.toei.aichi.jp/secure/1220/R5.5.1giinmeibo.pdf"
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
+    },
+    {
+      "seat_number": 9,
+      "name": "鈴木康祐",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
+    },
+    {
+      "seat_number": 10,
+      "name": "橋本渉",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
     }
   ]
 }

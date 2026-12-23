@@ -1,10 +1,10 @@
 {
-  "name": "みらい議会＠東栄町",
-  "short_name": "みらい議会＠東栄町",
+  "name": "みらい議会＠飛島村",
+  "short_name": "みらい議会＠飛島村",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#6e5a3a",
+  "theme_color": "#3a6e5a",
   "icons": [
     {
       "src": "/favicon.svg",
