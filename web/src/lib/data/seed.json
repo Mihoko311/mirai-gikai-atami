@@ -1,1224 +1,2012 @@
 {
   "sessions": [
     {
+      "id": "r8-may-extra",
+      "name": "令和8年第2回臨時会（5月）",
+      "kind": "臨時会",
+      "starts_on": "2026-05-22",
+      "ends_on": "2026-05-22",
+      "status": "held",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/teirei_rinji/shingikekka/16028.html",
+      "sort_order": 1,
+      "summary": "2026年5月22日に議案等4件を議決しました。否決された案件はなく、承認第3号のみ賛成多数で、他は全会一致でした。"
+    },
+    {
       "id": "r8-june",
       "name": "令和8年第2回定例会（6月）",
       "kind": "定例会",
       "starts_on": "2026-06-03",
-      "ends_on": "2026-06-17",
+      "ends_on": "2026-06-25",
       "status": "held",
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
-      "sort_order": 1,
-      "summary": "2026年6月3日に開会し15日間の会期で、議案等21件を審議しました。一般質問は6人が行いました。否決された案件はなく、承認第4号のみ賛成多数（反対は新美加寿奈議員のみ）で、他は全員賛成でした。答弁要旨は議会だよりNo.210に掲載されていますが、本文は目視転記待ちです。"
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "sort_order": 2,
+      "summary": "2026年6月3日に開会し25日に閉会、議案等28件を審議しました。一般質問は12人が行いました。否決された案件はなく、政治倫理措置の決定のみ賛成多数で、他は全会一致でした。答弁要旨は議会だより230号に掲載されていますが、本文は目視転記待ちです。"
     },
     {
       "id": "r8-september",
       "name": "令和8年第3回定例会（9月）",
       "kind": "定例会",
-      "starts_on": "2026-09-02",
+      "starts_on": "2026-09-01",
       "ends_on": "2026-09-17",
       "status": "held",
-      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
-      "sort_order": 2,
-      "summary": "2026年9月2日に開会し16日間の会期で、議案等17件を審議しました。一般質問は4人が行いました。否決された案件はなく、議案第42号と認定第1〜4号が賛成多数（いずれも反対は新美加寿奈議員のみ）で、他は全員賛成でした。答弁要旨は議会だよりNo.211に掲載されていますが、本文は目視転記待ちです。"
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "sort_order": 3,
+      "summary": "2026年9月1日に開会し17日に閉会、議案等26件を審議しました。一般質問は12人が行いました。否決・不認定はなく、決算認定2件・条例改正・補正予算・大川晃議員に対する問責決議の5件が賛成多数でした。答弁要旨は議会だより231号に掲載されていますが、本文は目視転記待ちです。"
     },
     {
       "id": "r8-december",
       "name": "令和8年第4回定例会（12月）",
       "kind": "定例会",
-      "starts_on": "2026-12-28",
-      "ends_on": "2027-01-29",
+      "starts_on": "2026-11-27",
+      "ends_on": "2026-12-21",
+      "status": "held",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
+      "sort_order": 4,
+      "summary": "2026年11月27日に開会し12月21日に閉会、議案等20件を審議しました。審議結果は公式サイトで公表済みです。否決された案件はなく、反対があったのは議案第63号・第64号のみ（いずれも反対は杉下久仁子議員のみ）で、その他の採決案件は議長を除き全員賛成でした。政治倫理措置に基づく議員辞職勧告は全会一致で議決され、当該議員は辞職しました。一般質問は9人が行いましたが、答弁要旨は未公表のため通告のみ掲載しています。"
+    },
+    {
+      "id": "r9-march",
+      "name": "令和9年第1回定例会（3月）",
+      "kind": "定例会",
+      "starts_on": "2027-03-02",
+      "ends_on": "2027-03-23",
       "status": "scheduled",
-      "source_url": "https://www.town.agui.lg.jp/0000008658.html",
-      "sort_order": 3,
-      "summary": "2026年12月28日開会予定、33日間の会期です。議案等15件の一覧と日程は公式サイトに公表されていますが、2026年12月23日時点では未開催のため審議結果は未公表です。一般質問は2027年1月15日・18日予定で、質問者・件名は未公表です。"
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/teirei_rinji/1508825768471.html",
+      "sort_order": 5,
+      "summary": "2027年3月2日開会、23日討論・採決の予定です。議案・一般質問者は公式サイトで未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "agui-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "阿久比町介護保険条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "id": "higashiura-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第2号",
+      "kind": "承認",
+      "title": "東浦町税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "agui-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "議案第35号",
-      "kind": "議案",
-      "title": "阿久比町消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "id": "higashiura-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第3号",
+      "kind": "承認",
+      "title": "東浦町国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "agui-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "議案第36号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（トイレ等改修工事）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "id": "higashiura-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "承認第4号",
+      "kind": "承認",
+      "title": "東浦町都市計画税条例の一部を改正する条例の専決処分の承認を求めることについて",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "agui-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "議案第37号",
+      "id": "higashiura-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議案第35号",
       "kind": "議案",
-      "title": "工事請負契約の締結について（中央公民館本館トイレ改修工事）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "title": "令和8年度東浦町一般会計補正予算（第3号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "agui-r8-june-05",
+      "id": "higashiura-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第38号",
-      "kind": "議案",
-      "title": "第６次阿久比町総合計画基本構想の変更について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "同意第2号",
+      "kind": "同意",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "higashiura-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "同意第3号",
+      "kind": "同意",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "higashiura-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "同意第4号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "higashiura-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "同意第5号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "higashiura-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "同意第6号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "agui-r8-june-06",
+      "id": "higashiura-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第39号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町一般会計補正予算（第１号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "同意第7号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "agui-r8-june-07",
+      "id": "higashiura-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第40号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町介護保険特別会計補正予算（第１号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "同意第8号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "agui-r8-june-08",
+      "id": "higashiura-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（阿久比町税条例の一部を改正する条例）",
-      "result": "承認（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "同意第9号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "agui-r8-june-09",
+      "id": "higashiura-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（阿久比町都市計画税条例の一部を改正する条例）",
-      "result": "承認（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "同意第10号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "agui-r8-june-10",
+      "id": "higashiura-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（阿久比町国民健康保険税条例の一部を改正する条例）",
-      "result": "承認（賛成多数、反対は新美加寿奈議員のみ）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "同意第11号",
+      "kind": "同意",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "agui-r8-june-11",
+      "id": "higashiura-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "同意案第2号",
+      "number_label": "同意第12号",
       "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "agui-r8-june-12",
+      "id": "higashiura-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "同意案第3号",
+      "number_label": "同意第13号",
       "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "agui-r8-june-13",
+      "id": "higashiura-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "同意案第4号",
+      "number_label": "同意第14号",
       "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "agui-r8-june-14",
+      "id": "higashiura-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "同意案第5号",
+      "number_label": "同意第15号",
       "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "agui-r8-june-15",
+      "id": "higashiura-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "同意案第6号",
+      "number_label": "同意第16号",
       "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "title": "農業委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "agui-r8-june-16",
+      "id": "higashiura-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "同意案第7号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "報告第6号",
+      "kind": "報告",
+      "title": "令和7年度東浦町一般会計繰越明許費繰越計算書の報告について",
+      "result": "報告（議決結果の記載なし）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "agui-r8-june-17",
+      "id": "higashiura-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "同意案第8号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "報告第7号",
+      "kind": "報告",
+      "title": "令和7年度東浦町水道事業会計予算繰越計算書の報告について",
+      "result": "報告（議決結果の記載なし）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "agui-r8-june-18",
+      "id": "higashiura-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "同意案第9号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "議案第36号",
+      "kind": "議案",
+      "title": "東浦町コミュニティセンター条例の制定について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "agui-r8-june-19",
+      "id": "higashiura-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "同意案第10号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "議案第37号",
+      "kind": "議案",
+      "title": "東浦町藤江コミュニティセンター条例の制定について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "agui-r8-june-20",
+      "id": "higashiura-r8-june-20",
       "session_id": "r8-june",
-      "number_label": "同意案第11号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "議案第38号",
+      "kind": "議案",
+      "title": "東浦町企業職員の給与の種類及び基準に関する条例及び東浦町職員の退職手当に関する条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "agui-r8-june-21",
+      "id": "higashiura-r8-june-21",
       "session_id": "r8-june",
-      "number_label": "同意案第12号",
-      "kind": "同意",
-      "title": "農業委員会の委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf",
+      "number_label": "議案第39号",
+      "kind": "議案",
+      "title": "東浦町公民館条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "agui-r8-september-01",
-      "session_id": "r8-september",
+      "id": "higashiura-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議案第40号",
+      "kind": "議案",
+      "title": "令和8年度東浦町一般会計補正予算（第4号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "higashiura-r8-june-23",
+      "session_id": "r8-june",
       "number_label": "議案第41号",
       "kind": "議案",
-      "title": "阿久比町公告式条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "title": "令和8年度東浦町国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "higashiura-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議案第42号",
+      "kind": "議案",
+      "title": "東浦町消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "higashiura-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議案第43号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（北部中学校普通教室管理棟トイレ及び屋根改修工事）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "higashiura-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議案第44号",
+      "kind": "議案",
+      "title": "令和8年度東浦町一般会計補正予算（第5号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "higashiura-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "東浦町議会議員の政治倫理に関する条例に基づく措置の決定について",
+      "result": "可決（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "higashiura-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "議員派遣",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "higashiura-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "報告第8号",
+      "kind": "報告",
+      "title": "令和7年度東浦町健全化判断比率及び資金不足比率について",
+      "result": "報告（議決結果の記載なし）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "agui-r8-september-02",
+      "id": "higashiura-r8-september-02",
       "session_id": "r8-september",
-      "number_label": "議案第42号",
-      "kind": "議案",
-      "title": "阿久比町税条例の一部改正について",
-      "result": "原案可決（賛成多数、反対は新美加寿奈議員のみ）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "承認第5号",
+      "kind": "承認",
+      "title": "令和8年度東浦町一般会計補正予算（第6号）の専決処分の承認を求めることについて",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "agui-r8-september-03",
+      "id": "higashiura-r8-september-03",
       "session_id": "r8-september",
-      "number_label": "議案第43号",
-      "kind": "議案",
-      "title": "阿久比町廃棄物の処理及び清掃に関する条例の一部改正について",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "承認第6号",
+      "kind": "承認",
+      "title": "令和8年度東浦町国民健康保険事業特別会計補正予算（第2号）の専決処分の承認を求めることについて",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "agui-r8-september-04",
+      "id": "higashiura-r8-september-04",
       "session_id": "r8-september",
-      "number_label": "議案第44号",
-      "kind": "議案",
-      "title": "工事請負契約の締結について（野球場防球ネット改修工事）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "認定第1号",
+      "kind": "認定",
+      "title": "令和7年度東浦町一般会計決算の認定について",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "agui-r8-september-05",
+      "id": "higashiura-r8-september-05",
       "session_id": "r8-september",
-      "number_label": "議案第45号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町一般会計補正予算（第２号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "認定第2号",
+      "kind": "認定",
+      "title": "令和7年度東浦町国民健康保険事業特別会計決算の認定について",
+      "result": "認定（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "agui-r8-september-06",
+      "id": "higashiura-r8-september-06",
       "session_id": "r8-september",
-      "number_label": "議案第46号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町国民健康保険特別会計補正予算（第１号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "認定第3号",
+      "kind": "認定",
+      "title": "令和7年度東浦町土地取得特別会計決算の認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "agui-r8-september-07",
+      "id": "higashiura-r8-september-07",
       "session_id": "r8-september",
-      "number_label": "議案第47号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町介護保険特別会計補正予算（第２号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "認定第4号",
+      "kind": "認定",
+      "title": "令和7年度東浦町後期高齢者医療特別会計決算の認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "agui-r8-september-08",
+      "id": "higashiura-r8-september-08",
       "session_id": "r8-september",
-      "number_label": "議案第48号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町後期高齢者医療特別会計補正予算（第１号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "認定第5号",
+      "kind": "認定",
+      "title": "令和7年度東浦町水道事業会計剰余金の処分及び決算の認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "agui-r8-september-09",
+      "id": "higashiura-r8-september-09",
       "session_id": "r8-september",
-      "number_label": "議案第49号",
-      "kind": "議案",
-      "title": "令和８年度阿久比町水道事業会計補正予算（第１号）",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "認定第6号",
+      "kind": "認定",
+      "title": "令和7年度東浦町下水道事業会計決算の認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "agui-r8-september-10",
+      "id": "higashiura-r8-september-10",
       "session_id": "r8-september",
-      "number_label": "同意案第13号",
-      "kind": "同意",
-      "title": "教育委員会委員の任命について",
-      "result": "同意（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第45号",
+      "kind": "議案",
+      "title": "東浦町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "agui-r8-september-11",
+      "id": "higashiura-r8-september-11",
       "session_id": "r8-september",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和７年度阿久比町一般会計歳入歳出決算認定について",
-      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第46号",
+      "kind": "議案",
+      "title": "東浦町税条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "agui-r8-september-12",
+      "id": "higashiura-r8-september-12",
       "session_id": "r8-september",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和７年度阿久比町国民健康保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第47号",
+      "kind": "議案",
+      "title": "東浦町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "agui-r8-september-13",
+      "id": "higashiura-r8-september-13",
       "session_id": "r8-september",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和７年度阿久比町介護保険特別会計歳入歳出決算認定について",
-      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第48号",
+      "kind": "議案",
+      "title": "東浦町廃棄物の処理及び清掃に関する条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "agui-r8-september-14",
+      "id": "higashiura-r8-september-14",
       "session_id": "r8-september",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和７年度阿久比町後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "認定（賛成多数、反対は新美加寿奈議員のみ）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第49号",
+      "kind": "議案",
+      "title": "東浦町景観条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "agui-r8-september-15",
+      "id": "higashiura-r8-september-15",
       "session_id": "r8-september",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和７年度阿久比町水道事業会計剰余金の処分及び決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第50号",
+      "kind": "議案",
+      "title": "東浦町水道事業及び下水道事業の設置等に関する条例及び東浦町長等の損害賠償責任の一部免責に関する条例の一部改正について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "agui-r8-september-16",
+      "id": "higashiura-r8-september-16",
       "session_id": "r8-september",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和７年度阿久比町下水道事業会計剰余金の処分及び決算の認定について",
-      "result": "認定（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第51号",
+      "kind": "議案",
+      "title": "東浦町水道事業給水条例の一部改正について",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "agui-r8-september-17",
+      "id": "higashiura-r8-september-17",
       "session_id": "r8-september",
-      "number_label": "意見書案第2号",
-      "kind": "意見書",
-      "title": "新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
-      "result": "原案可決（全員賛成）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf",
+      "number_label": "議案第52号",
+      "kind": "議案",
+      "title": "令和8年度東浦町一般会計補正予算（第7号）",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "agui-r8-december-01",
-      "session_id": "r8-december",
-      "number_label": "議案第50号",
+      "id": "higashiura-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議案第53号",
       "kind": "議案",
-      "title": "阿久比町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "令和8年度東浦町一般会計補正予算（第8号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "higashiura-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議案第54号",
+      "kind": "議案",
+      "title": "令和8年度東浦町国民健康保険事業特別会計補正予算（第3号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "higashiura-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議案第55号",
+      "kind": "議案",
+      "title": "令和8年度東浦町後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "higashiura-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議案第56号",
+      "kind": "議案",
+      "title": "令和8年度東浦町水道事業会計補正予算（第1号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "higashiura-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議案第57号",
+      "kind": "議案",
+      "title": "令和8年度東浦町一般会計補正予算（第9号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "higashiura-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議案第58号",
+      "kind": "議案",
+      "title": "令和8年度東浦町水道事業会計補正予算（第2号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "higashiura-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "議案第59号",
+      "kind": "議案",
+      "title": "令和8年度東浦町一般会計補正予算（第10号）",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "higashiura-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "意見書案第1号",
+      "kind": "意見書",
+      "title": "新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "higashiura-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "発議第1号",
+      "kind": "発議",
+      "title": "東浦町議会議員　大川晃議員に対する問責決議",
+      "result": "原案可決（賛成多数）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "higashiura-r8-december-01",
+      "session_id": "r8-december",
+      "number_label": "同意第17号",
+      "kind": "同意",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "agui-r8-december-02",
+      "id": "higashiura-r8-december-02",
       "session_id": "r8-december",
-      "number_label": "議案第51号",
-      "kind": "議案",
-      "title": "阿久比町職員の勤務時間、休暇等に関する条例及び阿久比町職員の給与に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "同意第18号",
+      "kind": "同意",
+      "title": "副町長の選任について",
+      "result": "同意（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "agui-r8-december-03",
+      "id": "higashiura-r8-december-03",
       "session_id": "r8-december",
-      "number_label": "議案第52号",
-      "kind": "議案",
-      "title": "阿久比町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "報告第9号",
+      "kind": "報告",
+      "title": "損害賠償の額の決定及び和解について",
+      "result": "報告（議決結果の記載なし）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "agui-r8-december-04",
+      "id": "higashiura-r8-december-04",
       "session_id": "r8-december",
-      "number_label": "議案第53号",
-      "kind": "議案",
-      "title": "阿久比町特別職の職員の給与及び旅費並びにその支給方法に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "報告第10号",
+      "kind": "報告",
+      "title": "工事請負契約の変更について（北部中学校普通教室管理棟トイレ及び屋根改修工事）",
+      "result": "報告（議決結果の記載なし）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "agui-r8-december-05",
+      "id": "higashiura-r8-december-05",
       "session_id": "r8-december",
-      "number_label": "議案第54号",
+      "number_label": "議案第60号",
       "kind": "議案",
-      "title": "令和８年度阿久比町一般会計補正予算（第３号）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "令和8年度東浦町一般会計補正予算（第11号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "agui-r8-december-06",
+      "id": "higashiura-r8-december-06",
       "session_id": "r8-december",
-      "number_label": "議案第55号",
+      "number_label": "議案第61号",
       "kind": "議案",
-      "title": "令和８年度阿久比町国民健康保険特別会計補正予算（第２号）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "令和8年度東浦町土地取得特別会計補正予算（第1号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "agui-r8-december-07",
+      "id": "higashiura-r8-december-07",
       "session_id": "r8-december",
-      "number_label": "議案第56号",
+      "number_label": "議案第62号",
       "kind": "議案",
-      "title": "令和８年度阿久比町介護保険特別会計補正予算（第３号）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "東浦町職員の給与に関する条例等の一部改正について",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "agui-r8-december-08",
+      "id": "higashiura-r8-december-08",
       "session_id": "r8-december",
-      "number_label": "議案第57号",
+      "number_label": "議案第63号",
       "kind": "議案",
-      "title": "令和８年度阿久比町後期高齢者医療特別会計補正予算（第２号）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "東浦町議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "result": "原案可決（賛成多数、反対は杉下久仁子議員のみ）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "agui-r8-december-09",
+      "id": "higashiura-r8-december-09",
       "session_id": "r8-december",
-      "number_label": "議案第58号",
+      "number_label": "議案第64号",
       "kind": "議案",
-      "title": "令和８年度阿久比町水道事業会計補正予算（第２号）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "東浦町特別職の職員で常勤のもの給与及び旅費に関する条例の一部改正について",
+      "result": "原案可決（賛成多数、反対は杉下久仁子議員のみ）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "agui-r8-december-10",
+      "id": "higashiura-r8-december-10",
       "session_id": "r8-december",
-      "number_label": "議案第59号",
+      "number_label": "議案第65号",
       "kind": "議案",
-      "title": "令和８年度阿久比町下水道事業会計補正予算（第１号）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "title": "令和8年度東浦町一般会計補正予算（第12号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "agui-r8-december-11",
+      "id": "higashiura-r8-december-11",
       "session_id": "r8-december",
-      "number_label": "同意案第14号",
-      "kind": "同意",
-      "title": "監査委員の選任について",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "議案第66号",
+      "kind": "議案",
+      "title": "令和8年度東浦町国民健康保険事業特別会計補正予算（第4号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "agui-r8-december-12",
+      "id": "higashiura-r8-december-12",
       "session_id": "r8-december",
-      "number_label": "諮問第1号",
-      "kind": "諮問",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "議案第67号",
+      "kind": "議案",
+      "title": "令和8年度東浦町後期高齢者医療特別会計補正予算（第2号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "agui-r8-december-13",
+      "id": "higashiura-r8-december-13",
       "session_id": "r8-december",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "専決処分の報告について（中央公民館本館トイレ改修工事に係る変更契約）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "議案第68号",
+      "kind": "議案",
+      "title": "令和8年度東浦町水道事業会計補正予算（第3号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "agui-r8-december-14",
+      "id": "higashiura-r8-december-14",
       "session_id": "r8-december",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解及び損害賠償）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "議案第69号",
+      "kind": "議案",
+      "title": "令和8年度東浦町下水道事業会計補正予算（第1号）",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "agui-r8-december-15",
+      "id": "higashiura-r8-december-15",
       "session_id": "r8-december",
-      "number_label": "報告第12号",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解及び損害賠償）",
-      "result": "結果は公式サイトで未公表（未開催）",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf",
+      "number_label": "発委第1号",
+      "kind": "発議",
+      "title": "東浦町議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
       "source_is_pdf": true,
       "sort_order": 15
+    },
+    {
+      "id": "higashiura-r8-december-16",
+      "session_id": "r8-december",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "東浦町議会議員の政治倫理に関する条例に基づく措置の決定について",
+      "result": "原案可決（全会一致）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "higashiura-r8-december-17",
+      "session_id": "r8-december",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "議員辞職について",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "higashiura-r8-december-18",
+      "session_id": "r8-december",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "議会運営委員会委員の辞任について",
+      "result": "原案可決（議長を除き全員賛成、久松純志議員は採決に加わらず）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "higashiura-r8-december-19",
+      "session_id": "r8-december",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "議会広報特別委員会の委員の選任について",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "higashiura-r8-december-20",
+      "session_id": "r8-december",
+      "number_label": "番号の記載なし",
+      "kind": "その他",
+      "title": "知多中部広域事務組合議会議員の選挙について",
+      "result": "原案可決（議長を除き全員賛成）",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "agui-r8-june-01",
+      "bill_id": "higashiura-r8-may-extra-01",
       "level": "normal",
-      "summary": "「阿久比町介護保険条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町介護保険条例の一部改正について」（議案第34号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「東浦町税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第2号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-02",
+      "bill_id": "higashiura-r8-may-extra-02",
       "level": "normal",
-      "summary": "「阿久比町消防団員等公務災害補償条例の一部改正について」（議案第35号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町消防団員等公務災害補償条例の一部改正について」（議案第35号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「東浦町国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第3号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「承認（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町国民健康保険税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第3号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「承認（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-03",
+      "bill_id": "higashiura-r8-may-extra-03",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（トイレ等改修工事）」（議案第36号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「工事請負契約の締結について（トイレ等改修工事）」（議案第36号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「東浦町都市計画税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第4号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町都市計画税条例の一部を改正する条例の専決処分の承認を求めることについて」（承認第4号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-04",
+      "bill_id": "higashiura-r8-may-extra-04",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（中央公民館本館トイレ改修工事）」（議案第37号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「工事請負契約の締結について（中央公民館本館トイレ改修工事）」（議案第37号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「令和8年度東浦町一般会計補正予算（第3号）」（議案第35号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第3号）」（議案第35号）は、令和8年第2回臨時会（5月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0805kextuka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-05",
+      "bill_id": "higashiura-r8-june-01",
       "level": "normal",
-      "summary": "「第６次阿久比町総合計画基本構想の変更について」（議案第38号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「第６次阿久比町総合計画基本構想の変更について」（議案第38号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「人権擁護委員の推薦について」（同意第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（同意第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-06",
+      "bill_id": "higashiura-r8-june-02",
       "level": "normal",
-      "summary": "「令和８年度阿久比町一般会計補正予算（第１号）」（議案第39号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町一般会計補正予算（第１号）」（議案第39号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「人権擁護委員の推薦について」（同意第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（同意第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-07",
+      "bill_id": "higashiura-r8-june-03",
       "level": "normal",
-      "summary": "「令和８年度阿久比町介護保険特別会計補正予算（第１号）」（議案第40号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町介護保険特別会計補正予算（第１号）」（議案第40号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-08",
+      "bill_id": "higashiura-r8-june-04",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（阿久比町税条例の一部を改正する条例）」（承認第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（阿久比町税条例の一部を改正する条例）」（承認第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第5号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-09",
+      "bill_id": "higashiura-r8-june-05",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（阿久比町都市計画税条例の一部を改正する条例）」（承認第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（阿久比町都市計画税条例の一部を改正する条例）」（承認第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-10",
+      "bill_id": "higashiura-r8-june-06",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（阿久比町国民健康保険税条例の一部を改正する条例）」（承認第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（阿久比町国民健康保険税条例の一部を改正する条例）」（承認第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「承認（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-11",
+      "bill_id": "higashiura-r8-june-07",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第2号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第8号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-12",
+      "bill_id": "higashiura-r8-june-08",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第3号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第9号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-13",
+      "bill_id": "higashiura-r8-june-09",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第4号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第10号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-14",
+      "bill_id": "higashiura-r8-june-10",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第5号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第5号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第11号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-15",
+      "bill_id": "higashiura-r8-june-11",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第12号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第12号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-16",
+      "bill_id": "higashiura-r8-june-12",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第13号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第13号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-17",
+      "bill_id": "higashiura-r8-june-13",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第8号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第8号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第14号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第14号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-18",
+      "bill_id": "higashiura-r8-june-14",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第9号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第9号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第15号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第15号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-19",
+      "bill_id": "higashiura-r8-june-15",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第10号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第10号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「農業委員会委員の任命について」（同意第16号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「農業委員会委員の任命について」（同意第16号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-20",
+      "bill_id": "higashiura-r8-june-16",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第11号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第11号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「令和7年度東浦町一般会計繰越明許費繰越計算書の報告について」（報告第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町一般会計繰越明許費繰越計算書の報告について」（報告第6号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-june-21",
+      "bill_id": "higashiura-r8-june-17",
       "level": "normal",
-      "summary": "「農業委員会の委員の任命について」（同意案第12号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「農業委員会の委員の任命について」（同意案第12号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/R8.2-shingikeka.pdf"
+      "summary": "「令和7年度東浦町水道事業会計予算繰越計算書の報告について」（報告第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町水道事業会計予算繰越計算書の報告について」（報告第7号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-01",
+      "bill_id": "higashiura-r8-june-18",
       "level": "normal",
-      "summary": "「阿久比町公告式条例の一部改正について」（議案第41号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町公告式条例の一部改正について」（議案第41号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「東浦町コミュニティセンター条例の制定について」（議案第36号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町コミュニティセンター条例の制定について」（議案第36号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-02",
+      "bill_id": "higashiura-r8-june-19",
       "level": "normal",
-      "summary": "「阿久比町税条例の一部改正について」（議案第42号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町税条例の一部改正について」（議案第42号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「東浦町藤江コミュニティセンター条例の制定について」（議案第37号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町藤江コミュニティセンター条例の制定について」（議案第37号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-03",
+      "bill_id": "higashiura-r8-june-20",
       "level": "normal",
-      "summary": "「阿久比町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第43号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第43号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「東浦町企業職員の給与の種類及び基準に関する条例及び東浦町職員の退職手当に関する条例の一部改正について」（議案第38号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町企業職員の給与の種類及び基準に関する条例及び東浦町職員の退職手当に関する条例の一部改正について」（議案第38号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-04",
+      "bill_id": "higashiura-r8-june-21",
       "level": "normal",
-      "summary": "「工事請負契約の締結について（野球場防球ネット改修工事）」（議案第44号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「工事請負契約の締結について（野球場防球ネット改修工事）」（議案第44号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「東浦町公民館条例の一部改正について」（議案第39号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町公民館条例の一部改正について」（議案第39号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-05",
+      "bill_id": "higashiura-r8-june-22",
       "level": "normal",
-      "summary": "「令和８年度阿久比町一般会計補正予算（第２号）」（議案第45号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町一般会計補正予算（第２号）」（議案第45号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和8年度東浦町一般会計補正予算（第4号）」（議案第40号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第4号）」（議案第40号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-06",
+      "bill_id": "higashiura-r8-june-23",
       "level": "normal",
-      "summary": "「令和８年度阿久比町国民健康保険特別会計補正予算（第１号）」（議案第46号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町国民健康保険特別会計補正予算（第１号）」（議案第46号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第1号）」（議案第41号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第1号）」（議案第41号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-07",
+      "bill_id": "higashiura-r8-june-24",
       "level": "normal",
-      "summary": "「令和８年度阿久比町介護保険特別会計補正予算（第２号）」（議案第47号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町介護保険特別会計補正予算（第２号）」（議案第47号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「東浦町消防団員等公務災害補償条例の一部改正について」（議案第42号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町消防団員等公務災害補償条例の一部改正について」（議案第42号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-08",
+      "bill_id": "higashiura-r8-june-25",
       "level": "normal",
-      "summary": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第１号）」（議案第48号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第１号）」（議案第48号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「工事請負契約の締結について（北部中学校普通教室管理棟トイレ及び屋根改修工事）」（議案第43号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「工事請負契約の締結について（北部中学校普通教室管理棟トイレ及び屋根改修工事）」（議案第43号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-09",
+      "bill_id": "higashiura-r8-june-26",
       "level": "normal",
-      "summary": "「令和８年度阿久比町水道事業会計補正予算（第１号）」（議案第49号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町水道事業会計補正予算（第１号）」（議案第49号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和8年度東浦町一般会計補正予算（第5号）」（議案第44号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第5号）」（議案第44号）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-10",
+      "bill_id": "higashiura-r8-june-27",
       "level": "normal",
-      "summary": "「教育委員会委員の任命について」（同意案第13号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「教育委員会委員の任命について」（同意案第13号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「同意（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「東浦町議会議員の政治倫理に関する条例に基づく措置の決定について」（番号の記載なし）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町議会議員の政治倫理に関する条例に基づく措置の決定について」（番号の記載なし）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-11",
+      "bill_id": "higashiura-r8-june-28",
       "level": "normal",
-      "summary": "「令和７年度阿久比町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和７年度阿久比町一般会計歳入歳出決算認定について」（認定第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「議員派遣」（番号の記載なし）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「議員派遣」（番号の記載なし）は、令和8年第2回定例会（6月）の議案等一覧に掲載されています。結果は「可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-12",
+      "bill_id": "higashiura-r8-september-01",
       "level": "normal",
-      "summary": "「令和７年度阿久比町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和７年度阿久比町国民健康保険特別会計歳入歳出決算認定について」（認定第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和7年度東浦町健全化判断比率及び資金不足比率について」（報告第8号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町健全化判断比率及び資金不足比率について」（報告第8号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-13",
+      "bill_id": "higashiura-r8-september-02",
       "level": "normal",
-      "summary": "「令和７年度阿久比町介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和７年度阿久比町介護保険特別会計歳入歳出決算認定について」（認定第3号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和8年度東浦町一般会計補正予算（第6号）の専決処分の承認を求めることについて」（承認第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第6号）の専決処分の承認を求めることについて」（承認第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-14",
+      "bill_id": "higashiura-r8-september-03",
       "level": "normal",
-      "summary": "「令和７年度阿久比町後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和７年度阿久比町後期高齢者医療特別会計歳入歳出決算認定について」（認定第4号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数、反対は新美加寿奈議員のみ）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第2号）の専決処分の承認を求めることについて」（承認第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第2号）の専決処分の承認を求めることについて」（承認第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「承認（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-15",
+      "bill_id": "higashiura-r8-september-04",
       "level": "normal",
-      "summary": "「令和７年度阿久比町水道事業会計剰余金の処分及び決算の認定について」（認定第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和７年度阿久比町水道事業会計剰余金の処分及び決算の認定について」（認定第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和7年度東浦町一般会計決算の認定について」（認定第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町一般会計決算の認定について」（認定第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-16",
+      "bill_id": "higashiura-r8-september-05",
       "level": "normal",
-      "summary": "「令和７年度阿久比町下水道事業会計剰余金の処分及び決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和７年度阿久比町下水道事業会計剰余金の処分及び決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和7年度東浦町国民健康保険事業特別会計決算の認定について」（認定第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町国民健康保険事業特別会計決算の認定について」（認定第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-september-17",
+      "bill_id": "higashiura-r8-september-06",
       "level": "normal",
-      "summary": "「新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「新たな「定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第2号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全員賛成）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8170/shingikeka.pdf"
+      "summary": "「令和7年度東浦町土地取得特別会計決算の認定について」（認定第3号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町土地取得特別会計決算の認定について」（認定第3号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-01",
+      "bill_id": "higashiura-r8-september-07",
       "level": "normal",
-      "summary": "「阿久比町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第50号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第50号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和7年度東浦町後期高齢者医療特別会計決算の認定について」（認定第4号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町後期高齢者医療特別会計決算の認定について」（認定第4号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-02",
+      "bill_id": "higashiura-r8-september-08",
       "level": "normal",
-      "summary": "「阿久比町職員の勤務時間、休暇等に関する条例及び阿久比町職員の給与に関する条例の一部改正について」（議案第51号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町職員の勤務時間、休暇等に関する条例及び阿久比町職員の給与に関する条例の一部改正について」（議案第51号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和7年度東浦町水道事業会計剰余金の処分及び決算の認定について」（認定第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町水道事業会計剰余金の処分及び決算の認定について」（認定第5号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-03",
+      "bill_id": "higashiura-r8-september-09",
       "level": "normal",
-      "summary": "「阿久比町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第52号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について」（議案第52号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和7年度東浦町下水道事業会計決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和7年度東浦町下水道事業会計決算の認定について」（認定第6号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「認定（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-04",
+      "bill_id": "higashiura-r8-september-10",
       "level": "normal",
-      "summary": "「阿久比町特別職の職員の給与及び旅費並びにその支給方法に関する条例の一部改正について」（議案第53号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「阿久比町特別職の職員の給与及び旅費並びにその支給方法に関する条例の一部改正について」（議案第53号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」（議案第45号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例の制定について」（議案第45号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-05",
+      "bill_id": "higashiura-r8-september-11",
       "level": "normal",
-      "summary": "「令和８年度阿久比町一般会計補正予算（第３号）」（議案第54号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町一般会計補正予算（第３号）」（議案第54号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町税条例の一部改正について」（議案第46号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町税条例の一部改正について」（議案第46号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-06",
+      "bill_id": "higashiura-r8-september-12",
       "level": "normal",
-      "summary": "「令和８年度阿久比町国民健康保険特別会計補正予算（第２号）」（議案第55号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町国民健康保険特別会計補正予算（第２号）」（議案第55号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第47号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町認可地縁団体印鑑の登録及び証明に関する条例の一部改正について」（議案第47号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-07",
+      "bill_id": "higashiura-r8-september-13",
       "level": "normal",
-      "summary": "「令和８年度阿久比町介護保険特別会計補正予算（第３号）」（議案第56号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町介護保険特別会計補正予算（第３号）」（議案第56号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第48号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町廃棄物の処理及び清掃に関する条例の一部改正について」（議案第48号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-08",
+      "bill_id": "higashiura-r8-september-14",
       "level": "normal",
-      "summary": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第２号）」（議案第57号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町後期高齢者医療特別会計補正予算（第２号）」（議案第57号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町景観条例の一部改正について」（議案第49号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町景観条例の一部改正について」（議案第49号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-09",
+      "bill_id": "higashiura-r8-september-15",
       "level": "normal",
-      "summary": "「令和８年度阿久比町水道事業会計補正予算（第２号）」（議案第58号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町水道事業会計補正予算（第２号）」（議案第58号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町水道事業及び下水道事業の設置等に関する条例及び東浦町長等の損害賠償責任の一部免責に関する条例の一部改正について」（議案第50号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町水道事業及び下水道事業の設置等に関する条例及び東浦町長等の損害賠償責任の一部免責に関する条例の一部改正について」（議案第50号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-10",
+      "bill_id": "higashiura-r8-september-16",
       "level": "normal",
-      "summary": "「令和８年度阿久比町下水道事業会計補正予算（第１号）」（議案第59号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「令和８年度阿久比町下水道事業会計補正予算（第１号）」（議案第59号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「東浦町水道事業給水条例の一部改正について」（議案第51号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町水道事業給水条例の一部改正について」（議案第51号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-11",
+      "bill_id": "higashiura-r8-september-17",
       "level": "normal",
-      "summary": "「監査委員の選任について」（同意案第14号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「監査委員の選任について」（同意案第14号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和8年度東浦町一般会計補正予算（第7号）」（議案第52号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第7号）」（議案第52号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-12",
+      "bill_id": "higashiura-r8-september-18",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」（諮問第1号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和8年度東浦町一般会計補正予算（第8号）」（議案第53号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第8号）」（議案第53号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-13",
+      "bill_id": "higashiura-r8-september-19",
       "level": "normal",
-      "summary": "「専決処分の報告について（中央公民館本館トイレ改修工事に係る変更契約）」（報告第10号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「専決処分の報告について（中央公民館本館トイレ改修工事に係る変更契約）」（報告第10号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第3号）」（議案第54号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第3号）」（議案第54号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-14",
+      "bill_id": "higashiura-r8-september-20",
       "level": "normal",
-      "summary": "「専決処分の報告について（和解及び損害賠償）」（報告第11号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「専決処分の報告について（和解及び損害賠償）」（報告第11号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和8年度東浦町後期高齢者医療特別会計補正予算（第1号）」（議案第55号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町後期高齢者医療特別会計補正予算（第1号）」（議案第55号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
     },
     {
-      "bill_id": "agui-r8-december-15",
+      "bill_id": "higashiura-r8-september-21",
       "level": "normal",
-      "summary": "「専決処分の報告について（和解及び損害賠償）」（報告第12号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "body": "「専決処分の報告について（和解及び損害賠償）」（報告第12号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「結果は公式サイトで未公表（未開催）」です。公式資料（阿久比町公式サイト）に基づきます。",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000008/8169/R8.12gian.pdf"
+      "summary": "「令和8年度東浦町水道事業会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町水道事業会計補正予算（第1号）」（議案第56号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-september-22",
+      "level": "normal",
+      "summary": "「令和8年度東浦町一般会計補正予算（第9号）」（議案第57号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第9号）」（議案第57号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-september-23",
+      "level": "normal",
+      "summary": "「令和8年度東浦町水道事業会計補正予算（第2号）」（議案第58号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町水道事業会計補正予算（第2号）」（議案第58号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-september-24",
+      "level": "normal",
+      "summary": "「令和8年度東浦町一般会計補正予算（第10号）」（議案第59号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第10号）」（議案第59号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-september-25",
+      "level": "normal",
+      "summary": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「新たな定数改善計画の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書案第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-september-26",
+      "level": "normal",
+      "summary": "「東浦町議会議員　大川晃議員に対する問責決議」（発議第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町議会議員　大川晃議員に対する問責決議」（発議第1号）は、令和8年第3回定例会（9月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-01",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦について」（同意第17号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「同意（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「人権擁護委員の推薦について」（同意第17号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「同意（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-02",
+      "level": "normal",
+      "summary": "「副町長の選任について」（同意第18号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「同意（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「副町長の選任について」（同意第18号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「同意（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-03",
+      "level": "normal",
+      "summary": "「損害賠償の額の決定及び和解について」（報告第9号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「損害賠償の額の決定及び和解について」（報告第9号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-04",
+      "level": "normal",
+      "summary": "「工事請負契約の変更について（北部中学校普通教室管理棟トイレ及び屋根改修工事）」（報告第10号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「工事請負契約の変更について（北部中学校普通教室管理棟トイレ及び屋根改修工事）」（報告第10号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「報告（議決結果の記載なし）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-05",
+      "level": "normal",
+      "summary": "「令和8年度東浦町一般会計補正予算（第11号）」（議案第60号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第11号）」（議案第60号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-06",
+      "level": "normal",
+      "summary": "「令和8年度東浦町土地取得特別会計補正予算（第1号）」（議案第61号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町土地取得特別会計補正予算（第1号）」（議案第61号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-07",
+      "level": "normal",
+      "summary": "「東浦町職員の給与に関する条例等の一部改正について」（議案第62号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町職員の給与に関する条例等の一部改正について」（議案第62号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-08",
+      "level": "normal",
+      "summary": "「東浦町議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第63号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は杉下久仁子議員のみ）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」（議案第63号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は杉下久仁子議員のみ）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-09",
+      "level": "normal",
+      "summary": "「東浦町特別職の職員で常勤のもの給与及び旅費に関する条例の一部改正について」（議案第64号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は杉下久仁子議員のみ）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町特別職の職員で常勤のもの給与及び旅費に関する条例の一部改正について」（議案第64号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（賛成多数、反対は杉下久仁子議員のみ）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-10",
+      "level": "normal",
+      "summary": "「令和8年度東浦町一般会計補正予算（第12号）」（議案第65号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町一般会計補正予算（第12号）」（議案第65号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-11",
+      "level": "normal",
+      "summary": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第4号）」（議案第66号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町国民健康保険事業特別会計補正予算（第4号）」（議案第66号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-12",
+      "level": "normal",
+      "summary": "「令和8年度東浦町後期高齢者医療特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町後期高齢者医療特別会計補正予算（第2号）」（議案第67号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-13",
+      "level": "normal",
+      "summary": "「令和8年度東浦町水道事業会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町水道事業会計補正予算（第3号）」（議案第68号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-14",
+      "level": "normal",
+      "summary": "「令和8年度東浦町下水道事業会計補正予算（第1号）」（議案第69号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「令和8年度東浦町下水道事業会計補正予算（第1号）」（議案第69号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-15",
+      "level": "normal",
+      "summary": "「東浦町議会の個人情報の保護に関する条例の一部改正について」（発委第1号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町議会の個人情報の保護に関する条例の一部改正について」（発委第1号）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-16",
+      "level": "normal",
+      "summary": "「東浦町議会議員の政治倫理に関する条例に基づく措置の決定について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「東浦町議会議員の政治倫理に関する条例に基づく措置の決定について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（全会一致）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-17",
+      "level": "normal",
+      "summary": "「議員辞職について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「議員辞職について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-18",
+      "level": "normal",
+      "summary": "「議会運営委員会委員の辞任について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成、久松純志議員は採決に加わらず）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「議会運営委員会委員の辞任について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成、久松純志議員は採決に加わらず）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-19",
+      "level": "normal",
+      "summary": "「議会広報特別委員会の委員の選任について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「議会広報特別委員会の委員の選任について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
+    },
+    {
+      "bill_id": "higashiura-r8-december-20",
+      "level": "normal",
+      "summary": "「知多中部広域事務組合議会議員の選挙について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "body": "「知多中部広域事務組合議会議員の選挙について」（番号の記載なし）は、令和8年第4回定例会（12月）の議案等一覧に掲載されています。結果は「原案可決（議長を除き全員賛成）」です。公式資料（東浦町公式サイト）に基づきます。",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812kekka.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "新美三喜雄",
-      "faction": "新済会",
+      "member_name": "山田眞悟",
+      "faction": "庶民倶楽部",
       "topics": [
-        "阿久比スポーツ村の今後",
-        "都市公園等の整備"
+        "高齢者福祉、人生100年時代をどう受け止めるか",
+        "シルバー人材センターについて",
+        "ゆうゆう憩の家の交流館化について",
+        "都市計画道路緒川南北線の全線開通はいつになるのか"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "竹内啓視",
-      "faction": "幸福実現党",
+      "member_name": "森靖広",
+      "faction": "高志会",
       "topics": [
-        "人口減少社会への対応"
+        "中東情勢の影響に備えるごみ袋の安定確保を",
+        "ごみ等の搬入支援として軽トラック等貸出制度の導入を"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "都築清子",
-      "faction": "公明党",
+      "member_name": "前田明弘",
+      "faction": "新政クラブ",
       "topics": [
-        "倒木被害予防",
-        "読み書きに困難を抱える子への支援"
+        "愛知駅伝優勝を目指しての対策は",
+        "東浦文化広場利用者における安全対策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "新美加寿奈",
-      "faction": "JCP あぐい",
+      "member_name": "間瀬元明",
+      "faction": "新政クラブ",
       "topics": [
-        "廃棄物・再生資源物屋外保管事業場と住環境の保全",
-        "国民健康保険事業の今後"
+        "いつ起こるかわからない災害への備え！",
+        "利便性ある道路にするために！",
+        "企業誘致で雇用を増やそう！"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "山本良輔",
-      "faction": "新風会",
+      "member_name": "三浦雄二",
+      "faction": "清流会",
       "topics": [
-        "小学生の登下校時における安全確保について"
+        "帯状疱疹ワクチン接種について",
+        "東浦町立保育園の民営化について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "瀧塚政明",
-      "faction": "志雄会",
+      "member_name": "赤川操恵",
+      "faction": "公明党東浦",
       "topics": [
-        "町長の町政運営"
+        "高齢者の在宅生活を支える訪問介護人材の確保について",
+        "総合窓口案内の設置を",
+        "防災士受験費用補助制度の導入を"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008311.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-september",
-      "member_name": "都築清子",
-      "faction": "公明党",
+      "session_id": "r8-june",
+      "member_name": "秋葉富士子",
+      "faction": "公明党東浦",
       "topics": [
-        "開庁時間短縮の妥当性",
-        "災害に必要な備え",
-        "夏休み子どもの酷暑対策・食支援"
+        "持続可能な子ども食堂を目指して",
+        "給水器の設置について",
+        "スマホ申告について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "大川晃",
+      "faction": "親和会",
+      "topics": [
+        "団地内ショッピングセンター「アイプラザ」閉店に伴う生活支援対策について",
+        "コミュニティセンターの水分補給環境整備を"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "杉下久仁子",
+      "faction": "日本共産党ひがしうら",
+      "topics": [
+        "地域の居場所と買い物環境の確保について",
+        "国民健康保険税の負担軽減を求める"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "久松純志",
+      "faction": "清流会",
+      "topics": [
+        "人口減少がもたらす地域の課題解決を通して豊かなまちづくりを",
+        "指定管理者制度の活用について",
+        "民法改正により施行された共同親権制度活用が子どもの利益に"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "長坂知泰",
+      "faction": "新政クラブ",
+      "topics": [
+        "投票環境向上による投票率の改善を問う"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "北野興地",
+      "faction": "新政クラブ",
+      "topics": [
+        "犯罪被害者・遺族支援の条例制定を",
+        "高齢者が活躍できる社会づくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0806tsuukoku.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "秋葉富士子",
+      "faction": "公明党東浦",
+      "topics": [
+        "大規模災害に備えて",
+        "子どもの睡眠について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-september",
-      "member_name": "竹内啓視",
-      "faction": "幸福実現党",
+      "member_name": "前田明弘",
+      "faction": "新政クラブ",
       "topics": [
-        "持続可能な介護保険制度を"
+        "町内の小学校英語教育の現状と課題について伺います。",
+        "町内小学校の登下校の現状と課題について伺います。"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-september",
-      "member_name": "新美三喜雄",
-      "faction": "新済会",
+      "member_name": "間瀬元明",
+      "faction": "新政クラブ",
       "topics": [
-        "阿久比町の魅力づくり",
-        "住民の窓口相談"
+        "石浜・生路にも資源ごみステーションを！",
+        "大人気の於大公園！東浦っ子を優先に",
+        "早く開通して藤江線！"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-september",
-      "member_name": "新美加寿奈",
-      "faction": "JCP あぐい",
+      "member_name": "北野興地",
+      "faction": "新政クラブ",
       "topics": [
-        "南海トラフ地震に備えて",
-        "子どもの身体と尊厳を守る学校づくり"
+        "町民の命を守る防災対策について",
+        "不登校支援の充実について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.town.agui.lg.jp/0000008482.html",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
       "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "杉下久仁子",
+      "faction": "日本共産党ひがしうら",
+      "topics": [
+        "非核・平和都市としての理念継承と平和行政の推進について",
+        "超過勤務時間の解消に向けた取組の進捗状況は",
+        "ハラスメントの根絶と未然防止で住民サービス向上を"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "森靖広",
+      "faction": "高志会",
+      "topics": [
+        "町施設の管理運営と指定管理者制度の活用について",
+        "町職員の適正な労働時間管理とメンタルヘルス対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "赤川操恵",
+      "faction": "公明党東浦",
+      "topics": [
+        "不登校児童生徒の学びの支援について",
+        "ごみステーションの環境改善と家庭系ごみの減量目標達成にむけて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "間瀬宗則",
+      "faction": "清流会",
+      "topics": [
+        "名古屋半田線、知多刈谷線の道路工事の現況は！",
+        "住民参加による「災害時電源ネットワークづくり」の推進を！"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "久松純志",
+      "faction": "清流会",
+      "topics": [
+        "本町のまちづくりで都市基盤整備に求められているものとは。"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山下享司",
+      "faction": "親和会",
+      "topics": [
+        "主要地方道「名古屋碧南線」の橋梁架け替え工事の進捗について",
+        "不登校児童・生徒に温かい支援を。"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山田眞悟",
+      "faction": "庶民倶楽部",
+      "topics": [
+        "副首都法は歓迎できるものかどうか町の見解を求めます。",
+        "町長の政策指針「東浦町をアップデート！～ここから、未来へ～ ロードマップ」の進展について、順調良く進んでいるのか伺います。",
+        "稲を食い荒らすジャンボタニシの駆除とコメ収穫被害救済補助を求めます。"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "大川晃",
+      "faction": "親和会",
+      "topics": [
+        "資源ごみ盗難防止対策について～町民の協力で集められた資源を守るために～",
+        "高齢者エアコン設置補助事業の成果検証と支援対象の拡充について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0809tsuukoku.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "森靖広",
+      "faction": "高志会",
+      "topics": [
+        "包括施設管理業務委託の導入について",
+        "森岡地区における道路整備の進捗と安全・安心な交通環境の確保について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "間瀬元明",
+      "faction": "新政クラブ",
+      "topics": [
+        "森岡地区拠点施設に住民の思いは届いているか！",
+        "待たせない役場窓口へ！住民目線の窓口改革を",
+        "安心・安全な暮らしを支える下水道の維持管理と処理区域拡大を！",
+        "安全で快適な暮らしの実現へ！町道吉田線の早期完成を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "赤川操恵",
+      "faction": "公明党東浦",
+      "topics": [
+        "学校の長期休業期間中における子どもの居場所と食支援について",
+        "避難者支援及び防災情報の充実について",
+        "戦没者追悼式から戦没者追悼へ"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "久松純志",
+      "faction": "清流会",
+      "topics": [
+        "第3次東浦町地域福祉計画の策定と今後の地域福祉の推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "杉下久仁子",
+      "faction": "日本共産党ひがしうら",
+      "topics": [
+        "大規模災害時における実効性ある避難生活環境の確保",
+        "町民のおでかけ（交通権）が保障される公共交通を求めます"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "間瀬宗則",
+      "faction": "清流会",
+      "topics": [
+        "高齢者等の移動課題の解決に向けた検討状況は！",
+        "「ふるさと住民登録制度」への対応は！"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "前田明弘",
+      "faction": "新政クラブ",
+      "topics": [
+        "学校の部活動における安全管理について",
+        "2026年度全国学力・学習状況調査（全国学力テスト）の分析について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "山田眞悟",
+      "faction": "庶民倶楽部",
+      "topics": [
+        "超高齢社会における東浦町の健康施策とまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-december",
+      "member_name": "北野興地",
+      "faction": "新政クラブ",
+      "topics": [
+        "雨庭（あめにわ）によるまちづくりと内水氾濫対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/52/0812tsuukoku.pdf",
+      "sort_order": 9
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "伊東輝彦",
+      "name": "赤川操恵",
       "role": null,
-      "faction": "新風会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "公明党東浦",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 2,
-      "name": "大村文俊",
+      "name": "秋葉富士子",
       "role": null,
-      "faction": "高志会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "公明党東浦",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 3,
-      "name": "小柳みゆき",
-      "role": null,
-      "faction": "新風会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "name": "鏡味昭史",
+      "role": "議長",
+      "faction": "新政クラブ",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 4,
-      "name": "鈴村算久",
-      "role": "副議長",
-      "faction": "新風会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "name": "北野興地",
+      "role": null,
+      "faction": "新政クラブ",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 5,
-      "name": "瀧塚政明",
+      "name": "杉下久仁子",
       "role": null,
-      "faction": "志雄会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "日本共産党ひがしうら",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 6,
-      "name": "竹内卓美",
-      "role": "議長",
-      "faction": "志雄会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "name": "長坂知泰",
+      "role": null,
+      "faction": "新政クラブ",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 7,
-      "name": "竹内啓視",
+      "name": "久松純志",
       "role": null,
-      "faction": "幸福実現党",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "清流会",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 8,
-      "name": "都築清子",
+      "name": "前田明弘",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "新政クラブ",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 9,
-      "name": "中村仁",
-      "role": null,
-      "faction": "絡合会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "name": "間瀬宗則",
+      "role": "副議長",
+      "faction": "清流会",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 10,
-      "name": "新美加寿奈",
+      "name": "間瀬元明",
       "role": null,
-      "faction": "JCP あぐい",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "新政クラブ",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 11,
-      "name": "新美三喜雄",
+      "name": "三浦雄二",
       "role": null,
-      "faction": "新済会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "清流会",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 12,
-      "name": "廣瀬実",
+      "name": "水野久子",
       "role": null,
-      "faction": "志雄会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "清流会",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 13,
-      "name": "山本恭久",
+      "name": "森靖広",
       "role": null,
-      "faction": "志雄会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "高志会",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     },
     {
       "seat_number": 14,
-      "name": "山本良輔",
+      "name": "山下享司",
       "role": null,
-      "faction": "新風会",
-      "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      "faction": "親和会",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
+    },
+    {
+      "seat_number": 15,
+      "name": "山田眞悟",
+      "role": null,
+      "faction": "庶民倶楽部",
+      "source_url": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
     }
   ]
 }
