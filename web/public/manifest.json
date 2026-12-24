@@ -1,10 +1,10 @@
 {
-  "name": "みらい議会＠浜松市",
-  "short_name": "みらい議会＠浜松市",
+  "name": "みらい議会＠熱海市",
+  "short_name": "みらい議会＠熱海市",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#3a5e7a",
+  "theme_color": "#7a4a3a",
   "icons": [
     {
       "src": "/favicon.svg",
